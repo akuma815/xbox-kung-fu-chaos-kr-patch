@@ -50,9 +50,12 @@ def split(text, rows):
     return best
 
 
+# v7: speaker label in front of every line (stacked subtitles need to say who is talking)
+LABEL = {'ang': '감독', 'mon': '스님', 'cap': '캡틴', 'chi': '손오공', 'cho': '촙', 'lam': '쇼-유', 'luc': '루시',
+         'nin': '닌자', 'spa': '캔디', 'ste': '팅', 'xui': '쉬'}
 out = []
 for l in all_lines():
-    t = l['ko']
+    t = LABEL[l['id'][:3]] + ': ' + l['ko']
     if width(t) <= LIMIT:
         parts, ws = [t], [width(t)]
     else:

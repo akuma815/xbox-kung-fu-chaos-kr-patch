@@ -41,10 +41,15 @@ def main():
     lines = json.loads((HERE / 'out/lines.json').read_bytes())
     new = [l['id'] for l in lines]
     ck(len(new) == 1240 and len(set(new)) == 1240 and not set(new) & set(keys), 'new key set')
-    hs = [hash129(k) for k in keys + new]; ck(len(set(hs)) == len(hs), 'key hash collision')
+    # v7 stacked subtitles: kfc_sub_mix = writable buffer (composite UTF-16 text at +0, hook state header at +0x500),
+    # kfc_sub_sep = the newline token copied between two lines
+    extra = [('kfc_sub_mix', '.' * 720), ('kfc_sub_sep', '\\n')]
+    hs = [hash129(k) for k in keys + new + [k for k, _ in extra]]; ck(len(set(hs)) == len(hs), 'key hash collision')
     for l in lines:
         ck('"' not in l['value'] and '\r' not in l['value'] and len(l['id']) < 64, 'value/key grammar ' + l['id'])
-    add = ''.join(f'{l["id"]} = "{l["value"]}"\r\n' for l in lines)
+    top2 = sorted((len(l['value']) for l in lines), reverse=True)[:2]
+    ck(sum(top2) + len(extra[1][1]) < 0x500 // 2 - 1 and 0x500 + 0x4C <= 2 * len(extra[0][1]), 'mix buffer capacity')
+    add = ''.join(f'{l["id"]} = "{l["value"]}"\r\n' for l in lines) + ''.join(f'{k} = "{v}"\r\n' for k, v in extra)
     newinf = inf + add.encode('utf-16le')
     # glyph assets
     abc = (G / 'fe_font_simple.abc').read_bytes()
