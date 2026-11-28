@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>감독 대사 청취 확인</title>
+<style>
+:root{
+  --bg:#f6f5f2; --panel:#ffffff; --text:#1d1d1f; --muted:#6b6b70; --line:#e2e0da;
+  --accent:#2f5bd3; --accent-soft:#e7edfb; --warn:#b4540c; --warn-soft:#fbeedd;
+  --bad:#b42318; --bad-soft:#fbe5e2; --ok:#1f7a3d; --ok-soft:#e1f3e6; --hold:#7a5a00; --hold-soft:#f8efcc;
+  --mark:#ffe08a; --mark-text:#1d1d1f; --sel:#2f5bd3;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#16171a; --panel:#1f2024; --text:#ececef; --muted:#9a9aa2; --line:#33343a;
+    --accent:#7fa2ff; --accent-soft:#25304d; --warn:#f0a259; --warn-soft:#3b2a17;
+    --bad:#ff8a7a; --bad-soft:#40211d; --ok:#6fd38f; --ok-soft:#1b3424; --hold:#e6c45c; --hold-soft:#3a3218;
+    --mark:#6b5410; --mark-text:#fff3c4; --sel:#7fa2ff;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 "Pretendard","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 16px 10px}
+h1{font-size:17px;margin:0 0 2px}
+.sub{color:var(--muted);font-size:12.5px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+select,input[type=search],input[type=text],textarea,button{font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:7px}
+select,input[type=search]{padding:5px 8px}
+input[type=search]{min-width:180px;flex:1 1 180px;max-width:320px}
+button{padding:5px 10px;cursor:pointer}
+button:hover{border-color:var(--accent)}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.stats{margin-left:auto;color:var(--muted);font-size:12.5px;white-space:nowrap}
+.progress{height:4px;background:var(--line);border-radius:2px;margin-top:8px;overflow:hidden}
+.progress>div{height:100%;background:var(--ok);width:0}
+.keys{color:var(--muted);font-size:12px;margin-top:6px}
+kbd{font:11px ui-monospace,Consolas,monospace;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 4px;background:var(--panel)}
+main{padding:12px 16px 80px;max-width:1100px;margin:0 auto}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px;scroll-margin-top:170px}
+.card.cur{border-color:var(--sel);box-shadow:0 0 0 2px var(--accent-soft)}
+.head{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.play{width:34px;height:30px;padding:0;font-size:13px}
+.play.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.id{font:13px ui-monospace,Consolas,monospace;font-weight:600}
+.chip{font-size:11.5px;padding:1px 7px;border-radius:999px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
+.chip.warn{background:var(--warn-soft);color:var(--warn)}
+.chip.bad{background:var(--bad-soft);color:var(--bad)}
+.chip.ok{background:var(--ok-soft);color:var(--ok)}
+.chip.hold{background:var(--hold-soft);color:var(--hold)}
+.chip.muted{background:transparent;color:var(--muted);border:1px solid var(--line)}
+.status{margin-left:auto}
+.cmp{display:grid;grid-template-columns:78px 1fr auto;gap:4px 8px;margin-top:8px;align-items:baseline}
+.lbl{color:var(--muted);font-size:12px}
+.txt{word-break:break-word}
+.txt mark{background:var(--mark);color:var(--mark-text);border-radius:3px;padding:0 1px}
+.adopt{font-size:12px;padding:2px 8px}
+.ko{margin-top:8px;padding:6px 8px;border-left:3px solid var(--hold);background:var(--hold-soft);border-radius:4px;font-size:13px}
+.ko .lbl{color:var(--hold)}
+.candidate{margin:8px 0;padding:8px;border:1px solid var(--line);border-left:3px solid var(--ok);border-radius:4px}.candidate p{margin:4px 0}.references{margin:6px 0;font-size:12px}
+.edit{display:grid;grid-template-columns:78px 1fr;gap:6px 8px;margin-top:8px;align-items:start}
+textarea{width:100%;padding:5px 8px;resize:vertical;min-height:32px}
+input[type=text]{width:100%;padding:5px 8px}
+.row2{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.row2 input{flex:1 1 260px;width:auto}
+.st{display:flex;flex-wrap:wrap;gap:4px}
+.st button{font-size:12px;padding:2px 9px}
+.st button.sel[data-s=confirmed]{background:var(--ok);border-color:var(--ok);color:#fff}
+.st button.sel[data-s=hold]{background:var(--hold);border-color:var(--hold);color:#fff}
+.st button.sel[data-s=nospeech]{background:var(--muted);border-color:var(--muted);color:#fff}
+.st button.sel[data-s=todo]{background:var(--line)}
+.meta{color:var(--muted);font-size:11.5px;margin-top:6px}
+.empty{color:var(--muted);text-align:center;padding:40px}
+.warnbox{display:none;margin-top:8px;padding:6px 10px;border-radius:6px;background:var(--bad-soft);color:var(--bad);font-size:12.5px}
+#saved{font-size:12px;color:var(--ok);opacity:0;transition:opacity .3s}
+@media (max-width:640px){
+  .cmp{grid-template-columns:62px 1fr}
+  .cmp .adopt{grid-column:2;justify-self:start}
+  .edit{grid-template-columns:1fr}
+  .stats{margin-left:0}
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>감독 대사 청취 확인</h1>
+  <div class="sub">Kung Fu Chaos 감독(Ang) 음성 765개. 영어 문장은 모두 기계 전사(사람 확인 전)이고, 한국어 초안은 미승인 조건부 샘플입니다.</div>
+  <details class="references"><summary>참고 자료 (음성 전사 근거 아님)</summary><a href="https://gamefaqs.gamespot.com/xbox/557709-kung-fu-chaos/faqs/28999" target="_blank" rel="noopener noreferrer">GameFAQs 공략</a> · <a href="https://everything2.com/title/Kung+Fu+Chaos" target="_blank" rel="noopener noreferrer">Everything2 참고 링크 (본문 미확인)</a><div><a href="https://www.gamingtarget.com/article.php?artid=2822" target="_blank" rel="noopener noreferrer">제작진 인터뷰</a> · 일부 도발의 엉뚱한 말맛은 작품의 연출입니다. 감독 대사는 촬영 지시와 재생 중 해설을 구분합니다.</div><div><a href="https://manualzz.com/doc/24503291/microsoft-kung-fu-chaos-video-game-user-manual" target="_blank" rel="noopener noreferrer">Xbox 매뉴얼</a> · 복귀작 줄거리, 닌자 일족, 캐릭터 영어 표기, Final Cuts의 맥락을 참고했습니다. 개별 대사의 전사를 확정하는 자료는 아닙니다.</div><div><a href="https://news.microsoft.com/source/2002/03/07/kung-fu-chaos-hits-xbox/" target="_blank" rel="noopener noreferrer">Microsoft 캐릭터 소개</a> · Xui Tan Sour의 애완 금붕어는 공식 설정입니다. 대사의 첫 항목은 아직 확인이 필요합니다.</div></details>
+<details class="references"><summary>스테이지 제목 말장난 · 표기 비교용</summary>
+<p>공략에 나온 스테이지 제목을 영화의 국내 제목과 비교한 후보입니다. 이 페이지의 대사 원문을 바꾸거나 게임 UI에 적용하지 않습니다.</p>
+<ul>
+<li>Night of the Living Fog → <b>살아 있는 안개의 밤</b> (<a href="https://www.koreafilm.or.kr/movie/PM_009441" target="_blank" rel="noopener noreferrer">살아있는 시체들의 밤</a>)</li>
+<li>Invasion of the Brain Snatchers → <b>뇌 강탈자들의 침입</b> (<a href="https://www.koreafilm.or.kr/movie/PM_009145" target="_blank" rel="noopener noreferrer">신체 강탈자의 침입</a>)</li>
+<li>Close Encounter of the Worst Kind → <b>미지와의 최악의 조우</b> · 짧게는 <b>최악의 조우</b> (<a href="https://www.koreafilm.or.kr/library/search/video/93328" target="_blank" rel="noopener noreferrer">미지와의 조우</a>)</li>
+</ul></details>
+
+  <div class="sub">전사·번역 검토 제안 55개. 저장값과 내보내기는 자동 변경하지 않습니다.</div>
+  <div class="bar">
+    <select id="fCat" title="종류"></select>
+    <select id="fFlag" title="필터">
+      <option value="all">전체</option>
+      <option value="flagged">확인 필요 표시만</option>
+      <option value="agree">두 모델 일치만</option>
+      <option value="todo">미확인만</option>
+      <option value="done">처리됨만</option>
+      <option value="hold">보류만</option>
+      <option value="ko">한국어 초안 있음</option>
+      <option value="candidate">전사·번역 검토 제안만</option>
+      <option value="auto">자동 반영만</option>
+    </select>
+    <input type="search" id="fq" placeholder="검색 (ID·문장·메모)">
+    <select id="rate" title="재생 속도">
+      <option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option>
+    </select>
+    <label class="sub"><input type="checkbox" id="autoplay" checked> 이동 시 자동 재생</label>
+    <button id="exportJson" class="primary">JSON 내보내기</button>
+    <button id="exportCsv">CSV 내보내기</button>
+    <button id="importBtn">가져오기</button>
+    <input type="file" id="importFile" accept=".json,application/json" hidden>
+    <span id="saved">저장됨</span>
+    <span class="stats" id="stats"></span>
+  </div>
+  <div class="progress"><div id="prog"></div></div>
+  <div class="keys"><kbd>J</kbd>/<kbd>↓</kbd> 다음 · <kbd>K</kbd>/<kbd>↑</kbd> 이전 · <kbd>Space</kbd> 재생/정지 · <kbd>R</kbd> 처음부터 · <kbd>1</kbd> large-v3 채택 · <kbd>2</kbd> medium.en 채택 · <kbd>Enter</kbd> 원문 입력 · <kbd>C</kbd> 확정 · <kbd>H</kbd> 보류 · <kbd>N</kbd> 대사 없음 · <kbd>Esc</kbd> 입력 끝내기</div>
+  <div class="warnbox" id="mergeInfo" style="background:var(--ok-soft);color:var(--ok)"></div>
+  <div class="warnbox" id="storeWarn">이 브라우저에서는 자동 저장을 쓸 수 없습니다. 작업을 끝낼 때 반드시 “JSON 내보내기”로 저장하세요.</div>
+</header>
+<main id="list"></main>
+
+<script src="data.js"></script>
+<script>
+(function(){
+'use strict';
+const D = window.REVIEW_DATA;
+const KEY = 'kfc_director_speech_review_v1';
+const STATUS = {todo:'미확인', confirmed:'확정', hold:'보류', nospeech:'대사 없음'};
+const CAT_LABEL = {intro:'스테이지 시작', outro:'스테이지 끝', ass:'스테이지 중간', ui:'메뉴', rep:'rep', hud:'HUD', unlock:'해금', bat:'bat', sto:'sto', pl:'pl', cha:'cha', boss:'보스', anm:'anm', var:'var', audition:'오디션', lastround:'마지막 라운드'};
+const recs = D.records.slice().sort((a,b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
+const byId = Object.fromEntries(recs.map(r => [r.id, r]));
+let rev = {};
+let storeOk = true;
+try { rev = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; localStorage.setItem(KEY + '_probe', '1'); localStorage.removeItem(KEY + '_probe'); }
+catch(e){ storeOk = false; rev = {}; }
+if (!storeOk) document.getElementById('storeWarn').style.display = 'block';
+// merge the built-in baseline (user's confirmed export + auto-identical lines); entries already in this browser win
+let merged = 0;
+Object.entries(D.baseline || {}).forEach(([id, v]) => { if (!rev[id]) { rev[id] = Object.assign({}, v); merged++; } });
+if (merged) { try { localStorage.setItem(KEY, JSON.stringify(rev)); } catch(e){} }
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm = w => w.toLowerCase().replace(/[^a-z0-9']/g, '');
+
+function diffMarks(a, b){
+  const A = a.split(/\s+/).filter(Boolean), B = b.split(/\s+/).filter(Boolean);
+  const na = A.map(norm), nb = B.map(norm);
+  const n = A.length, m = B.length;
+  const L = Array.from({length:n+1}, () => new Uint16Array(m+1));
+  for (let i=n-1;i>=0;i--) for (let j=m-1;j>=0;j--) L[i][j] = na[i]===nb[j] ? L[i+1][j+1]+1 : Math.max(L[i+1][j], L[i][j+1]);
+  const ka = new Array(n).fill(false), kb = new Array(m).fill(false);
+  let i=0,j=0;
+  while(i<n && j<m){ if(na[i]===nb[j]){ka[i]=kb[j]=true;i++;j++;} else if(L[i+1][j]>=L[i][j+1]) i++; else j++; }
+  const render = (T,K) => T.map((w,x) => K[x] || !norm(w) ? esc(w) : '<mark>'+esc(w)+'</mark>').join(' ');
+  return [render(A,ka), render(B,kb)];
+}
+
+// ---------- filters ----------
+const cats = {};
+recs.forEach(r => cats[r.category] = (cats[r.category]||0) + 1);
+const order = ['intro','outro','ass','ui','rep','hud','unlock','bat','sto','pl','cha','boss','anm','var','audition','lastround'];
+const catKeys = Object.keys(cats).sort((a,b) => (order.indexOf(a)+99*(order.indexOf(a)<0)) - (order.indexOf(b)+99*(order.indexOf(b)<0)));
+$('fCat').innerHTML = '<option value="all">모든 종류 ('+recs.length+')</option>' +
+  catKeys.map(c => '<option value="'+c+'">'+c+(CAT_LABEL[c] && CAT_LABEL[c]!==c ? ' · '+CAT_LABEL[c] : '')+' ('+cats[c]+')</option>').join('');
+const prefs = (() => { try { return JSON.parse(localStorage.getItem(KEY+'_prefs')||'{}'); } catch(e){ return {}; } })();
+$('fCat').value = merged ? 'all' : (prefs.cat || 'all');
+$('fFlag').value = merged ? 'todo' : (prefs.flag || 'todo');
+if (merged) {
+  const n = Object.values(rev).filter(v => v.auto).length;
+  const b = $('mergeInfo'); b.style.display = 'block';
+  b.textContent = '기본값 ' + merged + '개를 반영했습니다(두 모델 전사가 같은 대사 ' + n + '개 자동 확정 포함). 지금은 남은 미확인 대사만 보입니다. 자동 확정분은 필터의 "자동 반영만"으로 확인할 수 있습니다.';
+}
+$('rate').value = prefs.rate || '1';
+$('autoplay').checked = prefs.autoplay !== false;
+function savePrefs(){ try { localStorage.setItem(KEY+'_prefs', JSON.stringify({cat:$('fCat').value, flag:$('fFlag').value, rate:$('rate').value, autoplay:$('autoplay').checked})); } catch(e){} }
+
+function st(id){ return (rev[id] && rev[id].status) || 'todo'; }
+const candidateKo = {"ang_ass_ninchall_stardown_06":{"kind":"번역 다듬기","ko":"너에 대한 내 평가가 뚝뚝 떨어지는군! 별 하나 더 따면 용서해 줄지도 몰라!","note":"두 전사의 평가 주체가 감독이라는 뜻을 살렸다. 감독 자신이 낮게 평가받는다는 뜻이 아니다."},"ang_outro_nolives_29":{"kind":"말장난 번역 후보","ko":"치명타는 적한테 날려야지, 내 영화 말고!","note":"두 전사에서 lethal blow는 전투의 한 방이자 영화에 끼친 타격이다. 두 뜻을 같은 번역에 남겼다."},"ang_pl_cut_04":{"kind":"번역 다듬기","ko":"컷! 날 실망시키는 것도 이번이 마지막이야!","note":"for (the) last time은 마지막으로 실망했다는 회고보다 다시는 용납하지 않겠다는 경고다."},"ang_bat_statsc_nin_02":{"kind":"편집 원문 유지 · 말장난 후보","ko":"닌자, 오늘 너 완전 스타야! 닌자 스타! 표창 말이야, 표창! 하하!","note":"이미 편집된 Ninja 원문을 유지한다. 영화 스타와 별 모양 표창을 함께 언급해 ninja star의 두 뜻을 전달한다."},"ang_rep_ttc_cap_01":{"kind":"말장난 번역 후보","ko":"캡틴은 마음이 넓지! 그 마음을 감싼 몸뚱이는 더 넓고!","note":"마음이 넓다는 칭찬을 바로 체격 농담으로 뒤집는다. 자동 전사 두 벌이 해당 구조에 일치한다."},"ang_intro_kun_13":{"kind":"말장난 번역 후보","ko":"야! 별 세 개 따고 이 장면 끝까지 가면 다음 장면도 찍게 해 줄게! 잘하라고 한 말이지, 진짜 다리 부러뜨리라는 건 아니야. 알았지?","note":"배우에게 행운을 비는 관용구 break a leg의 문자적 의미를 감독이 뒤집는 농담. 화면 길이에 맞춰 마지막 절을 줄일 수 있다."},"ang_outro_4star_advcs_01":{"kind":"번역 유지 권장 · 중의성 확인 보류","ko":"끝내줬어! 알겠어? 정말 끝내줬다고!","note":"두 전사 모두 amazing을 반복한다. 사용자가 짚은 촬영 성공에 기뻐하는 톤을 유지한다. 미로·a-maze-ing 말장난은 장면 근거가 확보되기 전까지 덧붙이지 않는다."},"ang_ui_statsc_cho_03":{"kind":"말장난 번역 후보","ko":"촙은 마술사가 지팡이 휘두르듯 칼을 써! 마법은 아니지만 머리는 사라지지!","note":"칼을 마술 지팡이에 비유한 뒤 머리가 사라지는 마술처럼 목이 잘린다는 농담을 남겼다."},"ang_outro_critic_fail_monkey_01":{"kind":"편집 원문 유지 · 번역 다듬기","ko":"이런, 손오공! 몽둥이질이 좀 느렸군. 놈들이 네 털로 바닥을 닦아 버렸잖아!","note":"기존 편집 원문의 fur를 유지한다. 예전 자동 전사의 foot로 되돌리지 않는다."},"ang_outro_bigend_fail_monkey_02":{"kind":"말장난 번역 후보","ko":"이 영화 찍으면서 다친 동물은 딱 하나야, 손오공. 바로 너!","note":"촬영 중 동물이 다치지 않았다는 영화 자막의 관용 문구를 반대로 쓴 농담."},"ang_intro_fords_11":{"kind":"말장난 번역 후보","ko":"오, 공주님 아주 화끈한데! 너무 뜨거워서 붙잡고 있을 수도 없겠어! 뜨거운 감자처럼 던져!","note":"화끈하다와 뜨겁다로 hot의 두 뜻을 이어 주고 미니게임의 던지기 동작은 그대로 남겼다."},"ang_outro_critic_pass_chop":{"kind":"번역 유지 권장","ko":"경쟁자들은 마음대로 썰어, 촙! 최종 편집권은 여전히 나한테 있으니까!","note":"칼로 써는 행동과 감독의 최종 편집권을 나란히 놓은 농담. 최종 편집 결정권을 뺀 번역은 권장하지 않는다."},"ang_intro_forcs_10":{"kind":"말장난 번역 후보","ko":"여자들은 늘 이 샤오 팅한테 몸을 던지지! 이번 장면에선 내가 여자들을 던져 주겠어! 하하!","note":"몸을 던지다의 비유가 실제로 사람을 던지는 촬영 지시로 뒤집힌다. Xiao/Chow는 감독 자신을 가리키는 문맥이며, 호칭은 기존 표기를 따른다."},"ang_outro_critic_pass_monkey":{"kind":"원문 재확인 필요","ko":"죽을 운명의 원숭이 주제에! 나 없었으면 영원히 아무도 널 몰랐을걸!","en":"a mortal monkey / immortal monkey","note":"medium.en과 새 small.en은 a mortal을, large-v3는 immortal을 제시한다. 전자 기준 번역 후보일 뿐이다. mortal/immortal nobody는 죽음과 영원히 무명이라는 대비."},"ang_ass_ninchall_starup_10":{"kind":"뜻 바로잡기","ko":"이야, 스타를 보니 내가 다 넋이 나가네!","note":"두 전사의 starstruck는 스타에게 매료됐다는 뜻. 머리를 맞아 별이 보인다는 대사가 아니다."},"ang_outro_survival_3stars_02":{"kind":"말장난 후보","ko":"손맛이 제법인데? 가라테 손날치기 말이야!","note":"첫 chops는 솜씨, karate chops는 손날치기다. 한쪽 전사에만 웃음이 더 있다."},"ang_outro_critic_pass_xui":{"kind":"말장난 후보","ko":"네 칼날도 날카롭구나, 쉬. 하지만 내 머리는 더 날카롭지!","note":"날카로운 칼날과 감독의 영리함을 대비한다. 머리는 중의성을 살리려 더한 말이다."},"ang_outro_critic_fail_cap_02":{"kind":"말장난 후보","ko":"굉장했어, 캡틴! 어, 미안. 굉장히 형편없었다고!","note":"awesome에서 awful로 바뀌는 반전을 ‘굉장’의 반복으로 살린다."},"ang_outro_bigend_pass_lucy":{"kind":"말장난 후보","ko":"야, 루시! 우리 영화 완전 폭망… 아니, 완전 대박이야!","note":"a bomb은 실패작, the bomb은 끝내준다는 속어다. 앞말을 급하게 고치는 리듬을 살렸다."},"ang_intro_kunds_11":{"kind":"말장난 후보","ko":"아직 젖내 나는 풋내기지만, 이번 장면에선 물보라를 일으키며 제대로 뜰 거야!","note":"wet behind the ears는 미숙하다는 말. make a big splash는 물보라와 크게 주목받는 일을 겹친다."},"ang_rep_ttl_kun_03":{"kind":"조건부 의역","ko":"이 큰 머리는 내 머릿속을 상징하지. 그래서 날 보고 머리만 커져서 잘난 척한다고들 해. 야!","note":"큰 머리와 자만을 묶는 해석. procession/precession은 갈리고 바지 이미지를 줄인 비교용 의역."},"ang_outro_nolives_38":{"kind":"편집 원문 유지 · 번역 후보","ko":"아이고, 이 영화 때문에 명줄이 끊기겠어!","note":"저장 편집문을 우선한다. 두 전사에서 서로 다르게 잡힌 앞부분은 되살리지 않는다."},"ang_outro_5star_scics_01":{"kind":"말장난 후보","ko":"넌 뇌를 모조리 잡았고, 난 그 순간을 카메라로 잡았지!","note":"capture의 포획과 촬영을 각각 ‘잡다’로 이어 원문의 반복을 살린다."},"ang_outro_5star_kunds_01":{"kind":"조건부 번역","ko":"완벽한 점프야! 내 마음속으로 뛰어들어 심금을 울렸어!","en":"heartstrings / hot strings","note":"large-v3의 heartstrings와 기존 초안을 기준으로 한국어를 자연화했다. medium.en의 다른 전사를 확정한 것은 아니다."},"ang_outro_1star_11":{"kind":"말장난 후보","ko":"아, 복귀작 찍다가 악몽만 돌아오게 생겼군!","note":"복귀와 되돌아오는 악몽을 대비한다. Xbox 매뉴얼의 기획 편지 제목도 COMEBACK이라 복귀작이라는 맥락을 뒷받침한다. 개별 클립의 발음 자체는 별개다."},"ang_intro_kun_10":{"kind":"설정 대조 · 번역 다듬기","ko":"넌 싸움이라곤 딱 질색인 쿵푸 챔피언이야. 그냥 얌전히 있었는데, 갑자기 닌자 일족이 쳐들어온다!","en":"… when suddenly, ninja clan attack!","note":"Xbox 매뉴얼 줄거리에도 같은 설정에서 닌자 일족이 주인공을 습격한다. large-v3의 clan과 사용자 판단을 지지하며, 영어의 짧고 과장된 감독 말투를 살렸다."},"ang_ass_sci_14":{"kind":"말장난 번역 후보","ko":"UFO가 쳐들어온다! 복수 기념일이다! 뛰어, 이 멍청한 당나귀들아! 뛰어!","note":"두 자동 전사 모두 Revengeance Day로 잡았다. UFO와 Day 조합 때문에 영화 「인디펜던스 데이」의 제목 비틀기일 수 있어 “복수 기념일”로 옮겼다. 마지막 두 “뛰어”는 플레이 지시라 그대로 둔다."},"ang_ass_adv_17":{"kind":"말장난 번역 후보","ko":"젠장, 온통 안개잖아! 저 안개 낀 음양판에 올라가! 음양판!","note":"fogging은 안개 묘사인 동시에 짜증을 섞은 욕설처럼 들린다. ‘젠장’으로 말투를 살리고, 올라갈 곳인 음양판은 반복해서 들려준다."},"ang_outro_5star_adv_01":{"kind":"번역 다듬기","ko":"너무 무서워서 못 봤어! 안 본 부분은 완벽하더라!","note":"보지 않고도 완벽하다고 우기는 게 농담이다. 두 문장을 끊어 두 번째에 반전을 놓았다."},"ang_ass_for_04":{"kind":"말장난 번역 후보","ko":"꾸물꾸물대다 콕 찔린다! 지금 반대편으로 뛰어!","note":"pokey는 꾸물댄다는 뜻이고 poked는 찔린다는 뜻이다. 같은 말소리는 옮기기 어려워 ‘꾸물꾸물/콕’으로 짧게 박자를 맞추고 동작 지시를 유지했다."},"ang_ui_statsc_lam_06":{"kind":"말장난 번역 후보","ko":"쇼-유는 호랑이처럼 강해! 쇼-유가 뭘 할 수 있는지 똑똑히 보여 주지!","note":"공식 이름은 Master Sho-Yu. 이름 뒤에 show you를 붙이는 소리 농담이라 ‘보여 주다’를 남기고 이름은 기존 표기를 유지했다."},"ang_bat_statsc_chi_01":{"kind":"번역 다듬기","ko":"저 원숭이가 내 감독 인생을 살리겠어! 아, 아니… 잘했어, 손오공. 아주 잘했어.","note":"자기 앞날부터 챙기려다 얼른 배우를 칭찬하는 척한다. 경력보다 감독 인생이 대사에서 자연스럽다."},"ang_ui_statsc_xui_01":{"kind":"말장난 번역 후보","ko":"쉬탄, 넌 설탕에 굴린 각설탕에 설탕을 또 뿌린 것처럼 달아!","note":"이름을 Sweet Tan처럼 부르는 대목과 sugar의 과잉 반복이 농담이다. 이름의 한국어 표기는 유지하고 설탕을 세 번에 걸쳐 쌓는 구조를 살렸다."},"ang_outro_3star_advds_02":{"kind":"기존 스크립트 윤문","ko":"와, 연기 한번 끝내주네! 닌자를 아주 바삭하게 튀겼어!","note":"Holy smoking과 바삭한 닌자라는 조리 농담에 맞춰, 한국어 ‘연기’의 두 뜻으로 촬영장 농담을 덧살렸다. 영화 제목을 대사에 삽입하지 않았다.","before":"세상에! 닌자를 아주 바삭하게 튀겼구나! 으악!"},"ang_intro_dincs_11":{"kind":"기존 스크립트 윤문","ko":"이번 장면엔 내 주인공을 잡아먹으려는 물고기 괴물이 나와! 기어 올라오지 못하게 막아! 안 그럼 촬영은 끝장이야!","note":"이번 장면에 등장하는 괴물(killer fishy)로 해석했다. ‘죽여라’로 해석하면 이어지는, 올라오지 못하게 막으라는 플레이 지시와 어긋난다.","before":"이번 장면엔 내 주인공을 잡아먹으려는 살인 물고기가 나와! 놈이 기어오르는 걸 막아. 안 그러면 장면 망친다!"},"ang_intro_din_13":{"kind":"기존 스크립트 윤문","ko":"조마조마해서 내가 먼저 죽겠어! 이보다 더한 일이 있겠어? 그때 갑자기 식인 공룡이 튀어나온다!","note":"감독의 “죽겠다”와 잡아먹는 공룡을 가까이 배치했다. 두 전사가 지지하는 식인 공룡을 쓰고, 제목 패러디는 대사에 덧붙이지 않는다.","before":"긴장감 넘치는 액션에 내가 죽겠다! 이보다 나빠질 순 없다 싶을 때, 갑자기 식인 공룡이 나타난다!"},"ang_boss_xui_02":{"kind":"기존 스크립트 윤문","ko":"오, 쉬탄 대 쉬탄! 골칫거리도 많고, 팬도 부채도 넘치는데, 시간은 없고!","note":"fans에는 관객과 무기인 부채 두 뜻이 있다. 바로 옆 보스 대사는 베는 부채를 가리킨다. 이 문장에서는 둘 다 드러내는 한국어 의역을 별도 제안한다.","before":"오! 쉬 대 쉬! 문제도 많고! 부채도 많고! 시간은 없고!"},"ang_outro_bigend_fail_xui_01":{"kind":"기존 스크립트 윤문","ko":"가엾은 새콤달콤 쉬탄. 네 속이 얼마나 쓰린지 알아. 아니, 내 속이 더 쓰린 건가?","note":"공식 이름 Xui Tan Sour와 sweet and sour가 겹치는 것으로 보인다. 기존 ‘새콤달콤 쉬탄’을 유지하고, 위로인 척하다가 제 아픔을 먼저 챙기는 반전을 짧게 했다.","before":"가엾은 새콤달콤 쉬탄, 네 아픔을 느껴. 아니면 네가 내 아픔을 느끼는 건가."},"ang_bat_statsc_xui_03":{"kind":"기존 스크립트 윤문","ko":"잘했어, 쉬탄! 상담 치료 받는 것보다 싸게 먹혔네!","note":"기존 편집 전사의 캐릭터와 therapy를 유지한다. 치료비에 빗대는 감독의 짧은 뒷말이 농담이다.","before":"잘했어, 쉬탄. 게다가 심리 치료보다 싸게 먹혔어!"},"ang_outro_4star_advds_02":{"kind":"기존 스크립트 윤문","ko":"후끈하네! 별 네 개짜리 쿵푸 바비큐라니, 제대로 구웠어!","note":"별 등급과 바비큐를 묶는 칭찬이다. 등급을 바꾸지 않고 기존 번역의 딱딱한 첫 문장을 줄였다.","before":"열기가 확 느껴져! 별 네 개짜리 쿵푸 바비큐였어!"},"ang_bat_statsc_cho_03":{"kind":"기존 스크립트 윤문","ko":"촙, 넌 스틱스한테 바르는 발진약보다 약발이 세구나!","note":"stronger는 촙의 힘과 약의 효력을 동시에 가리킨다. ‘약발이 세다’로 비유를 살리고, 두 전사에 없는 기저귀는 넣지 않았다.","before":"넌 스틱스 기저귀 발진 연고보다 세구나, 촙!"},"ang_ui_statsc_ste_06":{"kind":"기존 스크립트 윤문","ko":"날 골라서 놀겠다고? 살살 다뤄 줘.","note":"캐릭터를 골라 플레이한다는 뜻과 감독이 느끼하게 받아치는 뜻을 함께 남겼다.","before":"나를 갖고 놀겠다고? 살살 해."},"ang_rep_ttg_01":{"kind":"번역 다듬기","ko":"멋지다! 아아… 내 눈까지 방긋 웃네!","note":"감독은 표정을 설명하기보다 눈이 제멋대로 웃는다고 과장한다. 그 이미지를 남겼다."},"ang_outro_nolives_35":{"kind":"말장난 번역 후보","ko":"목이 콱 막혔어! 누가 하임리크… 아니, 엉덩이핥기법 좀 해 줘!","note":"두 전사에 나온 hind-lick를 하임리크를 잘못 부르는 농담으로 해석했다. 정확한 응급처치 명칭만 쓰면 농담이 사라져 한국어에서는 일부러 잘못 부르는 말을 이어 붙였다."},"ang_hud_welldone_08":{"kind":"번역 다듬기","ko":"잘했어! 너 혼자서라도 하이파이브 해!","note":"스스로와 하이파이브하라는 엉뚱한 칭찬을 유지한다."},"ang_outro_4star_titcs_01":{"kind":"말장난 번역 후보","ko":"목숨 구하는 데 선수네! 자, 이제 빼앗을 닌자 목숨이 잔뜩 남았어!","note":"살리는 목숨과 닌자에게서 빼앗는 목숨을 대조했다. 사용자가 정한 게임 용어 ‘목숨’을 사용한다."},"ang_outro_4star_titds_02":{"kind":"번역 다듬기","ko":"아주 잘 튀어 올랐어! 미끄러운 장면인데도 용케 물에 안 빠졌네!","note":"미끄러운 장면을 버텼다는 기존 번역에서 수상 스테이지의 afloat 뜻이 빠졌다. 추상적인 성공보다 물에 빠지지 않은 상황을 살렸다."},"ang_intro_adv_13":{"kind":"기존 스크립트 윤문","ko":"내 주연 배우 앞에 무시무시한 닌자들이 줄줄이 기다린다! 뱀파이어한테 피 빨리지 말고, 알았지?","note":"닌자 결투를 예고하다가 뜬금없이 흡혈귀를 조심하라는 원문의 급전환을 살렸다. 두 전사가 갈리는 수식어는 확정하지 않았다.","before":"무시무시한 닌자 결투들이 내 주연 배우를 기다리고 있지! 흡혈귀한테 피 빨리지 마, 알았지?"},"ang_outro_3star_adv_01":{"kind":"기존 스크립트 윤문","ko":"휴, 살았다! 한 번만 더 찍었으면 내 심장이 먼저 멈췄을 거야!","note":"안도감이 먼저 들리는 감독의 말투로 다듬었다. 마지막 비명 유무는 두 전사가 다르므로 붙이지 않았다.","before":"정말 다행이야! 그걸 다시 찍어야 했으면 심장마비 왔을 거야! 으아아!"},"ang_ass_din_15":{"kind":"재청취 후보","ko":"덩굴이다! 정글에 웬 왕덩굴이야! 뛰어! 뛰어! 뛰어!","note":"덩굴을 보고 뛰라는 장면 지시로 읽었다. chump/jump와 반복 횟수는 원음 재확인이 필요하다.","en":"Jump! (후보)"},"ang_ui_statsc_cho_05":{"kind":"기존 스크립트 윤문","ko":"잘 골랐어! 내가 응원해 줄게. 촙! 촙! 촙!","note":"촉박한 캐릭터 선택 화면에서 응원 구호가 바로 들리도록 줄였다. 이름의 연타가 핵심이며, 정확한 횟수는 잠정 표기다.","before":"고르길 잘했어! 너를 위해 구호를 외치지, 촙! 촙! 촙! 촙! 촙!"},"ang_bat_statsc_cap_01":{"kind":"말장난 번역 후보","ko":"슈퍼하게 잘했어, 캡틴 원톤! 다음에도 그렇게, 알았지?","note":"공식 Xbox 매뉴얼의 Captain Won Ton으로 이름을 해석했다. Super는 영웅에게 주는 칭찬이라 ‘슈퍼’의 맛을 남겼다. 두 번째 구절 전체의 정확한 영어는 미확정이다.","en":"Captain Won Ton (공식 이름)"},"ang_ui_statsc_xui_06":{"kind":"기존 스크립트 윤문","ko":"쉬탄을 고르다니, 잘했어! 근데 걔 죽게 하면 널 죽일걸?","note":"앞뒤의 ‘죽다/죽이다’를 반복해야, 게임 캐릭터가 플레이어를 위협하는 농담이 살아난다. 캐릭터 이름으로 읽었다.","before":"쉬를 고른 건 좋은 선택이야. 하지만 쟤를 죽게 하면 쟤가 널 죽일걸!"},"ang_pl_gen_10sec_04":{"kind":"기존 스크립트 윤문","ko":"이런, 끝이 코앞이야! 딱 10초 앞이라고!","note":"두 전사 모두 10초와 near의 반복이 일치한다. 구령처럼 들리는 기존 “10초 앞으로!”를 시간 경고로 고치고, 코앞/10초 앞의 반복으로 말맛을 살렸다.","before":"이런, 끝이 다가온다! 10초 앞으로!"},"ang_pl_gen_10sec_03":{"kind":"재청취 후보","ko":"10초밖에 안 남았어!","en":"Only ten seconds left! (이후 숫자 구령은 미확정)","note":"첫 문장은 두 전사가 일치한다. 뒤의 구령은 두 전사 모두 40으로 끝나지만, 실제로 40을 외치는 엉터리 카운트인지 원음을 들어야 한다. 40이 들린다면 “하나, 둘, 셋, 마흔!”을 후보로 검토한다."}};
+function visible(){
+  const c = $('fCat').value, f = $('fFlag').value, q = $('fq').value.trim().toLowerCase();
+  return recs.filter(r => {
+    if (c !== 'all' && r.category !== c) return false;
+    const s = st(r.id);
+    if (f === 'flagged' && !r.flags.length) return false;
+    if (f === 'agree' && r.flags.length) return false;
+    if (f === 'todo' && s !== 'todo') return false;
+    if (f === 'done' && s === 'todo') return false;
+    if (f === 'hold' && s !== 'hold') return false;
+    if (f === 'ko' && !r.ko_drafts.length) return false;
+    if (f === 'candidate' && !Object.hasOwn(candidateKo,r.id)) return false;
+    if (f === 'auto' && !(rev[r.id] && rev[r.id].auto)) return false;
+    if (q){
+      const v = rev[r.id] || {};
+      const hay = [r.id, r.large_v3, r.medium_en, v.text||'', v.memo||'', r.ko_drafts.map(k=>k.korean.join(' ')).join(' '), candidateKo[r.id]?.ko||'', candidateKo[r.id]?.en||''].join(' ').toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+}
+
+// ---------- rendering ----------
+let shown = [], cur = -1;
+const audio = new Audio();
+let playingId = null;
+
+function flagChips(r){
+  const out = [];
+  if (r.flags.includes('models_disagree')) out.push('<span class="chip warn" title="두 모델 일치도">불일치 '+r.agreement.toFixed(2)+'</span>');
+  else out.push('<span class="chip muted" title="두 모델 일치도">일치 '+r.agreement.toFixed(2)+'</span>');
+  if (r.flags.includes('low_confidence')) out.push('<span class="chip bad" title="최소 avg_logprob">낮은 신뢰도 '+r.min_avg_logprob+'</span>');
+  if (r.flags.includes('no_text')) out.push('<span class="chip bad">결과 없음</span>');
+  if (r.ko_drafts.length) out.push('<span class="chip hold">한국어 초안</span>');
+  return out.join('');
+}
+function statusChip(id){
+  const s = st(id), cls = {todo:'muted', confirmed:'ok', hold:'hold', nospeech:'muted'}[s];
+  const auto = rev[id] && rev[id].auto ? '<span class="chip" title="두 모델 전사가 같아 일괄 확정됨">자동 반영</span> ' : '';
+  return '<span class="status">'+auto+'<span class="chip '+cls+'">'+STATUS[s]+'</span></span>';
+}
+function cardHTML(r){
+  const v = rev[r.id] || {};
+  const [a, b] = diffMarks(r.large_v3, r.medium_en);
+  const ko = r.ko_drafts.length ? '<div class="ko"><span class="lbl">한국어 번역 초안 (미승인)</span><br>' +
+      r.ko_drafts.map(k => esc(k.korean.join(' ')) + ' <span class="sub">(' + esc(k.record) + ')</span>').join('<br>') + '</div>' : '';
+  const p = candidateKo[r.id];
+  const proposal = p ? '<aside class="candidate"><span class="lbl">'+esc(p.kind)+'</span>'+(p.before?'<p class="sub">기존 번역: '+esc(p.before)+'</p>':'')+'<p><strong>'+esc(p.ko)+'</strong></p>'+(p.en?'<p>'+esc(p.en)+'</p>':'')+'<p class="sub">'+esc(p.note)+'</p></aside>' : '';
+  return '<div class="head">' +
+      '<button class="play" data-act="play" title="재생/정지">▶</button>' +
+      '<span class="id">'+esc(r.id)+'</span>' +
+      '<span class="chip muted">'+r.seconds.toFixed(1)+'초</span>' +
+      '<span class="chip">'+esc(r.category)+'</span>' + flagChips(r) + statusChip(r.id) +
+    '</div>' +
+    '<div class="cmp">' +
+      '<span class="lbl">large-v3</span><span class="txt">'+(a||'<i class="sub">(없음)</i>')+'</span><button class="adopt" data-act="adopt" data-src="large_v3">채택 1</button>' +
+      '<span class="lbl">medium.en</span><span class="txt">'+(b||'<i class="sub">(없음)</i>')+'</span><button class="adopt" data-act="adopt" data-src="medium_en">채택 2</button>' +
+    '</div>' + ko + proposal +
+    '<div class="edit">' +
+      '<span class="lbl">확정 원문</span><textarea rows="1" data-f="text" placeholder="들은 그대로의 영어 원문">'+esc(v.text||'')+'</textarea>' +
+      '<span class="lbl">메모</span><div class="row2"><input type="text" data-f="memo" placeholder="애매한 단어, 말장난, 맥락 등" value="'+esc(v.memo||'')+'">' +
+      '<div class="st">' + Object.keys(STATUS).map(s => '<button data-act="status" data-s="'+s+'" class="'+(st(r.id)===s?'sel':'')+'">'+STATUS[s]+'</button>').join('') + '</div></div>' +
+    '</div>' +
+    '<div class="meta">'+esc(r.member.replace(/\\/g,'/'))+' · '+esc(r.archive)+(r.also_in.length?' 외 '+r.also_in.length+'곳':'')+(v.t?' · 마지막 수정 '+esc(v.t.replace('T',' ').slice(0,16)):'')+'</div>';
+}
+function render(){
+  shown = visible();
+  const list = $('list');
+  if (!shown.length){ list.innerHTML = '<div class="empty">조건에 맞는 대사가 없습니다.</div>'; cur=-1; stats(); return; }
+  list.innerHTML = shown.map((r,i) => '<div class="card" data-i="'+i+'" id="c_'+esc(r.id)+'">'+cardHTML(r)+'</div>').join('');
+  cur = Math.min(Math.max(cur,0), shown.length-1);
+  mark(false);
+  stats();
+}
+function rerender(id){
+  const el = document.getElementById('c_'+id); if (!el) return;
+  const focusF = document.activeElement && el.contains(document.activeElement) ? document.activeElement.dataset.f : null;
+  el.innerHTML = cardHTML(byId[id]);
+  if (focusF){ const f = el.querySelector('[data-f="'+focusF+'"]'); if (f){ f.focus(); f.selectionStart = f.selectionEnd = f.value.length; } }
+  if (playingId === id) el.querySelector('.play').classList.add('on');
+  stats();
+}
+function stats(){
+  const c = $('fCat').value;
+  const pool = c === 'all' ? recs : recs.filter(r => r.category === c);
+  const done = pool.filter(r => st(r.id) !== 'todo').length;
+  const all = recs.filter(r => st(r.id) !== 'todo').length;
+  $('stats').textContent = '표시 '+shown.length+' · 이 종류 처리 '+done+'/'+pool.length+' · 전체 처리 '+all+'/'+recs.length;
+  $('prog').style.width = (pool.length ? 100*done/pool.length : 0) + '%';
+}
+function mark(scroll){
+  document.querySelectorAll('.card.cur').forEach(e => e.classList.remove('cur'));
+  const el = document.querySelector('.card[data-i="'+cur+'"]');
+  if (el){ el.classList.add('cur'); if (scroll) el.scrollIntoView({block:'nearest', behavior:'smooth'}); }
+}
+function go(d){
+  if (!shown.length) return;
+  cur = Math.min(Math.max(cur + d, 0), shown.length - 1);
+  mark(true);
+  if ($('autoplay').checked) play(shown[cur].id, true);
+}
+
+// ---------- audio ----------
+function setPlayBtn(id, on){
+  const el = document.getElementById('c_'+id); if (!el) return;
+  const b = el.querySelector('.play'); b.classList.toggle('on', on); b.textContent = on ? '■' : '▶';
+}
+function play(id, restart){
+  if (playingId === id && !audio.paused && !restart){ audio.pause(); return; }
+  if (playingId && playingId !== id) setPlayBtn(playingId, false);
+  if (playingId !== id) audio.src = 'audio/' + id + '.wav';
+  playingId = id;
+  audio.currentTime = 0;
+  audio.playbackRate = parseFloat($('rate').value);
+  audio.play().catch(() => {});
+}
+audio.addEventListener('play', () => playingId && setPlayBtn(playingId, true));
+audio.addEventListener('pause', () => playingId && setPlayBtn(playingId, false));
+audio.addEventListener('ended', () => playingId && setPlayBtn(playingId, false));
+
+// ---------- edits ----------
+let saveTimer = null;
+function persist(){
+  try { localStorage.setItem(KEY, JSON.stringify(rev)); const s=$('saved'); s.style.opacity=1; clearTimeout(saveTimer); saveTimer=setTimeout(()=>s.style.opacity=0, 900); }
+  catch(e){ $('storeWarn').style.display='block'; }
+}
+function upd(id, patch, redraw){
+  const v = Object.assign({}, rev[id] || {}, patch, {t: new Date().toISOString()});
+  if ('text' in patch || 'status' in patch) delete v.auto;   // a human touched it
+  rev[id] = v; persist(); if (redraw) rerender(id); else stats();
+}
+function adopt(id, src){
+  const r = byId[id];
+  upd(id, {text: r[src], source: src, status: 'confirmed'}, true);
+}
+function setStatus(id, s){ upd(id, {status: s}, true); }
+
+$('list').addEventListener('click', e => {
+  const card = e.target.closest('.card'); if (!card) return;
+  const i = +card.dataset.i, id = shown[i].id;
+  if (cur !== i){ cur = i; mark(false); }
+  const b = e.target.closest('[data-act]'); if (!b) return;
+  if (b.dataset.act === 'play') play(id, false);
+  else if (b.dataset.act === 'adopt') adopt(id, b.dataset.src);
+  else if (b.dataset.act === 'status') setStatus(id, b.dataset.s);
+});
+$('list').addEventListener('input', e => {
+  const f = e.target.dataset.f; if (!f) return;
+  const id = shown[+e.target.closest('.card').dataset.i].id;
+  const patch = {[f]: e.target.value};
+  if (f === 'text'){
+    const r = byId[id];
+    patch.source = e.target.value === r.large_v3 ? 'large_v3' : e.target.value === r.medium_en ? 'medium_en' : 'edited';
+    if (st(id) === 'todo' && e.target.value.trim()) patch.status = 'confirmed';
+  }
+  const before = st(id);
+  upd(id, patch, false);
+  if (st(id) !== before){ const el = document.getElementById('c_'+id); el.querySelector('.status').outerHTML = statusChip(id);
+    el.querySelectorAll('.st button').forEach(x => x.classList.toggle('sel', x.dataset.s === st(id))); }
+});
+$('list').addEventListener('focusin', e => { const card = e.target.closest('.card'); if (card && +card.dataset.i !== cur){ cur = +card.dataset.i; mark(false); } });
+
+document.addEventListener('keydown', e => {
+  const typing = /^(TEXTAREA|INPUT|SELECT)$/.test(e.target.tagName) && e.target.type !== 'checkbox';
+  if (typing){
+    if (e.key === 'Escape'){ e.target.blur(); }
+    else if (e.key === 'Enter' && e.target.dataset.f && !e.shiftKey){ e.preventDefault(); e.target.blur(); }
+    return;
+  }
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  if (!shown.length) return;
+  const id = shown[cur] && shown[cur].id;
+  const k = e.key.toLowerCase();
+  if (k === 'j' || e.key === 'ArrowDown'){ e.preventDefault(); go(1); }
+  else if (k === 'k' || e.key === 'ArrowUp'){ e.preventDefault(); go(-1); }
+  else if (e.key === ' '){ e.preventDefault(); play(id, false); }
+  else if (k === 'r'){ play(id, true); }
+  else if (e.key === '1'){ adopt(id, 'large_v3'); }
+  else if (e.key === '2'){ adopt(id, 'medium_en'); }
+  else if (k === 'c'){ setStatus(id, 'confirmed'); }
+  else if (k === 'h'){ setStatus(id, 'hold'); }
+  else if (k === 'n'){ setStatus(id, 'nospeech'); }
+  else if (e.key === 'Enter'){ e.preventDefault(); const t = document.querySelector('#c_'+CSS.escape(id)+' textarea'); if (t){ t.focus(); t.selectionStart = t.selectionEnd = t.value.length; } }
+});
+
+['fCat','fFlag'].forEach(x => $(x).addEventListener('change', () => { cur = 0; savePrefs(); render(); window.scrollTo(0,0); }));
+$('fq').addEventListener('input', () => { cur = 0; render(); });
+$('rate').addEventListener('change', () => { audio.playbackRate = parseFloat($('rate').value); savePrefs(); });
+$('autoplay').addEventListener('change', savePrefs);
+
+// ---------- export / import ----------
+function stamp(){ const d = new Date(), p = n => String(n).padStart(2,'0'); return d.getFullYear()+p(d.getMonth()+1)+p(d.getDate())+'_'+p(d.getHours())+p(d.getMinutes()); }
+function download(name, text, type){
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], {type})); a.download = name;
+  document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+}
+function reviewedRows(){
+  return recs.map(r => ({id:r.id, category:r.category, seconds:r.seconds, member:r.member, archive:r.archive,
+    large_v3:r.large_v3, medium_en:r.medium_en, agreement:r.agreement, flags:r.flags.join(';'),
+    status: st(r.id), confirmed_english: (rev[r.id]||{}).text || '', source: (rev[r.id]||{}).source || '',
+    memo: (rev[r.id]||{}).memo || '', auto: (rev[r.id]||{}).auto || '', updated: (rev[r.id]||{}).t || ''}));
+}
+$('exportJson').addEventListener('click', () => {
+  const out = {schema:'kfc_director_speech_listen_review_v1', exported_at:new Date().toISOString(),
+    generated_from:D.generated_from, note:'human listening review; English only; no translation approval implied',
+    counts:Object.fromEntries(Object.keys(STATUS).map(s => [s, recs.filter(r => st(r.id)===s).length])),
+    records: reviewedRows()};
+  download('director_speech_review_'+stamp()+'.json', JSON.stringify(out, null, 1), 'application/json');
+});
+$('exportCsv').addEventListener('click', () => {
+  const rows = reviewedRows(), cols = Object.keys(rows[0]);
+  const q = v => { v = String(v); return /[",\n]/.test(v) ? '"'+v.replace(/"/g,'""')+'"' : v; };
+  download('director_speech_review_'+stamp()+'.csv', '﻿' + [cols.join(',')].concat(rows.map(r => cols.map(c => q(r[c])).join(','))).join('\r\n'), 'text/csv');
+});
+$('importBtn').addEventListener('click', () => $('importFile').click());
+$('importFile').addEventListener('change', async e => {
+  const f = e.target.files[0]; if (!f) return;
+  try {
+    const j = JSON.parse(await f.text());
+    if (j.schema !== 'kfc_director_speech_listen_review_v1') throw new Error('이 페이지에서 내보낸 JSON이 아닙니다.');
+    let n = 0;
+    j.records.forEach(r => { if (byId[r.id] && (r.status !== 'todo' || r.confirmed_english || r.memo)){
+      rev[r.id] = {text:r.confirmed_english, source:r.source, memo:r.memo, status:r.status, t:r.updated || new Date().toISOString()};
+      if (r.auto) rev[r.id].auto = r.auto; n++; } });
+    persist(); render(); alert(n + '개 항목을 가져왔습니다.');
+  } catch(err){ alert('가져오기 실패: ' + err.message); }
+  e.target.value = '';
+});
+
+render();
+})();
+</script>
+</body>
+</html>

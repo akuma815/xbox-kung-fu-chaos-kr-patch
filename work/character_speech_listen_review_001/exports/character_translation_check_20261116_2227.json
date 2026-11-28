@@ -1,0 +1,25 @@
+{
+ "schema": "kfc_character_translation_check_v1",
+ "exported_at": "2026-11-16T13:27:05.182Z",
+ "drafts": [
+  "character-speech-draft-001"
+ ],
+ "note": "human translation check of character-speech drafts",
+ "counts": {
+  "total": 490,
+  "flagged": 108,
+  "decided": 1
+ },
+ "records": [
+  {
+   "id": "cap_cha_statsc_04",
+   "en": "When I want done, look for trouble! What you going to do?",
+   "ko_draft": "내가 끝장내고 싶을 땐 문제를 찾아다니지! 어쩔 건데?",
+   "ko": "이 원톤 님이 시비를 걸면, 넌 어쩔 건데?",
+   "status": "edit",
+   "memo": "",
+   "check": "원문 비문: 앞 문장 뜻이 불분명해 의역",
+   "updated": "2026-11-15T14:22:52.565Z"
+  }
+ ]
+}

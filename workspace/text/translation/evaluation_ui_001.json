@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "purpose": "bounded_representative_UI_evaluation_not_production_translation",
+  "scope": "8 independent title/menu labels; no dialogue or full first draft",
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "human_evaluation": "PENDING; not requested as a blocker for independent technical work",
+  "terminology_state": "all new naming choices remain candidates",
+  "voice_scope": "UI labels only; no character voice or comedy style adopted",
+  "product_build_input": false,
+  "runtime_or_layout_approval": false,
+  "entries": [
+    {
+      "id": "global_en:IDS_BUTTON_SELECT",
+      "source_record_key": "IDS_BUTTON_SELECT",
+      "source_line_sha256": "847697ce6ee43716988d12f2f7f824f1ad941c19e176c2b588365bb05f876e44",
+      "candidate_text": "선택",
+      "alternatives": [],
+      "rationale": "기본 선택 동작. 원래 버튼 아이콘과 별도인 문구입니다.",
+      "state": "needs_human_review",
+      "selected": false,
+      "distribution_eligible": false,
+      "context_evidence": "workspace/text/reports/translation_context_001/context_index.json"
+    },
+    {
+      "id": "global_en:IDS_ATTRACT_BUTTON",
+      "source_record_key": "IDS_ATTRACT_BUTTON",
+      "source_line_sha256": "e728eb023b7a194a427fae84f22012cdfda8c8990fe5da0c933f6fd3cb9dfe3a",
+      "candidate_text": "START 버튼을 눌러 시작",
+      "alternatives": [],
+      "rationale": "타이틀의 시작 안내. 물리 START 명칭을 그대로 유지합니다.",
+      "state": "needs_human_review",
+      "selected": false,
+      "distribution_eligible": false,
+      "context_evidence": "workspace/text/reports/translation_context_001/context_index.json"
+    },
+    {
+      "id": "global_en:IDS_MAIN_MENU_TITLE",
+      "source_record_key": "IDS_MAIN_MENU_TITLE",
+      "source_line_sha256": "5fecf4f15969127c27151604af69815fd96f225f37e7ad9aa83c053ab200b0d8",
+      "candidate_text": "쿵푸 카오스",
+      "alternatives": [],
+      "rationale": "사용자가 요청한 게임 제목 표기 후보입니다. 영상 로고 편집과는 별개입니다.",
+      "state": "needs_human_review",
+      "selected": false,
+      "distribution_eligible": false,
+      "context_evidence": "workspace/text/reports/translation_context_001/context_index.json"
+    },
+    {
+      "id": "global_en:IDS_MAIN_MENU_BUTTON_OPTIONS",
+      "source_record_key": "IDS_MAIN_MENU_BUTTON_OPTIONS",
+      "source_line_sha256": "de0e9a9f6835ef7f3ba65291548b3590da567fc1bdf5a01dd900943abe12d055",
+      "candidate_text": "게임 설정",
+      "alternatives": [],
+      "rationale": "메인 메뉴의 gameoptions.fes 진입 항목입니다.",
+      "state": "needs_human_review",
+      "selected": false,
+      "distribution_eligible": false,
+      "context_evidence": "workspace/text/reports/translation_context_001/context_index.json"
+    },
+    {
+      "id": "global_en:IDS_MAIN_MENU_BUTTON_BATTLE",
+      "source_record_key": "IDS_MAIN_MENU_BUTTON_BATTLE",
+      "source_line_sha256": "2f6d5e3d681b4fa3fbf89bae1882755d0754cd329d7900b8520514a7000a2542",
+      "candidate_text": "대전",
+      "alternatives": [
+        "대전 게임"
+      ],
+      "rationale": "메인 메뉴의 battlemode.fes 진입 항목입니다. 최종 모드 명칭은 검토 대상입니다.",
+      "state": "needs_human_review",
+      "selected": false,
+      "distribution_eligible": false,
+      "context_evidence": "workspace/text/reports/translation_context_001/context_index.json"
+    },
+    {
+      "id": "global_en:IDS_MAIN_MENU_BUTTON_TRAIN",
+      "source_record_key": "IDS_MAIN_MENU_BUTTON_TRAIN",
+      "source_line_sha256": "3b07d395a695cd547916fe6598ee9ffe66e84fc7045233a9b512738877c58e9b",
+      "candidate_text": "리허설",
+      "alternatives": [
+        "기술 연습"
+      ],
+      "rationale": "영화 제작이라는 원작의 이름을 보존한 후보입니다. 훈련 기능과 명칭 선택을 구분합니다.",
+      "state": "needs_human_review",
+      "selected": false,
+      "distribution_eligible": false,
+      "context_evidence": "workspace/text/reports/translation_context_001/context_index.json"
+    },
+    {
+      "id": "global_en:IDS_MAIN_MENU_BUTTON_SPECIAL",
+      "source_record_key": "IDS_MAIN_MENU_BUTTON_SPECIAL",
+      "source_line_sha256": "a33a9f4d05c99593d92ebfa5e3f7f2773b78cc35cbb3f6943115ea91fae04173",
+      "candidate_text": "특별 수록",
+      "alternatives": [
+        "스페셜 피처"
+      ],
+      "rationale": "보너스 콘텐츠의 영화/DVD식 이름을 살린 후보입니다.",
+      "state": "needs_human_review",
+      "selected": false,
+      "distribution_eligible": false,
+      "context_evidence": "workspace/text/reports/translation_context_001/context_index.json"
+    },
+    {
+      "id": "global_en:IDS_MAIN_MENU_BUTTON_FREE",
+      "source_record_key": "IDS_MAIN_MENU_BUTTON_FREE",
+      "source_line_sha256": "c936fd2f6fb4213541e6c7f09d6a1ad1aad1d916038ee361b4c87dd8f21d414f",
+      "candidate_text": "자유 연습",
+      "alternatives": [
+        "프리스타일"
+      ],
+      "rationale": "trainingcharacterfree.fes 및 START_GAME_TRAINING과 연결된 자유 훈련 항목입니다. 원문 명칭 유지안과 비교가 필요합니다.",
+      "state": "needs_human_review",
+      "selected": false,
+      "distribution_eligible": false,
+      "context_evidence": "workspace/text/reports/translation_context_001/context_index.json"
+    }
+  ],
+  "candidate_hangul_repertoire": {
+    "unique_syllables_including_alternatives": 39,
+    "syllables": "게기눌대러록리버별선설셜수술스습시연오유을일임자작전정처카쿵타택특튼페푸프피허",
+    "runtime_coverage": "NOT_ESTABLISHED; single-glyph PoC does not cover this sample"
+  }
+}

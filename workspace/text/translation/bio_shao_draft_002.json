@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "draft_id": "bio-shao-draft-002",
+  "purpose": "complete_profile_prose_proposals_with_original_physical_row_links_not_reinsertion_input",
+  "source_baseline": "workspace/text/source/frontend_en_longtext_001.json",
+  "source_baseline_sha256": "d69e1fe98619208069358ccc2ac28f4526df8332c21780d7bade09e70d77478f",
+  "source_asset": "specialcasttextang.inf",
+  "source_asset_sha256": "c0cd0953d06300a9e0dfe6e6f9264066a0747064784abd3eea13644fe9a9b9be",
+  "source_context": "work/analysis/character_bio_context_001.json",
+  "source_context_sha256": "a3904392a1a7c75bbdff4062e20a48e21538ecbd328edbc94a6fa4add58e6667",
+  "name_draft": "workspace/text/translation/character_names_draft_002.json",
+  "name_draft_sha256": "086a0d2027358fb0ff2b1b69e1fdb5f47db2e73059d01a4375574352f0489764",
+  "entries": [
+    {
+      "context_unit_id": "shao_bio_context_001/display_name",
+      "wording_id": "bio-shao-draft-002:display_name",
+      "original_row_ids": [
+        "front_end_en/specialcasttextang.inf@000000d2"
+      ],
+      "source_raw_sha256": "68ed7d9387af2ab17c5d3e2feffa32d353c3f84681f45c63938fbd34135a91c5",
+      "draft_prose": "샤오 팅",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "previous_wording_id": "bio-shao-draft-001:display_name"
+    },
+    {
+      "context_unit_id": "shao_bio_context_001/age_label",
+      "wording_id": "bio-shao-draft-002:age_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextang.inf@000000f4"
+      ],
+      "source_raw_sha256": "53a1fe8c4fcc694ef788cb65cb979da2ddb1126e3cb2307d8c36a87a79c0fbf1",
+      "draft_prose": "나이:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "previous_wording_id": "bio-shao-draft-001:age_label"
+    },
+    {
+      "context_unit_id": "shao_bio_context_001/age_value",
+      "wording_id": "bio-shao-draft-002:age_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextang.inf@00000108"
+      ],
+      "source_raw_sha256": "87b8f71ff98f4455453e8c79a74111f3855cafb0b7f5483166732e780b6f9c57",
+      "draft_prose": "중년의 위기.",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "previous_wording_id": "bio-shao-draft-001:age_value"
+    },
+    {
+      "context_unit_id": "shao_bio_context_001/born_label",
+      "wording_id": "bio-shao-draft-002:born_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextang.inf@00000138"
+      ],
+      "source_raw_sha256": "0b7d7eeee74580766311d9a3f826037085d958da34394d03899d678a0414147f",
+      "draft_prose": "출생:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "previous_wording_id": "bio-shao-draft-001:born_label"
+    },
+    {
+      "context_unit_id": "shao_bio_context_001/born_value",
+      "wording_id": "bio-shao-draft-002:born_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextang.inf@0000014e"
+      ],
+      "source_raw_sha256": "02c7989b0dba0b7c5a7c6c07158ac31deb958bfea11912d782d246b853042d86",
+      "draft_prose": "쥐띠.",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "previous_wording_id": "bio-shao-draft-001:born_value"
+    },
+    {
+      "context_unit_id": "shao_bio_context_001/sign_label",
+      "wording_id": "bio-shao-draft-002:sign_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextang.inf@0000017e"
+      ],
+      "source_raw_sha256": "ca553a3d63a780fdd9526596cc50c2591574c06a0ab4fa8254e7304b3df1c874",
+      "draft_prose": "별자리:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "previous_wording_id": "bio-shao-draft-001:sign_label"
+    },
+    {
+      "context_unit_id": "shao_bio_context_001/sign_value",
+      "wording_id": "bio-shao-draft-002:sign_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextang.inf@00000194"
+      ],
+      "source_raw_sha256": "ac24c9d3becb361c8b89b9b6705e1316c4c23c793a3c8ec1c8f9e17b5ceb4a30",
+      "draft_prose": "처녀자리.",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "previous_wording_id": "bio-shao-draft-001:sign_value"
+    },
+    {
+      "context_unit_id": "shao_bio_context_001/hobbies_label",
+      "wording_id": "bio-shao-draft-002:hobbies_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextang.inf@000001b0"
+      ],
+      "source_raw_sha256": "315a0388506eeeb5d4993f7042e8f63db4dc39aeba382d384dfead28019a4b5d",
+      "draft_prose": "취미:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "previous_wording_id": "bio-shao-draft-001:hobbies_label"
+    },
+    {
+      "context_unit_id": "shao_bio_context_001/hobbies_value",
+      "wording_id": "bio-shao-draft-002:hobbies_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextang.inf@000001cc",
+        "front_end_en/specialcasttextang.inf@00000210"
+      ],
+      "source_raw_sha256": "b7611c39a843f456f43bebc71d27233ad72e504e4a3dba0719fb942b7677145b",
+      "draft_prose": "남 비판하기, 치료받기, 여자 밝히기.",
+      "questions": [
+        "Therapy는 구체적 치료 종류나 진단이 없어 치료받기로 넓게 옮겼다. Womanizing의 희화화된 어조는 사람 검토 대상이다."
+      ],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "previous_wording_id": "bio-shao-draft-001:hobbies_value"
+    },
+    {
+      "context_unit_id": "shao_bio_context_001/possession_label",
+      "wording_id": "bio-shao-draft-002:possession_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextang.inf@0000022e"
+      ],
+      "source_raw_sha256": "e801f7707dad968953b3ab60d543bea14168978a0fb4aa18dd3ff1cc17c6e746",
+      "draft_prose": "세상에서 가장 소중한 소유물:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "previous_wording_id": "bio-shao-draft-001:possession_label"
+    },
+    {
+      "context_unit_id": "shao_bio_context_001/possession_value",
+      "wording_id": "bio-shao-draft-002:possession_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextang.inf@0000027c",
+        "front_end_en/specialcasttextang.inf@000002c8"
+      ],
+      "source_raw_sha256": "8221f99dab2e0c4a04b155cad6d9b059d28767ffd22533655862f85c106802a6",
+      "draft_prose": "\"최고의 자막 색상 선정\" 부문 원더링 아이 영화상.",
+      "questions": [
+        "상은 자막 전체나 번역의 우수성이 아니라 자막 색상 선정 부문이다. Wandering Eye는 원더링 아이라는 고유명 음차 후보이며 의도된 여성 편력 말장난은 확정하지 않았다."
+      ],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "previous_wording_id": "bio-shao-draft-001:possession_value"
+    },
+    {
+      "context_unit_id": "shao_bio_context_001/film_history_label",
+      "wording_id": "bio-shao-draft-002:film_history_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextang.inf@00000310"
+      ],
+      "source_raw_sha256": "644d075b0461fe843d57515ead7a4cb6ffe95956dc81cda7474b9480c9c451e2",
+      "draft_prose": "영화 경력:",
+      "questions": [
+        "원문 Film History에 맞춰 직무를 새로 단정하지 않는 넓은 라벨을 택했다. 영화와 비디오를 함께 다루는 제목으로서 자연스러움은 사람 검토 대상이다."
+      ],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "previous_wording_id": "bio-shao-draft-001:film_history_label"
+    },
+    {
+      "context_unit_id": "shao_bio_context_001/film_history_value",
+      "wording_id": "bio-shao-draft-002:film_history_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextang.inf@00000336",
+        "front_end_en/specialcasttextang.inf@00000380",
+        "front_end_en/specialcasttextang.inf@000003c6",
+        "front_end_en/specialcasttextang.inf@00000406",
+        "front_end_en/specialcasttextang.inf@0000044a",
+        "front_end_en/specialcasttextang.inf@00000484",
+        "front_end_en/specialcasttextang.inf@000004c8",
+        "front_end_en/specialcasttextang.inf@0000050c",
+        "front_end_en/specialcasttextang.inf@00000550",
+        "front_end_en/specialcasttextang.inf@00000592",
+        "front_end_en/specialcasttextang.inf@000005d2",
+        "front_end_en/specialcasttextang.inf@00000616",
+        "front_end_en/specialcasttextang.inf@0000065a",
+        "front_end_en/specialcasttextang.inf@0000069c",
+        "front_end_en/specialcasttextang.inf@000006d8",
+        "front_end_en/specialcasttextang.inf@0000071a",
+        "front_end_en/specialcasttextang.inf@00000764",
+        "front_end_en/specialcasttextang.inf@000007ac"
+      ],
+      "source_raw_sha256": "72ff2266db7be3df29b42035d87d2150ad443814f1d58afbd757883917d8d5bf",
+      "draft_prose": "팅의 홍콩 액션 영화에는 줄거리라고는 전혀 없는 \"쿵푸 영화: 쿵푸에 관한 영화\", 7세기 전사왕 우 팅의 흥망성쇠를 그린 대서사극 \"절규하는 주먹: 역사의 전설\"이 있다. 우 팅은 모든 백성을 자신과 함께 묻으라는 명령을 내려 제국의 몰락을 자초한다. 또 우아한 만찬이 폭력과 뒤엎어진 그릇들로 끝나는 \"부러진 지팡이가 아버지를 집에 붙잡아 두다\"와, 귀신 들린 웍을 가진 요리사가 주인공인 아시아 서부극 \"불발과 규율의 날개를 단 분노\"도 있다.",
+      "questions": [
+        "우 팅은 영화 속7세기 전사왕이며 감독 샤오 팅의 별명이나 명시된 배역이 아니다. 독립된 음차 후보로 표시한다.",
+        "영화 제목 네 개는 공식 한국어 표기가 없는 개별 번역 후보다. 실제 영화의 패러디라고 단정하거나 불어판에 추가된 부러진 팔을 옮기지 않았다.",
+        "사람을 산 채로 묻었다거나 이미 매장이 실행됐다고 단정하지 않는다. 명령과 제국 몰락의 인과를 유지했다.",
+        "이 초안은 논리 문단이며 한 물리 행으로 삽입하면 안 된다. 원문 영화 순서를 유지한 별도 줄 배치가 필요하다."
+      ],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "previous_wording_id": "bio-shao-draft-001:film_history_value"
+    }
+  ],
+  "logical_units": 13,
+  "source_physical_rows": 48,
+  "physical_rows_selected_for_product_build": 0,
+  "source_reflow_performed": false,
+  "source_controls_preserved_in_context": true,
+  "prose_contains_runtime_controls": false,
+  "consumer_followup": "work/analysis/character_bio_consumer_001.json",
+  "independent_review": "pending_targeted_revision_check",
+  "human_approval": false,
+  "distribution_eligible": false,
+  "runtime_verified": false,
+  "selected_for_build": false,
+  "known_gates": [
+    "Raw original declarations, style controls, blank rows and exact CRLF are untouched.",
+    "Logical reading groups are not adopted runtime rows.",
+    "A separate renderer-aware target layout is required before insertion; no automatic wrapping assumed.",
+    "Film names, wordplay, narrator register and new role names are unapproved."
+  ],
+  "previous_draft_path": "workspace/text/translation/bio_shao_draft_001.json",
+  "previous_draft_sha256": "5e0aec5cda65f92ff9f338e7a174eb856ecd7be753cebb0c86b4e9350dea3709",
+  "independent_previous_review": "work/analysis/bio_shao_review_001.json",
+  "independent_previous_review_sha256": "c497b53582eba08c0f8e0ee862ab66e4695734edd9ff9718f2003fd7ef2f25ba",
+  "individual_revisions": [
+    {
+      "context_unit_id": "shao_bio_context_001/film_history_label",
+      "previous_wording_id": "bio-shao-draft-001:film_history_label",
+      "current_wording_id": "bio-shao-draft-002:film_history_label",
+      "before": "출연·제작 영화:",
+      "after": "영화 경력:",
+      "reason": "Remove unsupported acting/production duties and avoid excluding video appearances.",
+      "decision": "individual_author_revision_not_rule_based_bulk_transformation"
+    }
+  ],
+  "consumer_evidence": "work/analysis/character_bio_consumer_001.json",
+  "consumer_evidence_sha256": "e56de2b9b97dfdd445ebfde8ba6be418586d64843977a7d2ab780d717eea7a2c"
+}

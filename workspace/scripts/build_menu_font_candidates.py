@@ -1,0 +1,123 @@
+"""Static unapproved ORNATE/SIMPLE candidates; no TXD/JAM/ISO writes."""
+import argparse, hashlib, io, json, struct, sys
+from pathlib import Path
+import PIL
+from PIL import Image, ImageDraw, ImageFont, features
+from fontTools.ttLib import TTFont
+from build_ui_font_candidate import sha, require, checked, records, code, lookup, rect, bc3
+ROOT = Path(__file__).resolve().parents[2]
+DEMAND = 'work/analysis/ui_font_requirements_002.json'
+DEMAND_SHA = '83a62694f72e5395aa652baf129bd074e1782f88d868ea8c9b17be236f4f6b2c'
+TXD = 'extracted/jam/global_en/global_en.txd'
+TXD_SHA = '07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194'
+FONT = ROOT.parents[1]/'Font/Galmuri11.ttf'
+FONT_SHA = '2c709890595668f7bdb6df408420fda957dde0288e95b31a1cc17a2ab98b4b4f'
+PROFILES = {'ornate': (31,512,24,28,36,1205916,'93dad7d728b1546a0f93badbc83edbc1933e5a082414072907f86c012053ac1b'), 'simple': (23,256,16,20,28,1567260,'118cef59396720c070ea424a4202f019929a234e6b9d6e0c70aaab921a0f7520')}
+def js(v): return (json.dumps(v,ensure_ascii=False,indent=2)+'\n').encode('utf-8')
+def build_data():
+    inputs={DEMAND:DEMAND_SHA,TXD:TXD_SHA}
+    demand=json.loads(checked(ROOT/DEMAND,DEMAND_SHA)); txd=checked(ROOT/TXD,TXD_SHA)
+    require(demand['unique_wording_count']==63 and not demand['design_approved'] and not demand['distribution_eligible'],'Demand policy/scope')
+    for path,meta in demand['drafts'].items():
+        inputs[path]=meta['sha256']; draft=json.loads(checked(ROOT/path,meta['sha256']))
+        require(len(draft['entries'])==meta['count'],'Draft count')
+        require(all(e.get('selected_for_build',draft.get('selected_for_build')) is False and e.get('distribution_eligible',draft.get('distribution_eligible')) is False and e.get('human_approval',draft.get('human_approval'))=='not_received' for e in draft['entries']),'Draft approval policy')
+    # Guard the complete source provenance recorded by the demand contract.
+    for path,h in demand['source_hashes'].items():
+        if isinstance(h,dict): h=h['sha256']
+        checked(ROOT/path,h); inputs[path]=h
+    fontbytes=checked(FONT,FONT_SHA)
+    with TTFont(io.BytesIO(fontbytes)) as tt:
+        cmap=tt.getBestCmap()
+        license_text='\n'.join(n.toUnicode() for n in tt['name'].names if n.nameID in (0,13,14) and n.platformID in (0,3))
+        require('OFL' in license_text or 'Open Font License' in license_text,'License metadata')
+        font_versions=sorted({n.toUnicode() for n in tt['name'].names if n.nameID==5})
+    assets={}; reports={}
+    for family,(metric,oldh,size,cw,ch,offset,abcsha) in PROFILES.items():
+        path=f'extracted/jam/global_en/fe_font_{family}.abc'; inputs[path]=abcsha
+        abc=checked(ROOT/path,abcsha); old=records(abc); h=oldh*2; sampleh=metric+2
+        require(len(old)==225 and [code(r) for r in old[1:]]==list(range(32,256)),'Original repertoire')
+        require(struct.unpack_from('<3I',abc,4)==(metric,512,oldh),'Original geometry')
+        for r in old:
+            x0,y0,x1,y1=rect(r,oldh)
+            require(y1-y0==sampleh and x1-x0==struct.unpack_from('<h',r,18)[0]+2,'Original crop convention')
+        req=demand['per_font_requirements']['FONT_'+family.upper()]
+        needed=[int(c[2:],16) for c in req['codepoints']]
+        require(needed==sorted(set(map(ord,req['characters']))),'Demand set mismatch')
+        additions=sorted(set(needed)-set(map(code,old[1:])))
+        require(all(c in cmap and cmap[c]!='.notdef' for c in additions),'Missing CMAP')
+        nbytes=512*oldh
+        native=txd[offset:offset+128+nbytes]
+        require(struct.unpack_from('<2I',native)==(21,nbytes+116),'Native bounds')
+        require(struct.unpack_from('<2I',native,12)==(1,92+nbytes),'Struct bounds')
+        require(struct.unpack_from('<I',native,24)[0]==5,'Xbox platform')
+        require(native[32:64].split(b'\0')[0]==('fe_font_'+family).encode(),'Texture name')
+        require(struct.unpack_from('<IHHHHBBBBI',native,96)==(1280,1,0,512,oldh,32,1,4,15,nbytes),'Texture header')
+        original=native[116:116+nbytes]; tail=native[116+nbytes:]
+        require(len(tail)==12 and struct.unpack_from('<2I',tail)==(3,0),'Extension bounds')
+        original_image=Image.frombytes('RGBA',(512,oldh),original,'bcn',3)
+        lower=Image.new('RGBA',(512,oldh),(255,255,255,0)); font=ImageFont.truetype(io.BytesIO(fontbytes),size)
+        cols=512//cw; capacity=cols*(oldh//ch)
+        require(len(additions)<=capacity,'Capacity overflow')
+        new=[]; glyphs=[]
+        for i,c in enumerate(additions):
+            x,y=(i%cols)*cw,(i//cols)*ch
+            tile=Image.new('RGBA',(cw,ch),(255,255,255,0)); ImageDraw.Draw(tile).text((2,5),chr(c),font=font,fill=(255,255,255,255))
+            box=tile.getchannel('A').getbbox()
+            require(box and box[0]>0 and box[1]>0 and box[2]<cw and box[3]<sampleh,'Empty/clipped glyph U+%04X'%c)
+            lower.paste(tile,(x,y))
+            new.append(struct.pack('<4f3hH',x/511,(y+oldh)/(h-1),(x+cw-1)/511,(y+oldh+sampleh-1)/(h-1),0,cw-2,cw-2,c))
+            glyphs.append(dict(codepoint=c,character=chr(c),allocation=[x,y+oldh,cw,ch],sample=[x,y+oldh,cw,sampleh],ink_bbox=list(box)))
+        lowerblocks=bc3(lower); require(lowerblocks==bc3(lower),'BC3 reproducibility')
+        pixels=original+lowerblocks; image=Image.frombytes('RGBA',(512,h),pixels,'bcn',3)
+        require(image.crop((0,0,512,oldh)).tobytes()==original_image.tobytes(),'Top pixels changed')
+        modified=[]
+        for r in old:
+            r2=bytearray(r)
+            for off in (4,12): struct.pack_into('<f',r2,off,struct.unpack_from('<f',r,off)[0]*(oldh-1)/(h-1))
+            r2=bytes(r2)
+            require(r2[:4]==r[:4] and r2[8:12]==r[8:12] and r2[16:]==r[16:],'Old U/metrics/code changed')
+            require(rect(r,oldh)==rect(r2,h),'Old crop coordinates changed')
+            require(original_image.crop(rect(r,oldh)).tobytes()==image.crop(rect(r2,h)).tobytes(),'Old crop pixels changed')
+            modified.append(r2)
+        allrecords=modified+new
+        require([code(r) for r in allrecords[1:]]==sorted(set(code(r) for r in allrecords[1:])),'Ordering/duplicates')
+        expected={code(r):r for r in allrecords[1:]}
+        for c in range(65536): require(lookup(allrecords,c)==expected.get(c,allrecords[0]),'uint16 lookup regression')
+        require(set(additions)==set(expected)-set(range(32,256)) and set(needed)<=set(expected),'Exact demand coverage')
+        for r in allrecords:
+            x0,y0,x1,y1=rect(r,h); require(0<=x0<x1<=512 and 0<=y0<y1<=h,'UV bounds')
+        for r in new: require(image.crop(rect(r,h)).getchannel('A').getbbox(),'Compressed empty glyph')
+        header=bytearray(abc[:28]); struct.pack_into('<I',header,12,h); struct.pack_into('<H',header,22,max(expected)); struct.pack_into('<I',header,24,len(allrecords))
+        finalabc=bytes(header)+b''.join(allrecords)
+        th=bytearray(native[:116]); struct.pack_into('<I',th,4,116+len(pixels)); struct.pack_into('<I',th,16,92+len(pixels)); struct.pack_into('<H',th,106,h); struct.pack_into('<I',th,112,len(pixels))
+        finalnative=bytes(th)+pixels+tail
+        require(records(finalabc)==allrecords and finalabc[4:12]==abc[4:12],'ABC serialization')
+        require(len(finalnative)==12+struct.unpack_from('<I',finalnative,4)[0] and 24+struct.unpack_from('<I',finalnative,16)[0]==len(finalnative)-12,'Native serialization bounds')
+        png=io.BytesIO(); image.save(png,format='PNG')
+        outputs={f'fe_font_{family}.abc':finalabc,f'fe_font_{family}.native_texture.bin':finalnative,'atlas.bc3':pixels,'atlas_preview.png':png.getvalue(),'glyph_map.json':js(glyphs)}
+        for name,data in outputs.items(): assets[family+'/'+name]=data
+        reports[family]=dict(font_index=req['english_original_asset']['font_index'],required_codepoints=needed,new_codepoints=additions,new_glyphs=len(new),hangul=sum(0xAC00<=c<=0xD7A3 for c in additions),original_records=225,final_records=len(allrecords),atlas=[512,h],metric_height=metric,sample_height=sampleh,allocation=[cw,ch],font_size=size,draw_origin=[2,5],advance=cw-2,capacity=capacity,unused_slots=capacity-len(new),old_bc3_preserved=nbytes,old_bc3_sha256=sha(original),old_pixel_crops_equal=225,old_metrics_and_codes_preserved=225,lookup_checks=65536,cmap_coverage=len(new),compressed_nonempty=len(new),uv_transform=f'V * {oldh-1} / {h-1}; U unchanged',outputs={k:dict(bytes=len(v),sha256=sha(v)) for k,v in outputs.items()})
+    for p,h in inputs.items(): checked(ROOT/p,h)
+    checked(FONT,FONT_SHA)
+    report=dict(status='STATIC_ONLY_UNAPPROVED_ENGINEERING_CANDIDATE',runtime_verified=False,design_approved=False,distribution_eligible=False,demand_sha256=DEMAND_SHA,draft_entries=63,inputs=inputs,font=dict(path=str(FONT),sha256=FONT_SHA,versions=font_versions,license='SIL OFL 1.1',license_url='https://github.com/quiple/galmuri/blob/main/ofl.md',license_metadata=license_text),families=reports,dependencies=dict(python=sys.version.split()[0],pillow=PIL.__version__,freetype=features.version('freetype2')),limits=['No container/ISO repack or runtime work.','Galmuri profiles are engineering candidates, not approved original-style matches.','Pixel-crop equality does not prove GPU filtering/sampling equivalence.','Baseline, legibility, spacing, actual texture loading, residency, upload and geometry interaction remain unverified.','63 draft entries only; dynamic values, implicit subtitles and full corpus not covered.','Conditional lock SIMPLE demand retained; exact lock-key join unresolved.'])
+    assets['verification.json']=js(report)
+    return assets,report
+
+def write_outputs(out,assets):
+    require(out.is_relative_to((ROOT/'work').resolve()) and out!=(ROOT/'work').resolve(),'Output outside work child')
+    if out.exists(): raise FileExistsError('Refuse output collision: '+str(out))
+    out.mkdir(parents=True,exist_ok=False)
+    for name,data in assets.items():
+        target=out/name; target.parent.mkdir(parents=True,exist_ok=True)
+        with target.open('xb') as f: f.write(data)
+        require(target.read_bytes()==data,'Readback mismatch: '+name)
+
+def main():
+    parser=argparse.ArgumentParser(); parser.add_argument('--output-dir',default='work/font_menu_candidates_001'); parser.add_argument('--historical-001',action='store_true',help='Explicitly reproduce rejected historical sampling profile; never promote'); args=parser.parse_args()
+    if not args.historical_001: parser.error('001 has known old-glyph sampling drift. Use build_menu_font_candidates_002.py, or --historical-001 only for historical reproduction.')
+    out=(ROOT/args.output_dir).resolve()
+    if out.exists(): raise FileExistsError('Refuse output collision: '+str(out))
+    assets,report=build_data(); write_outputs(out,assets)
+    print(json.dumps({k:{a:b for a,b in v.items() if a in ('new_glyphs','hangul','final_records','capacity')} for k,v in report['families'].items()}))
+if __name__=='__main__': main()

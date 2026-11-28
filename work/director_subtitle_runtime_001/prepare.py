@@ -1,0 +1,80 @@
+"""Prepare a disposable xemu instance for a manual (user-played) ISO019 subtitle check. Does NOT launch.
+Copies: xemu.exe/BIOS/MCPX (from H:\\xemu-win-release, same pinned files as earlier trials), fresh dashboard-free HDD
+and disposable synthetic EEPROM (work/dashboard_free_hdd_candidate_001), ISO019. Writes an authored xemu.toml.
+Never reads the user's HDD, EEPROM, saves or xemu.toml.
+usage: python -B prepare.py [--audio] [--input keyboard|auto]"""
+import sys, hashlib, shutil, stat, json, tomllib
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+P = HERE.parents[1]
+I = HERE / (sys.argv[sys.argv.index('--name') + 1] if '--name' in sys.argv else 'instance')
+audio = '--audio' in sys.argv
+inp = sys.argv[sys.argv.index('--input') + 1] if '--input' in sys.argv else 'auto'
+BUILD = sys.argv[sys.argv.index('--build') + 1] if '--build' in sys.argv else 'poc_director_intro_sub_019'
+ISO = P / 'build' / BUILD / 'KungFuChaos_Integrated1014_DirectorIntroSub_Dev_019.iso'
+ISO_SHA = {'poc_director_intro_sub_019': 'ab3fcac2866cc1734183bb466b7093a6e8356a2d33e4c7f8c581eec6a3dc765c', 'poc_director_intro_sub_019b': '55c8fa1e608497ed9b24619ca4221fac07bcc991b7c8e7f6218c293091ed9890', 'poc_director_intro_sub_019c': 'c384ecef98006282270f92be8af6c551cd9c8e113e25de26478578fa78454b64', 'poc_director_intro_sub_019d': '513312f76a62cf2685aeb583b3ed8ef391d9ccb3a38e17eeaa4f8ec049d435f3', 'poc_director_intro_sub_019e': '6ecac26b12cec30d11680ad1cd71ad72380463b2e86ebad216fbb43e384082af', 'poc_director_intro_sub_019f': '74527283ac6bba098d127438acb97da09b5d095d0dca4a385940efc7de6dabec', 'poc_director_intro_sub_019g': 'ed2842aa7a0860799245fc0d0ea9b5502b082f99c83e9816d3b1285782c53b7c'}[BUILD]
+ASSETS = [
+    (Path(r'H:\xemu-win-release\xemu.exe'), 'xemu.exe', '7da537938ea2ac09f894186ba793c9ae51dff37c95903b0002273b8d363818b7', True),
+    (Path(r'H:\xemu-win-release\bios_retail_4627.bin'), 'bios.bin', '3d5fae186cb31b5a6331155e532ef63e493afd85d7af8576fb52c95d0ce0362c', True),
+    (Path(r'H:\xemu-win-release\mcpx_1.0.bin'), 'mcpx.bin', 'e99e3a772bf5f5d262786aee895664eb96136196e37732fe66e14ae062f20335', True),
+    (ISO, 'iso019.iso', ISO_SHA, True),
+    (P / 'work/dashboard_free_hdd_candidate_001/xbox_hdd_no_dashboard.qcow2', 'hdd.qcow2', '032f72e600775f4e85f77624f72e268c6bd409766b373fe1811421ba15f0032d', False),
+    (P / 'work/dashboard_free_hdd_candidate_001/test_eeprom_r1_disposable.bin', 'eeprom.bin', '05afc9b0f2c1b3fa98eb0e9921bf8ca6fe7bce46be6733ef2ec352143fd94f62', False),
+]
+for bad in ('xbox_hdd.qcow2', 'eeprom.bin', 'xemu.toml'):
+    assert not any(str(s).lower() == str(Path(r'H:\xemu-win-release') / bad).lower() for s, *_ in ASSETS), 'protected file'
+
+
+def sha(p):
+    with open(p, 'rb') as f: return hashlib.file_digest(f, 'sha256').hexdigest()
+
+
+I.mkdir(exist_ok=False); (I / 'screenshots').mkdir(); (I / 'games').mkdir()
+rec = []
+for src, name, h, ro in ASSETS:
+    assert sha(src) == h, 'identity ' + str(src)
+    dst = I / name
+    with open(src, 'rb') as f, open(dst, 'xb') as o: shutil.copyfileobj(f, o, 8 << 20)
+    assert sha(dst) == h, 'copy ' + name
+    if ro: dst.chmod(stat.S_IREAD)
+    rec.append(dict(source=str(src), dest=name, sha256=h))
+q = lambda p: str(p).replace('\\', '/')
+binding = "port1 = 'keyboard'" if inp == 'keyboard' else "port1 = ''"
+cfg = f"""[general]
+show_welcome = false
+screenshot_dir = '{q(I / 'screenshots')}'
+games_dir = '{q(I / 'games')}'
+skip_boot_anim = true
+[general.updates]
+check = false
+[input]
+auto_bind = {'false' if inp == 'keyboard' else 'true'}
+allow_vibration = false
+background_input_capture = false
+[input.bindings]
+{binding}
+[display]
+renderer = 'OPENGL'
+[display.window]
+startup_size = '1280x960'
+fullscreen_on_startup = false
+[audio]
+volume_limit = {'1.0' if audio else '0.0'}
+[net]
+enable = false
+[sys]
+mem_limit = '64'
+[sys.files]
+bootrom_path = '{q(I / 'mcpx.bin')}'
+flashrom_path = '{q(I / 'bios.bin')}'
+eeprom_path = '{q(I / 'eeprom.bin')}'
+hdd_path = '{q(I / 'hdd.qcow2')}'
+dvd_path = '{q(I / 'iso019.iso')}'
+[perf]
+cache_shaders = false
+"""
+tomllib.loads(cfg)
+(I / 'xemu.toml').write_text(cfg, encoding='utf-8')
+(I.parent / ('PREPARED_' + I.name + '.json')).write_text(json.dumps(dict(status='PREPARED_NOT_RUN', audio=audio, input=inp, assets=rec,
+    launch=[q(I / 'xemu.exe'), '-config_path', q(I / 'xemu.toml')]), indent=1) + '\n', encoding='utf-8')
+print('prepared', I)

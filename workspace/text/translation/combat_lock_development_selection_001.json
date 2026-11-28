@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "decision_id": "combat-lock-development-selection-001",
+  "created_utc": "2026-11-08T07:54:53.987305+00:00",
+  "authority": "Agent implementation selection under ongoing user-requested complete Korean localization and established development-only input policy; not human final wording/layout approval",
+  "scope": [
+    "global_en:LOCK_COMBAT_KILLS",
+    "global_en:LOCK_COMBAT_MOJO",
+    "global_en:LOCK_COMBAT_WOODEN_MAN",
+    "global_en:LOCK_COMBAT_POINTS"
+  ],
+  "baseline": "docs/development_selection_013.json",
+  "baseline_sha256": "df4be8a685d9dc4b382867a52db3d6a33143a61fbb8aeafe04bca632bbcc27cc",
+  "review": "work/combat_lock_route_review_001/review.json",
+  "review_sha256": "790890e1e031d695d877a5eca6a72768f21a3489773c368ddee123dde4125501",
+  "review_freeze": "work/combat_lock_route_review_001/PACKAGE_FREEZE.json",
+  "review_freeze_sha256": "c1d21f38d86d9e3ae8b0e3b459da6ce72ba9df2ce788ddd3c44fe3fb7cfa1e46",
+  "decision": "Adopt exactly four unchanged individually authored and independently reviewed drafts for the next cumulative development build. Retain all013 choices, including two LifeUp revisions. No automatic prose transformation or font/code change.",
+  "selected_count_after": 1014,
+  "held_source_count_after": 101,
+  "conditionally_known_draft_routes_after": 1014,
+  "unresolved_draft_routes_after": 18,
+  "entries": [
+    {
+      "id": "global_en:LOCK_COMBAT_KILLS",
+      "wording_id": "remaining-rewards-draft-001:global_en:LOCK_COMBAT_KILLS",
+      "source_key": "LOCK_COMBAT_KILLS",
+      "source_text": "Get 4 Stars On Legend Of The Drunken Bastards To Unlock",
+      "source_line_sha256": "afe01aa6aa292c739283d434b15e859ccf409d01157e40e689c3354e5115a450",
+      "draft_text": "‘어느 주정뱅이의 전설’에서 별 4개를 획득하면 해제",
+      "draft_text_utf8_sha256": "c50e247ad0b2389475817aefb060b2dbe341355ec60ea8c76d25cd18fe9c7c6d",
+      "draft_path": "work/remaining_rewards_package_001/draft.json",
+      "draft_sha256": "96d2a7440587055677d833379b7de1efebe8f1aefc26048241ecf29ed0569474",
+      "selected_for_development_build": true,
+      "selected_for_release_build": false,
+      "font": "FONT_SIMPLE",
+      "style": 3,
+      "conditional_route": true,
+      "metrics": {
+        "missing": [],
+        "unscaled_advance": 444,
+        "scale": 0.800000011920929,
+        "width": 355.20001220703125
+      },
+      "runtime": "NOT_RUN",
+      "human_approval": "not_received"
+    },
+    {
+      "id": "global_en:LOCK_COMBAT_MOJO",
+      "wording_id": "remaining-rewards-draft-001:global_en:LOCK_COMBAT_MOJO",
+      "source_key": "LOCK_COMBAT_MOJO",
+      "source_text": "Get 4 Stars On The Good, The Bad, And The Ugly Princess To Unlock",
+      "source_line_sha256": "be329af1dbca3063432d3d085868f6f1ed25bab67b67b87a0657f09f34792b28",
+      "draft_text": "‘좋은 것과 나쁜 것, 그리고 못생긴 공주’에서 별 4개를 획득하면 해제",
+      "draft_text_utf8_sha256": "d2c32c0c044562d97b3c5364d7802e484ce1bdc3ff3c855fb71b05141c2e7c72",
+      "draft_path": "work/remaining_rewards_package_001/draft.json",
+      "draft_sha256": "96d2a7440587055677d833379b7de1efebe8f1aefc26048241ecf29ed0569474",
+      "selected_for_development_build": true,
+      "selected_for_release_build": false,
+      "font": "FONT_SIMPLE",
+      "style": 3,
+      "conditional_route": true,
+      "metrics": {
+        "missing": [],
+        "unscaled_advance": 582,
+        "scale": 0.800000011920929,
+        "width": 465.6000061035156
+      },
+      "runtime": "NOT_RUN",
+      "human_approval": "not_received"
+    },
+    {
+      "id": "global_en:LOCK_COMBAT_WOODEN_MAN",
+      "wording_id": "remaining-rewards-draft-001:global_en:LOCK_COMBAT_WOODEN_MAN",
+      "source_key": "LOCK_COMBAT_WOODEN_MAN",
+      "source_text": "Get 4 Stars On Night Of The Living Fog To Unlock",
+      "source_line_sha256": "65b30e34b4fe04d7210c61d4a848fa1220ca577244845887a87e179af72bb45d",
+      "draft_text": "‘안개 짙은 밤의 결투’에서 별 4개를 획득하면 해제",
+      "draft_text_utf8_sha256": "8e5d2106ef2ad28ba764a7069698d182116852601433f6ec9c9a42758977f050",
+      "draft_path": "work/remaining_rewards_package_001/draft.json",
+      "draft_sha256": "96d2a7440587055677d833379b7de1efebe8f1aefc26048241ecf29ed0569474",
+      "selected_for_development_build": true,
+      "selected_for_release_build": false,
+      "font": "FONT_SIMPLE",
+      "style": 3,
+      "conditional_route": true,
+      "metrics": {
+        "missing": [],
+        "unscaled_advance": 432,
+        "scale": 0.800000011920929,
+        "width": 345.6000061035156
+      },
+      "runtime": "NOT_RUN",
+      "human_approval": "not_received"
+    },
+    {
+      "id": "global_en:LOCK_COMBAT_POINTS",
+      "wording_id": "remaining-rewards-draft-001:global_en:LOCK_COMBAT_POINTS",
+      "source_key": "LOCK_COMBAT_POINTS",
+      "source_text": "Get 4 Stars On Gigantic Crack To Unlock",
+      "source_line_sha256": "10e9c810c9a9f394ab465fe185b588ccf3a413a52edf2a63e8d6566ad5c4c612",
+      "draft_text": "‘타이타닉’에서 별 4개를 획득하면 해제",
+      "draft_text_utf8_sha256": "6539f56d079bd09728540d94079bb3f64a26d07c6d1ea5994e7a109eba5547d4",
+      "draft_path": "work/remaining_rewards_package_001/draft.json",
+      "draft_sha256": "96d2a7440587055677d833379b7de1efebe8f1aefc26048241ecf29ed0569474",
+      "selected_for_development_build": true,
+      "selected_for_release_build": false,
+      "font": "FONT_SIMPLE",
+      "style": 3,
+      "conditional_route": true,
+      "metrics": {
+        "missing": [],
+        "unscaled_advance": 342,
+        "scale": 0.800000011920929,
+        "width": 273.6000061035156
+      },
+      "runtime": "NOT_RUN",
+      "human_approval": "not_received"
+    }
+  ],
+  "limitations": [
+    "No normal-play observation or lock flag initialization/writer closure.",
+    "Primary +0x88 must be zero; value lock +0x90 nonzero; +0x106/change eligibility and screen selection must be reached.",
+    "No 31-byte Korean limit: descriptor stores ASCII resource keys; INF holds UTF16LE display values.",
+    "640 horizontal rectangle is not a safe ink/clipping limit. Widths are float32 ABC left+advance estimates, not Wonk/shadow/filter/composed-screen pass.",
+    "No font residency claim; style overrides and full lifecycle unresolved.",
+    "No source, prose, audit018, selected inputs, product, or013 artifact modified."
+  ],
+  "release_eligible": false,
+  "human_final_approval": false,
+  "runtime": "NOT_RUN",
+  "reassessment": [
+    "Different source/code/style/property binding",
+    "Missing glyph or established mechanical constraint failure",
+    "New semantic, runtime or user feedback"
+  ]
+}

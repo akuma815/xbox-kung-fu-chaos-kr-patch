@@ -1,0 +1,670 @@
+{
+  "schema_version": 1,
+  "authored_by": "parent_localization_worker",
+  "purpose": "Eleven individually authored HUD combo-history, point-suffix, shared-award and life-outcome proposals. Original imagery and all game resources unchanged.",
+  "inputs": [
+    {
+      "path": "work/hud_graphics_consumer_context_001/context.json",
+      "sha256": "60cab62dd25de77e8d2f27e7bda6cb1125560c6d2ae778f45a169a8681b8bbe4"
+    },
+    {
+      "path": "work/hud_graphics_consumer_context_addendum_001/evidence.json",
+      "sha256": "8f3dc89ce476d01b201c568b03e746e5b4026af761ea550243dbb7d1f7e0737d"
+    },
+    {
+      "path": "work/hud_graphics_consumer_context_addendum_002/evidence.json",
+      "sha256": "978feb243cf43d1a77f2e9465f75b7067da6589bd948135997f04e19eb9786fb"
+    },
+    {
+      "path": "docs/manual_combat_terms_001.md",
+      "sha256": "f04d5e8047e3f9283f0f872df8ec8b3eeff94a9717618815d374a37f76219fa7"
+    },
+    {
+      "path": "workspace/text/reports/draft_worklist_017.json",
+      "sha256": "85298eac111c6227e3f2066fbfb5e56ac615aacf2efd721006f47755bee70ec8"
+    }
+  ],
+  "human_approval": false,
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "entries": [
+    {
+      "id": "hud-combo-life-001:hud_last_combo",
+      "texture_name": "hud_last_combo",
+      "source_text_transcription": "LAST COMBO",
+      "draft_text": "최근 콤보",
+      "context": "Positive action-history count draws this heading with recorded controller actions. Recent combo preserves history meaning; not a damage-hit counter or the final combo in the entire game.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 26,
+        "name": "hud_last_combo",
+        "struct_offset": 531764,
+        "struct_size": 2140,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 64,
+        "height": 32,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 2048,
+        "struct_sha256": "11e4f90e0df03aac9be65389e2b7f1241e7a4736972377442dcaf62dfcbd146b",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_026_hud_last_combo.png",
+        "pixel_sha256": "b3cf389c7b9da33c5a6f374b8cb82d4047bd74422c2d8bea7ece4342e3ef9b11",
+        "rgba_sha256": "a2b11dddf432f712cc3774a3e3077a5a04cfb1492352b465e16a2c58a6cfbbb4"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_026_hud_last_combo.png",
+      "source_png_sha256": "a3c78f77b313f8ce3e282289bff93a62c2a9d2f97c723285c03e0028a86d09d8",
+      "source_visual_review": "Parent localization worker viewed the individual decoded source PNG at native image viewing on resume. Not a runtime screen.",
+      "selection_records": [],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-combo-life-001:hud_too_slow",
+      "texture_name": "hud_too_slow",
+      "source_text_transcription": "TOO SLOW",
+      "draft_text": "너무 느려!",
+      "context": "Sequence-history failure state1. Short colloquial criticism preserves too-slow feedback; no invented countdown value, speaker identity, or QTE classification.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 51,
+        "name": "hud_too_slow",
+        "struct_offset": 1057204,
+        "struct_size": 8284,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 128,
+        "height": 64,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 8192,
+        "struct_sha256": "bcc1596ae21aa1eb3d417dc69041bec6f8a003916255f5007b9339f66d477a20",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_051_hud_too_slow.png",
+        "pixel_sha256": "dce19900a9533cea98efee8edadc1b9b3bd40a351412c91f62aca822f938c0ce",
+        "rgba_sha256": "dea4570e8bfbf99e88bd1d5814fdeafd351aecee840dd34fc3b8964a0b8b8db8"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_051_hud_too_slow.png",
+      "source_png_sha256": "341b956b990c0e4f5b7e700e256c3e33204a4e59e02715dd436fbffb57eed618",
+      "source_visual_review": "Parent localization worker viewed the individual decoded source PNG at native image viewing on resume. Not a runtime screen.",
+      "selection_records": [],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-combo-life-001:hud_wrong_button",
+      "texture_name": "hud_wrong_button",
+      "source_text_transcription": "WRONG BUTTON",
+      "draft_text": "버튼 실수!",
+      "context": "Sequence-history failure state2. A concise wrong-input message, not hardware failure or a remapping instruction. 실수 is an authored natural phrasing choice.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 6,
+        "name": "hud_wrong_button",
+        "struct_offset": 135988,
+        "struct_size": 8284,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 128,
+        "height": 64,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 8192,
+        "struct_sha256": "194af208fd1cad835999a60c1766fa621d2b876c76862126dfb32f29b2a5acfb",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_006_hud_wrong_button.png",
+        "pixel_sha256": "7632568800010461048076231c46dc1eb53da9cd05c120077a1c15ba6f503fd7",
+        "rgba_sha256": "bd1039287d3f8e6dfb3cd0c54afacc25bd64895e3486a8f690e21ff8a40777e2"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_006_hud_wrong_button.png",
+      "source_png_sha256": "6c49795641635be32ce346766d764dea55b30e2005559621d5e9b0f070aae7b5",
+      "source_visual_review": "Parent localization worker viewed the individual decoded source PNG at native image viewing on resume. Not a runtime screen.",
+      "selection_records": [],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-combo-life-001:hud_pts",
+      "texture_name": "hud_pts",
+      "source_text_transcription": "PTS.",
+      "draft_text": "점",
+      "context": "Graphic alphabet token p is a separately selected suffix after formatted point value, e.g. %dp. 점 retains number-first Korean score composition; no template bytes change.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 71,
+        "name": "hud_pts",
+        "struct_offset": 1704884,
+        "struct_size": 2140,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 64,
+        "height": 32,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 2048,
+        "struct_sha256": "f662d476da9be0d678fd0594a86a6beaaa5313fa4359b0a7f2dfde1c243f8c46",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_071_hud_pts.png",
+        "pixel_sha256": "96ee58436026d9e33f2cd1c42832dfa6cade0946dacdfd74fed03aa68ab6f86a",
+        "rgba_sha256": "d68b1638304db5c34dca00cb67c835931edce31ac8324232695430a5cda09584"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_071_hud_pts.png",
+      "source_png_sha256": "094b246cfb99651866ba4f00c6f38c799902641a01a7e368455147f9333b8e50",
+      "source_visual_review": "Parent localization worker viewed the individual decoded source PNG at native image viewing on resume. Not a runtime screen.",
+      "selection_records": [
+        {
+          "index": 14,
+          "token": "p",
+          "texture": "hud_pts",
+          "evidence": {
+            "va": "0x35d508",
+            "file_offset": 3470152,
+            "size": 40,
+            "raw_hex": "70000000984a2e00000000400000803f00000000000000000000803f0000803f0000000000000000",
+            "sha256": "6c3b5ea06ce1aac22d0a3b4e3c976028f5a1317fe8242d37a1bf89ef1d0d8ab4"
+          },
+          "width_units": 2.0,
+          "height_units": 1.0
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-combo-life-001:hud_lifeup",
+      "texture_name": "hud_lifeup",
+      "source_text_transcription": "LIFE UP!",
+      "draft_text": "라이프 업!",
+      "context": "Established source award name has both one-life and energy-restoration branches. Retain the shared award name already proposed in STAT_LIVES_GAINED, rather than falsely claiming every display means an extra life.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 22,
+        "name": "hud_lifeup",
+        "struct_offset": 506676,
+        "struct_size": 4188,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 128,
+        "height": 32,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 4096,
+        "struct_sha256": "7cbb1eb2f5c5bed937a6e03a3eccb422d5c6737128f2bc931ed37005e2410365",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_022_hud_lifeup.png",
+        "pixel_sha256": "c3502a1162c031c6af117e53dcdbf34e6490d219bc7f0d109ebf9d7bffb34a3c",
+        "rgba_sha256": "689b0b1feefba7f323207163211846e76811cd2840e288cf5b505ab41c02b50d"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_022_hud_lifeup.png",
+      "source_png_sha256": "5a591a9987788df6fab124e01a7ceae2f66d966c6cdf6a2dec6e0a5fb46c53e5",
+      "source_visual_review": "Parent localization worker viewed the individual decoded source PNG at native image viewing on resume. Not a runtime screen.",
+      "selection_records": [
+        {
+          "enum": 3,
+          "texture": "hud_lifeup",
+          "evidence": {
+            "va": "0x2d8344",
+            "file_offset": 2922180,
+            "size": 12,
+            "raw_hex": "7cfa2e000000004300000042",
+            "sha256": "ce4d92eb5bfbaeb4b9cbcb2254d14d2132c9e3fa1de63bf1b67a1dfed738713a"
+          }
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-combo-life-001:hud_lastlife",
+      "texture_name": "hud_lastlife",
+      "source_text_transcription": "LAST LIFE!!!",
+      "draft_text": "마지막 목숨!!!",
+      "context": "The numeric-life branch selects token L when the recorded life count is1. This is not a game-over message.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 33,
+        "name": "hud_lastlife",
+        "struct_offset": 690356,
+        "struct_size": 8284,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 256,
+        "height": 32,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 8192,
+        "struct_sha256": "cde6fd091e91caed7a24ce671ebc013fca9b7eb23c7736772da69cbf84f75ab8",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_033_hud_lastlife.png",
+        "pixel_sha256": "9b00ff49535f7a1aa859bcdf7e7fb4f77eaa335d0314a169c9729eb4bce2b391",
+        "rgba_sha256": "85f2f98647338801f507259f0291459774ad68225ca1b1e923f4dc3f6eea74ab"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_033_hud_lastlife.png",
+      "source_png_sha256": "6f584fc090ace5b0eafa5fa561bdb277f10f06eb906e18476b5ee63dcebd9f4e",
+      "source_visual_review": "Parent localization worker viewed the individual decoded source PNG at native image viewing on resume. Not a runtime screen.",
+      "selection_records": [
+        {
+          "index": 16,
+          "token": "L",
+          "texture": "hud_lastlife",
+          "evidence": {
+            "va": "0x35d558",
+            "file_offset": 3470232,
+            "size": 40,
+            "raw_hex": "4c0000003c4a2e00000000410000803f00000000000000000000803f0000803f0000000000000000",
+            "sha256": "f03143340e159b1f88305bab35c62cd9cd2caef98b893a72a2f0a74e8ab901c9"
+          },
+          "width_units": 8.0,
+          "height_units": 1.0
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-combo-life-001:hud_1extra_life",
+      "texture_name": "hud_1extra_life",
+      "source_text_transcription": "1 EXTRA LIFE!",
+      "draft_text": "목숨 1개 추가!",
+      "context": "Banner enum23 selected by movie grade4 in the bounded bonus branch. Preserve one additional life, not one total remaining life. Actual life mutation not re-proven by this wording.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 19,
+        "name": "hud_1extra_life",
+        "struct_offset": 424372,
+        "struct_size": 32860,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 512,
+        "height": 64,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 32768,
+        "struct_sha256": "be609e4ed3e181fef6023bddecb53f3220016121fd24f0cb7e2ccea6106205ae",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_019_hud_1extra_life.png",
+        "pixel_sha256": "ed4db81d0fda205e2774199b7e499e2523ce7fa49cedb09273c19b02e7a95b04",
+        "rgba_sha256": "c7588db7fb692a647446cf8e3c8128da9f27b04f867cc63b14ef5f32c4499c0e"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_019_hud_1extra_life.png",
+      "source_png_sha256": "a5b2f0453211c46e60e372c304d798a3880260ebdcf9912eb2b5f1df5986f0c1",
+      "source_visual_review": "Parent localization worker viewed the individual decoded source PNG at native image viewing on resume. Not a runtime screen.",
+      "selection_records": [
+        {
+          "enum": 23,
+          "texture": "hud_1extra_life",
+          "evidence": {
+            "va": "0x2d81a0",
+            "file_offset": 2921760,
+            "size": 16,
+            "raw_hex": "844f2e00000080430000004240742d00",
+            "sha256": "207f51b121d7807892a310a043302148be7c8b62abae86b226758b303eb94eda"
+          }
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-combo-life-001:hud_2_extra_lives",
+      "texture_name": "hud_2_extra_lives",
+      "source_text_transcription": "2 EXTRA LIVES!",
+      "draft_text": "목숨 2개 추가!",
+      "context": "Banner enum22 selected by movie grade5. Preserve two extra lives and positive award distinction.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 28,
+        "name": "hud_2_extra_lives",
+        "struct_offset": 550452,
+        "struct_size": 32860,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 512,
+        "height": 64,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 32768,
+        "struct_sha256": "dae1ef52f6b3d2cef7ee0a2bf2fd6da02666a33cb1b3cf868ff7740b00febb4b",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_028_hud_2_extra_lives.png",
+        "pixel_sha256": "525d9058f8eae3374316b72b5afb7c095fd59fb2cdc35cda8608feaa71493adb",
+        "rgba_sha256": "34cbc1710d1fa50b7d6c521e1ed7a78762520e1bb2f1c6e2979c74b37b84030d"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_028_hud_2_extra_lives.png",
+      "source_png_sha256": "fc80ffc9f89099376927186d1b211fbf3586208c6296c971660701bbbea7a7d0",
+      "source_visual_review": "Parent localization worker viewed the individual decoded source PNG at native image viewing on resume. Not a runtime screen.",
+      "selection_records": [
+        {
+          "enum": 22,
+          "texture": "hud_2_extra_lives",
+          "evidence": {
+            "va": "0x2d8190",
+            "file_offset": 2921744,
+            "size": 16,
+            "raw_hex": "944f2e00000080430000004200762d00",
+            "sha256": "8131bb60dc9001e36fe536e9443b751c87ff02cd250fb3994d480277a1045af5"
+          }
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-combo-life-001:hud_no_extra_lives",
+      "texture_name": "hud_no_extra_lives",
+      "source_text_transcription": "NO EXTRA LIVES!",
+      "draft_text": "추가 목숨 없음!",
+      "context": "Banner enum24 selected by movie grade3. No additional lives does not mean zero lives remain.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 40,
+        "name": "hud_no_extra_lives",
+        "struct_offset": 834612,
+        "struct_size": 32860,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 512,
+        "height": 64,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 32768,
+        "struct_sha256": "5949b53c874880d65e5fb95f5d15fc55877c952b2487e65c946ecc15cf2b9b06",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_040_hud_no_extra_lives.png",
+        "pixel_sha256": "0ff094c99bf5cfafb59caaa0b850748cc576fb9d5de8b36d73fdcc2b24b87873",
+        "rgba_sha256": "32c314878f94ca49a928d33321b4e7ed75141a7ad07c78b1aec828199168c68d"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_040_hud_no_extra_lives.png",
+      "source_png_sha256": "fed2b8e04a81b1df61158f1188bda13391e03b91b93b6870674f8bba4a369dbb",
+      "source_visual_review": "Parent localization worker viewed the individual decoded source PNG at native image viewing on resume. Not a runtime screen.",
+      "selection_records": [
+        {
+          "enum": 24,
+          "texture": "hud_no_extra_lives",
+          "evidence": {
+            "va": "0x2d81b0",
+            "file_offset": 2921776,
+            "size": 16,
+            "raw_hex": "704f2e00000080430000004228732d00",
+            "sha256": "a071f76f592e9d8429116bebf5446217e0bcf821f0569c3784a7d5a824c52c26"
+          }
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-combo-life-001:hud_1_less_lives",
+      "texture_name": "hud_1_less_lives",
+      "source_text_transcription": "LOSE 1 LIFE!",
+      "draft_text": "목숨 1개 감소!",
+      "context": "Banner enum25 selected by movie grade2. One-life loss, not only one life remains. Noun-style decline notice preserves source quantitative consequence.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 52,
+        "name": "hud_1_less_lives",
+        "struct_offset": 1065524,
+        "struct_size": 32860,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 512,
+        "height": 64,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 32768,
+        "struct_sha256": "e5ff9c5da4a6819d16f2695ffd68bdbcb15f4445ec3ac217088daaf77aaff019",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_052_hud_1_less_lives.png",
+        "pixel_sha256": "0a7f22b4e27248efbd63170218a3dbf83a06e56d231e9d7fb888fa85e6bf502b",
+        "rgba_sha256": "2813a3b23cbf224aeeaa1a4f2cfeba5d55e751745553c3e29d648943d6cdb913"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_052_hud_1_less_lives.png",
+      "source_png_sha256": "16a9f34953ba7b7794af6766e9d878161d9e3239342dd5a24f0cd16a2c51c567",
+      "source_visual_review": "Parent localization worker viewed the individual decoded source PNG at native image viewing on resume. Not a runtime screen.",
+      "selection_records": [
+        {
+          "enum": 25,
+          "texture": "hud_1_less_lives",
+          "evidence": {
+            "va": "0x2d81c0",
+            "file_offset": 2921792,
+            "size": 16,
+            "raw_hex": "5c4f2e00000080430000004298722d00",
+            "sha256": "b3593e34f79adfaf89d724d9eb98649373a9f69c37fc4bc6e5610d3d0bf21ba3"
+          }
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-combo-life-001:hud_2_less_lives",
+      "texture_name": "hud_2_less_lives",
+      "source_text_transcription": "LOSE 2 LIVES!",
+      "draft_text": "목숨 2개 감소!",
+      "context": "Banner enum26 selected by movie grades0/1. Two-life loss, not two lives remain.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 38,
+        "name": "hud_2_less_lives",
+        "struct_offset": 785204,
+        "struct_size": 32860,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 512,
+        "height": 64,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 32768,
+        "struct_sha256": "7d3a7d280bde87e9b2baf0075d5068c2dc796535b3ada8814274382c511308bb",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_038_hud_2_less_lives.png",
+        "pixel_sha256": "963a30d654b6729d36bc0b719754ad5bf2abed2e424256abcae9c857666ecd38",
+        "rgba_sha256": "3962b1ab6fb7a524d3357197bcbdc63954c35608e9091fc44cf02feff86d0d90"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_038_hud_2_less_lives.png",
+      "source_png_sha256": "9ecbd4e34170e1ef7b73c1e975f7b5666d299d0aa7b8242c2125a076c30c2ba1",
+      "source_visual_review": "Parent localization worker viewed the individual decoded source PNG at native image viewing on resume. Not a runtime screen.",
+      "selection_records": [
+        {
+          "enum": 26,
+          "texture": "hud_2_less_lives",
+          "evidence": {
+            "va": "0x2d81d0",
+            "file_offset": 2921808,
+            "size": 16,
+            "raw_hex": "484f2e00000080430000004260722d00",
+            "sha256": "128d91e2973fc202de5a04dcce3a79ade2c7f1d6272206ebeb24f00084bb3ac8"
+          }
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    }
+  ],
+  "limits": [
+    "Source66 HUD population is not closed by these11 proposals.",
+    "LIVES number suffix remains unresolved Korean composition, rather than silently selecting a number-first unnatural phrase.",
+    "GOOD KILL, YOU COOL, AMAZING KILL, SO BORING event producers remain unresolved; no invented thresholds.",
+    "DONKEY recipient and SUPER KILL exclusivity remain separate unresolved meaning boundaries.",
+    "No font selection, raster edit, approved masks, container replacement, runtime residency or release claim.",
+    "Colloquial error-message voice, recent-combo label and award-name choice remain human-reviewable working proposals, not official approved wording."
+  ]
+}

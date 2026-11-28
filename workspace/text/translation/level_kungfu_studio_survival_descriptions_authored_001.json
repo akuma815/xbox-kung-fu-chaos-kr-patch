@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "purpose": "mechanical_split_of_exact_parent_authored_input_no_prose_change",
+  "authoring_origin": {
+    "path": "workspace/text/translation/level_descriptions_authored_001.json",
+    "sha256": "b59866e30e0062d7a9b8bb76ec425faba4b44410b30437589141fe081fd9d7cf",
+    "exact_original_metadata": {
+      "schema_version": 1,
+      "authored_by": "parent_localization_worker",
+      "purpose": "Individually authored development drafts for complete level-selection descriptions and their associated unlock notices. Not approved, selected, or runtime verified.",
+      "context": "work/analysis/level_instruction_context_001.json",
+      "context_sha256": "21cad12a89148a241259730ad4399a6fcd90a603770454932ac2d4997cdaf1c6",
+      "notes": [
+        "All translations below are first-draft individual choices, not a rule-based rewrite of existing translated prose.",
+        "Quoted scene and training names refer to current development title candidates, including the separately reviewed 지독한 조롱 replacement. These are not claimed to be human-approved titles.",
+        "Descriptions at 3 and at 4 are separate source records. Preserve their exact thresholds and local-here versus global-everywhere scope; do not infer the selector solely from the suffix.",
+        "Ordinary, battle, and championship descriptions preserve the source promotional wording. They do not establish the active combat-rule selector or runtime win conditions.",
+        "Jurassic Ass Kicking, Bridge Over Troubled Waters, Hot Potato Princess, haunted Kung Fu, film filters, and the three final survival jokes remain adaptation/terminology review candidates.",
+        "Current 미니시리즈 menu wording is used here. Earlier 미니 시리즈 lock spacing is a separate editorial consistency candidate, not automatically changed.",
+        "Missing, null, or empty source entries are not invented. Full source units, raw bytes, source order, and live consumer context belong to the serializer context package."
+      ]
+    },
+    "original_unit_ids": [
+      "level-unit:KUNGFU_MAIN",
+      "level-unit:KUNGFU_CLOSING",
+      "level-unit:KUNGFU_DELETED",
+      "level-unit:WAREHOUSE_MAIN",
+      "level-unit:WAREHOUSE_DELETED",
+      "level-unit:NC_SURVIVAL_1",
+      "level-unit:NC_SURVIVAL_2",
+      "level-unit:NC_SURVIVAL_3"
+    ]
+  },
+  "entries": [
+    {
+      "id": "global_en:IDS_KUNGFU_MF_DESC",
+      "draft_text": "부둣가에서 벌어지는 대결전!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_MF_DESC_3",
+      "draft_text": "여기서 별 4개를 따면 신나는 새 플레이 방식이 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_MF_DESC_4",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_BAT_KUNGFU_MF_DESC",
+      "draft_text": "부둣가에서 벌어지는 대결전!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_CHAMP_KUNGFU_MF_DESC",
+      "draft_text": "부둣가에서 벌어지는 대결전!",
+      "notes": []
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_1_MAIN",
+      "draft_text": "‘수련의 길: 기본 콤보’를 완료하면 해제",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_CS_DESC",
+      "draft_text": "떨어지는 스턴트맨들을 구하라!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_CS_DESC_3",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_CS_DESC_4",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_1_CLOSING",
+      "draft_text": "‘어느 주정뱅이의 전설’에서 별 3개를 획득하면 해제",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_DS_DESC",
+      "draft_text": "회전 장대와 함께 쿵푸 한 판!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_DS_DESC_3",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_DS_DESC_4",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_BAT_KUNGFU_DS_DESC",
+      "draft_text": "회전 장대와 함께 쿵푸 한 판!",
+      "notes": []
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_1_DELETED",
+      "draft_text": "‘소수의 훌륭한 스턴트맨들’에서 별 3개를 획득하면 해제",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_WAREHOUSE_MF_DESC",
+      "draft_text": "동료 배우들과 싸워라!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_WAREHOUSE_MF_DESC_3",
+      "draft_text": "여기서 별 4개를 따면 캡틴 원톤이 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_WAREHOUSE_MF_DESC_4",
+      "draft_text": "여기서 별 5개를 따면 ‘샤오 팅의 대단원’이 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_7_MAIN",
+      "draft_text": "이전 모든 레벨에서 별 4개를 획득하면 해제",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_WAREHOUSE_DS_DESC",
+      "draft_text": "촬영 막후의 철창 경기!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_WAREHOUSE_DS_DESC_3",
+      "draft_text": "여기서 별 5개를 따면 끝내주는 것들이 잔뜩 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_WAREHOUSE_DS_DESC_4",
+      "draft_text": "여기서 별 5개를 따면 끝내주는 것들이 잔뜩 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_BAT_WAREHOUSE_DS_DESC",
+      "draft_text": "촬영 막후의 철창 경기!",
+      "notes": []
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_7_DELETED",
+      "draft_text": "‘누구나 평론가’에서 별 5개를 획득하면 해제",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_1_DESC",
+      "draft_text": "적들을 만나 봐라!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_1_DESC_3",
+      "draft_text": "모든 곳에서 별 4개를 따면 ‘누구나 평론가’가 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_1_DESC_4",
+      "draft_text": "그냥... 여기서 별 5개를 따 봐!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_2_DESC",
+      "draft_text": "더 많은 적들을 만나 봐라!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_2_DESC_3",
+      "draft_text": "모든 곳에서 별 4개를 따면 ‘누구나 평론가’가 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_2_DESC_4",
+      "draft_text": "멋져 보이게 여기서 별 5개를 따 봐!",
+      "notes": []
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_SURVIVAL2",
+      "draft_text": "‘수련의 길: 신속한 일격’을 완료하면 해제",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_3_DESC",
+      "draft_text": "훨씬 더 많은 적들을 만나 봐라!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_3_DESC_3",
+      "draft_text": "모든 곳에서 별 4개를 따면 ‘누구나 평론가’가 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_3_DESC_4",
+      "draft_text": "아무 이유 없이 여기서 별 5개를 따 봐!",
+      "notes": []
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_SURVIVAL3",
+      "draft_text": "‘작은 빙산의 큰 소동’에서 별 3개를 획득하면 해제",
+      "notes": []
+    }
+  ],
+  "human_approval": false,
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "runtime_verified": false
+}

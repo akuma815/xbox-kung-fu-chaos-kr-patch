@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "draft_id": "bio-luc-draft-001",
+  "purpose": "complete_profile_prose_proposals_with_original_physical_row_links_not_reinsertion_input",
+  "source_baseline": "workspace/text/source/frontend_en_longtext_001.json",
+  "source_baseline_sha256": "d69e1fe98619208069358ccc2ac28f4526df8332c21780d7bade09e70d77478f",
+  "source_asset": "specialcasttextluc.inf",
+  "source_asset_sha256": "9b1dacfdb82d72c61013c82d0ea7b9329c8ff6a0651b4910489c6b518535e376",
+  "source_context": "work/analysis/character_bio_context_002.json",
+  "source_context_sha256": "645c035605f17126ba6ae0b4b4fffae8f1638724db33b84b94c353d6d267f06f",
+  "name_draft": "workspace/text/translation/character_names_draft_002.json",
+  "name_draft_sha256": "086a0d2027358fb0ff2b1b69e1fdb5f47db2e73059d01a4375574352f0489764",
+  "authored_input": "workspace/text/translation/bio_luc_cap_authored_001.json",
+  "authored_input_sha256": "5a46bfa46423951dd010097c55437179a5e3191142cf9580cd3cd3e6f6dc8c30",
+  "entries": [
+    {
+      "context_unit_id": "luc_bio_context_002/display_name",
+      "wording_id": "bio-luc-draft-001:display_name",
+      "original_row_ids": [
+        "front_end_en/specialcasttextluc.inf@000000d2"
+      ],
+      "source_raw_sha256": "0685dac173f7ba865d8acdfed8d55854cb512044f38916e831d1f05028ecb997",
+      "draft_prose": "루시 캐논",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "luc_bio_context_002/age_label",
+      "wording_id": "bio-luc-draft-001:age_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextluc.inf@000000f8"
+      ],
+      "source_raw_sha256": "53a1fe8c4fcc694ef788cb65cb979da2ddb1126e3cb2307d8c36a87a79c0fbf1",
+      "draft_prose": "나이:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "luc_bio_context_002/age_value",
+      "wording_id": "bio-luc-draft-001:age_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextluc.inf@0000010c"
+      ],
+      "source_raw_sha256": "99677ef154d99dc808645ecadfb65547a06ee1f1d6062e0a6ebc1d46ebdfa2b6",
+      "draft_prose": "28세.",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "luc_bio_context_002/born_label",
+      "wording_id": "bio-luc-draft-001:born_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextluc.inf@00000122"
+      ],
+      "source_raw_sha256": "0b7d7eeee74580766311d9a3f826037085d958da34394d03899d678a0414147f",
+      "draft_prose": "출생:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "luc_bio_context_002/born_value",
+      "wording_id": "bio-luc-draft-001:born_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextluc.inf@00000138"
+      ],
+      "source_raw_sha256": "b2f662546ad21108787e939543c5c56e98c117886ab62f11125733b867239eaf",
+      "draft_prose": "말띠.",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "luc_bio_context_002/sign_label",
+      "wording_id": "bio-luc-draft-001:sign_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextluc.inf@0000016c"
+      ],
+      "source_raw_sha256": "ca553a3d63a780fdd9526596cc50c2591574c06a0ab4fa8254e7304b3df1c874",
+      "draft_prose": "별자리:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "luc_bio_context_002/sign_value",
+      "wording_id": "bio-luc-draft-001:sign_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextluc.inf@00000182"
+      ],
+      "source_raw_sha256": "6616a0bbbd531b60e59da80b19d9eb59a990a266eaf0a6146b99622fd15e746c",
+      "draft_prose": "천칭자리.",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "luc_bio_context_002/hobbies_label",
+      "wording_id": "bio-luc-draft-001:hobbies_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextluc.inf@0000019e"
+      ],
+      "source_raw_sha256": "315a0388506eeeb5d4993f7042e8f63db4dc39aeba382d384dfead28019a4b5d",
+      "draft_prose": "취미:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "luc_bio_context_002/hobbies_value",
+      "wording_id": "bio-luc-draft-001:hobbies_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextluc.inf@000001ba",
+        "front_end_en/specialcasttextluc.inf@0000020c",
+        "front_end_en/specialcasttextluc.inf@00000254"
+      ],
+      "source_raw_sha256": "23623c90af518321ca1747382abedd59a4106c304ef8ff1f051a4cfa32294022",
+      "draft_prose": "혼쭐내기, 이름 적어 두기, 다음에 혼쭐내기 쉽도록 이름 목록 정리하기.",
+      "questions": [
+        "Kicking butt / taking names의 위협적인 관용구와 다음 구타를 위한 이름 목록 정리라는 확장을 살린 후보다. 혼쭐내기의 강도와 인물 어조는 미승인이다."
+      ],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "luc_bio_context_002/possession_label",
+      "wording_id": "bio-luc-draft-001:possession_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextluc.inf@00000266"
+      ],
+      "source_raw_sha256": "e801f7707dad968953b3ab60d543bea14168978a0fb4aa18dd3ff1cc17c6e746",
+      "draft_prose": "세상에서 가장 소중한 소유물:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "luc_bio_context_002/possession_value",
+      "wording_id": "bio-luc-draft-001:possession_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextluc.inf@000002b4"
+      ],
+      "source_raw_sha256": "df7ade9e852f4f31e45d66cdb717d0206762d1fae599588ff1d91f2210640593",
+      "draft_prose": "베이비돌(자신의 산탄총).",
+      "questions": [
+        "Babydoll은 산탄총의 애칭이며 인형을 별도로 소유한다는 뜻이 아니다. 음역은 미승인 후보다."
+      ],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "luc_bio_context_002/film_history_label",
+      "wording_id": "bio-luc-draft-001:film_history_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextluc.inf@000002f2"
+      ],
+      "source_raw_sha256": "644d075b0461fe843d57515ead7a4cb6ffe95956dc81cda7474b9480c9c451e2",
+      "draft_prose": "영화 경력:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "luc_bio_context_002/film_history_value",
+      "wording_id": "bio-luc-draft-001:film_history_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextluc.inf@00000318",
+        "front_end_en/specialcasttextluc.inf@0000035e",
+        "front_end_en/specialcasttextluc.inf@000003a4",
+        "front_end_en/specialcasttextluc.inf@000003dc",
+        "front_end_en/specialcasttextluc.inf@00000416",
+        "front_end_en/specialcasttextluc.inf@00000456",
+        "front_end_en/specialcasttextluc.inf@00000496",
+        "front_end_en/specialcasttextluc.inf@000004dc",
+        "front_end_en/specialcasttextluc.inf@00000522",
+        "front_end_en/specialcasttextluc.inf@00000564",
+        "front_end_en/specialcasttextluc.inf@000005a4",
+        "front_end_en/specialcasttextluc.inf@000005ec",
+        "front_end_en/specialcasttextluc.inf@0000062e",
+        "front_end_en/specialcasttextluc.inf@00000670",
+        "front_end_en/specialcasttextluc.inf@000006ba",
+        "front_end_en/specialcasttextluc.inf@00000704",
+        "front_end_en/specialcasttextluc.inf@0000074c"
+      ],
+      "source_raw_sha256": "24b53062ef898f9ae8852f3501fbcef6f19ff6e97c38d5209ca6f376056a8a4c",
+      "draft_prose": "캐논은 액션 고전인 \"이 둘을 담기엔 너무 좁은 마을\", \"난 착하지 않아\", \"뭐든 뚫고 나간다\" 등에 출연했다. 호평을 받은 여성 교도소 영화 \"뭐든 뚫고 나간다\"에서 캐논은 재소자들을 모아 \"다 함께 2막에 탈출하라\"라는 연극을 올리고, 그 와중에 탈옥한다. 최근작 \"스택드\"와 \"스택드 2: 더블 스택드\"로 마침내 크게 성공했다. 두 작품에서는 \"글을 모르는 이들도 정의를 읽을 수 있도록 법을 다시 써야 하는\" 경찰, 애니타 스택 경위 역으로 주연을 맡았다.",
+      "questions": [
+        "This Town...These의 대상을 신체 부위로 명시하지 않았다. Bustin' Outta Everything은 탈출과 몸매에 걸친 중의성이 일부 약해지는 후보이며 제목 표현은 미승인이다.",
+        "Stacked / Double-Stacked / Anita Stack을 스택드 / 더블 스택드 / 애니타 스택으로 연결했지만 몸매 말장난의 의미가 음역만으로 전달되지 않는다. FR의 Bien roulée / sacrée paire / Anita Lapair도 근거로 남기며 의미 손실의 채택은 승인되지 않았다.",
+        "Lieutenant는 FR의 un policier와 맥락으로 경찰 역할임을 확인했으나, 경위는 한국어 대응 후보일 뿐 해당 가상 조직의 정확한 계급이 입증된 것은 아니다.",
+        "교도소 탈출은 작품 속 사건이며 실제 배우의 전과가 아니다. 연극 제목의 Second Act는 2막으로 보존했다.",
+        "법을 다시 쓴다는 대사의 정의·문해력 비유는 그대로 남겼으며 실제 법 개정 사건으로 서술하지 않았다."
+      ],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    }
+  ],
+  "logical_units": 13,
+  "source_physical_rows": 47,
+  "physical_rows_selected_for_product_build": 0,
+  "source_reflow_performed": false,
+  "source_controls_preserved_in_context": true,
+  "prose_contains_runtime_controls": false,
+  "consumer_followup": "work/analysis/character_bio_consumer_001.json",
+  "independent_review": "pending",
+  "human_approval": false,
+  "distribution_eligible": false,
+  "runtime_verified": false,
+  "selected_for_build": false,
+  "known_gates": [
+    "Original bytes, source row IDs, control declarations, blank rows and CRLF remain untouched.",
+    "Logical prose is not a runtime row or insertion input; explicit renderer-aware layout is separate.",
+    "Names of roles and fictional films, wordplay, cultural adaptation and narrator register are unapproved.",
+    "No canonical translation, INF, JAM, font or ISO is changed."
+  ]
+}

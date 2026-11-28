@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "draft_id": "character-names-draft-002",
+  "purpose": "new_draft_using_verified_Korean_manual_names_with_explicit_inferred_short_forms",
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "context_package": "workspace/text/reports/character_names_002/context.json",
+  "state": "in_progress_unapproved",
+  "human_approval": "not_received",
+  "independent_review": "pending_new_artifact_check",
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "automatic_old_prose_transform": false,
+  "manual_candidate_path": "workspace/text/translation/character_manual_candidates_001.json",
+  "manual_candidate_sha256": "763c518de1d43df2d97b9745a70e5d563511dc150b0be750c3ea50891410c106",
+  "manual_candidate_review_path": "work/analysis/character_manual_candidates_001_review.json",
+  "manual_candidate_review_sha256": "d7c463cd59d8515e17248edcdbdabc88f0aad003e1f85071fafbcfe6af58a8e5",
+  "explicit_supersession_for_future_draft_catalog": [
+    {
+      "id": "global_en:PLAYER_LAM",
+      "prior_wording_id": "character-training-names-draft-001:global_en:PLAYER_LAM",
+      "new_wording_id": "character-names-draft-002:global_en:PLAYER_LAM",
+      "reason": "New Korean-manual evidence; individual new-draft choice, no previous text overwritten"
+    },
+    {
+      "id": "global_en:IDS_PLAYER_LAM_SHORT",
+      "prior_wording_id": "character-training-names-draft-001:global_en:IDS_PLAYER_LAM_SHORT",
+      "new_wording_id": "character-names-draft-002:global_en:IDS_PLAYER_LAM_SHORT",
+      "reason": "New Korean-manual evidence; individual new-draft choice, no previous text overwritten"
+    },
+    {
+      "id": "global_en:PLAYER_NINJA",
+      "prior_wording_id": "character-training-names-draft-001:global_en:PLAYER_NINJA",
+      "new_wording_id": "character-names-draft-002:global_en:PLAYER_NINJA",
+      "reason": "New Korean-manual evidence; individual new-draft choice, no previous text overwritten"
+    },
+    {
+      "id": "global_en:IDS_PLAYER_NINJA_SHORT",
+      "prior_wording_id": "character-training-names-draft-001:global_en:IDS_PLAYER_NINJA_SHORT",
+      "new_wording_id": "character-names-draft-002:global_en:IDS_PLAYER_NINJA_SHORT",
+      "reason": "New Korean-manual evidence; individual new-draft choice, no previous text overwritten"
+    },
+    {
+      "id": "global_en:PLAYER_CHOP",
+      "prior_wording_id": "character-training-names-draft-001:global_en:PLAYER_CHOP",
+      "new_wording_id": "character-names-draft-002:global_en:PLAYER_CHOP",
+      "reason": "New Korean-manual evidence; individual new-draft choice, no previous text overwritten"
+    },
+    {
+      "id": "global_en:IDS_PLAYER_CHOP_SHORT",
+      "prior_wording_id": "character-training-names-draft-001:global_en:IDS_PLAYER_CHOP_SHORT",
+      "new_wording_id": "character-names-draft-002:global_en:IDS_PLAYER_CHOP_SHORT",
+      "reason": "New Korean-manual evidence; individual new-draft choice, no previous text overwritten"
+    },
+    {
+      "id": "global_en:PLAYER_SPANKY",
+      "prior_wording_id": "character-training-names-draft-001:global_en:PLAYER_SPANKY",
+      "new_wording_id": "character-names-draft-002:global_en:PLAYER_SPANKY",
+      "reason": "New Korean-manual evidence; individual new-draft choice, no previous text overwritten"
+    },
+    {
+      "id": "global_en:IDS_PLAYER_SPANKY_SHORT",
+      "prior_wording_id": "character-training-names-draft-001:global_en:IDS_PLAYER_SPANKY_SHORT",
+      "new_wording_id": "character-names-draft-002:global_en:IDS_PLAYER_SPANKY_SHORT",
+      "reason": "New Korean-manual evidence; individual new-draft choice, no previous text overwritten"
+    },
+    {
+      "id": "global_en:PLAYER_LUCY",
+      "prior_wording_id": "character-training-names-draft-001:global_en:PLAYER_LUCY",
+      "new_wording_id": "character-names-draft-002:global_en:PLAYER_LUCY",
+      "reason": "New Korean-manual evidence; individual new-draft choice, no previous text overwritten"
+    },
+    {
+      "id": "global_en:IDS_PLAYER_LUCY_SHORT",
+      "prior_wording_id": "character-training-names-draft-001:global_en:IDS_PLAYER_LUCY_SHORT",
+      "new_wording_id": "character-names-draft-002:global_en:IDS_PLAYER_LUCY_SHORT",
+      "reason": "New Korean-manual evidence; individual new-draft choice, no previous text overwritten"
+    },
+    {
+      "id": "global_en:PLAYER_CHIKI",
+      "prior_wording_id": "character-training-names-draft-001:global_en:PLAYER_CHIKI",
+      "new_wording_id": "character-names-draft-002:global_en:PLAYER_CHIKI",
+      "reason": "New Korean-manual evidence; individual new-draft choice, no previous text overwritten"
+    },
+    {
+      "id": "global_en:IDS_PLAYER_CHIKI_SHORT",
+      "prior_wording_id": "character-training-names-draft-001:global_en:IDS_PLAYER_CHIKI_SHORT",
+      "new_wording_id": "character-names-draft-002:global_en:IDS_PLAYER_CHIKI_SHORT",
+      "reason": "New Korean-manual evidence; individual new-draft choice, no previous text overwritten"
+    },
+    {
+      "id": "global_en:PLAYER_ANG_WU",
+      "prior_wording_id": "character-training-names-draft-001:global_en:PLAYER_ANG_WU",
+      "new_wording_id": "character-names-draft-002:global_en:PLAYER_ANG_WU",
+      "reason": "New Korean-manual evidence; individual new-draft choice, no previous text overwritten"
+    },
+    {
+      "id": "global_en:IDS_PLAYER_ANG_WU_SHORT",
+      "prior_wording_id": "character-training-names-draft-001:global_en:IDS_PLAYER_ANG_WU_SHORT",
+      "new_wording_id": "character-names-draft-002:global_en:IDS_PLAYER_ANG_WU_SHORT",
+      "reason": "New Korean-manual evidence; individual new-draft choice, no previous text overwritten"
+    }
+  ],
+  "entries": [
+    {
+      "id": "global_en:PLAYER_LAM",
+      "draft_text": "마스터 쇼-유",
+      "derived_from_candidate_wording_id": "character-manual-candidate-001:global_en:PLAYER_LAM",
+      "evidence_kind": "explicit_Korean_manual_display_name",
+      "supersedes_unapproved_wording_id": "character-training-names-draft-001:global_en:PLAYER_LAM",
+      "notes": [
+        "인쇄된 쇼-유의 하이픈을 보존한다."
+      ]
+    },
+    {
+      "id": "global_en:IDS_PLAYER_LAM_SHORT",
+      "draft_text": "쇼-유",
+      "derived_from_candidate_wording_id": "character-manual-candidate-001:global_en:IDS_PLAYER_LAM_SHORT",
+      "evidence_kind": "full_name_component_candidate",
+      "supersedes_unapproved_wording_id": "character-training-names-draft-001:global_en:IDS_PLAYER_LAM_SHORT",
+      "questions": [
+        "전체 한국어 이름에서 원문 짧은 이름에 대응하는 성분을 택한 후보이며, 짧은 UI 필드의 공식 한국어 표기까지 확인한 것은 아니다."
+      ],
+      "notes": [
+        "인쇄된 쇼-유의 하이픈을 보존한다."
+      ]
+    },
+    {
+      "id": "global_en:PLAYER_NINJA",
+      "draft_text": "닌자 푸 히야",
+      "derived_from_candidate_wording_id": "character-manual-candidate-001:global_en:PLAYER_NINJA",
+      "evidence_kind": "explicit_Korean_manual_display_name",
+      "supersedes_unapproved_wording_id": "character-training-names-draft-001:global_en:PLAYER_NINJA"
+    },
+    {
+      "id": "global_en:IDS_PLAYER_NINJA_SHORT",
+      "draft_text": "닌자",
+      "derived_from_candidate_wording_id": "character-manual-candidate-001:global_en:IDS_PLAYER_NINJA_SHORT",
+      "evidence_kind": "full_name_component_candidate",
+      "supersedes_unapproved_wording_id": "character-training-names-draft-001:global_en:IDS_PLAYER_NINJA_SHORT",
+      "questions": [
+        "전체 한국어 이름에서 원문 짧은 이름에 대응하는 성분을 택한 후보이며, 짧은 UI 필드의 공식 한국어 표기까지 확인한 것은 아니다."
+      ]
+    },
+    {
+      "id": "global_en:PLAYER_CHOP",
+      "draft_text": "촙 & 스틱스",
+      "derived_from_candidate_wording_id": "character-manual-candidate-001:global_en:PLAYER_CHOP",
+      "evidence_kind": "explicit_Korean_manual_display_name",
+      "supersedes_unapproved_wording_id": "character-training-names-draft-001:global_en:PLAYER_CHOP",
+      "notes": [
+        "촙의 받침과 & 양쪽 공백을 보존한다."
+      ]
+    },
+    {
+      "id": "global_en:IDS_PLAYER_CHOP_SHORT",
+      "draft_text": "촙",
+      "derived_from_candidate_wording_id": "character-manual-candidate-001:global_en:IDS_PLAYER_CHOP_SHORT",
+      "evidence_kind": "explicit_short_name_on_printed_page",
+      "supersedes_unapproved_wording_id": "character-training-names-draft-001:global_en:IDS_PLAYER_CHOP_SHORT",
+      "notes": [
+        "촙의 받침과 & 양쪽 공백을 보존한다."
+      ]
+    },
+    {
+      "id": "global_en:PLAYER_SPANKY",
+      "draft_text": "캔디 롤",
+      "derived_from_candidate_wording_id": "character-manual-candidate-001:global_en:PLAYER_SPANKY",
+      "evidence_kind": "explicit_Korean_manual_display_name",
+      "supersedes_unapproved_wording_id": "character-training-names-draft-001:global_en:PLAYER_SPANKY"
+    },
+    {
+      "id": "global_en:IDS_PLAYER_SPANKY_SHORT",
+      "draft_text": "캔디",
+      "derived_from_candidate_wording_id": "character-manual-candidate-001:global_en:IDS_PLAYER_SPANKY_SHORT",
+      "evidence_kind": "explicit_short_name_in_printed_quote",
+      "supersedes_unapproved_wording_id": "character-training-names-draft-001:global_en:IDS_PLAYER_SPANKY_SHORT"
+    },
+    {
+      "id": "global_en:PLAYER_LUCY",
+      "draft_text": "루시 캐논",
+      "derived_from_candidate_wording_id": "character-manual-candidate-001:global_en:PLAYER_LUCY",
+      "evidence_kind": "explicit_Korean_manual_display_name",
+      "supersedes_unapproved_wording_id": "character-training-names-draft-001:global_en:PLAYER_LUCY",
+      "notes": [
+        "인쇄 표기는 캐논이며 이전 후보 캐넌과 다르다."
+      ]
+    },
+    {
+      "id": "global_en:IDS_PLAYER_LUCY_SHORT",
+      "draft_text": "루시",
+      "derived_from_candidate_wording_id": "character-manual-candidate-001:global_en:IDS_PLAYER_LUCY_SHORT",
+      "evidence_kind": "explicit_short_name_in_printed_quote",
+      "supersedes_unapproved_wording_id": "character-training-names-draft-001:global_en:IDS_PLAYER_LUCY_SHORT",
+      "notes": [
+        "인쇄 표기는 캐논이며 이전 후보 캐넌과 다르다."
+      ]
+    },
+    {
+      "id": "global_en:PLAYER_CHIKI",
+      "draft_text": "손오공",
+      "derived_from_candidate_wording_id": "character-manual-candidate-001:global_en:PLAYER_CHIKI",
+      "evidence_kind": "explicit_Korean_manual_display_name",
+      "supersedes_unapproved_wording_id": "character-training-names-draft-001:global_en:PLAYER_CHIKI",
+      "notes": [
+        "이전 신화 추측과 달리 한국어 매뉴얼이 Monkey와 손오공을 명시적으로 병기한다."
+      ]
+    },
+    {
+      "id": "global_en:IDS_PLAYER_CHIKI_SHORT",
+      "draft_text": "손오공",
+      "derived_from_candidate_wording_id": "character-manual-candidate-001:global_en:IDS_PLAYER_CHIKI_SHORT",
+      "evidence_kind": "same_full_and_short_source_identity",
+      "supersedes_unapproved_wording_id": "character-training-names-draft-001:global_en:IDS_PLAYER_CHIKI_SHORT",
+      "notes": [
+        "이전 신화 추측과 달리 한국어 매뉴얼이 Monkey와 손오공을 명시적으로 병기한다."
+      ]
+    },
+    {
+      "id": "global_en:PLAYER_CAPTAIN",
+      "draft_text": "캡틴 원톤",
+      "derived_from_candidate_wording_id": "character-manual-candidate-001:global_en:PLAYER_CAPTAIN",
+      "evidence_kind": "explicit_Korean_manual_display_name"
+    },
+    {
+      "id": "global_en:IDS_PLAYER_CAPTAIN_SHORT",
+      "draft_text": "캡틴",
+      "derived_from_candidate_wording_id": "character-manual-candidate-001:global_en:IDS_PLAYER_CAPTAIN_SHORT",
+      "evidence_kind": "explicit_short_name_in_printed_quote"
+    },
+    {
+      "id": "global_en:PLAYER_XUITAN",
+      "draft_text": "쉬탄 사우어",
+      "derived_from_candidate_wording_id": "character-manual-candidate-001:global_en:PLAYER_XUITAN",
+      "evidence_kind": "explicit_Korean_manual_display_name"
+    },
+    {
+      "id": "global_en:IDS_PLAYER_XUITAN_SHORT",
+      "draft_text": "쉬",
+      "derived_from_candidate_wording_id": "character-manual-candidate-001:global_en:IDS_PLAYER_XUITAN_SHORT",
+      "evidence_kind": "inferred_split_not_attested_as_standalone_Korean_name",
+      "questions": [
+        "매뉴얼은 Xui Tan을 쉬탄으로 붙여 쓴다. 쉬는 Xui에 대응시킨 파생 후보이며, 문서에 단독으로 인쇄된 한국어 이름이라고 주장하지 않는다."
+      ]
+    },
+    {
+      "id": "global_en:PLAYER_ANG_WU",
+      "draft_text": "샤오 팅",
+      "derived_from_candidate_wording_id": "character-manual-candidate-001:global_en:PLAYER_ANG_WU",
+      "evidence_kind": "explicit_Korean_manual_display_name",
+      "supersedes_unapproved_wording_id": "character-training-names-draft-001:global_en:PLAYER_ANG_WU"
+    },
+    {
+      "id": "global_en:IDS_PLAYER_ANG_WU_SHORT",
+      "draft_text": "팅",
+      "derived_from_candidate_wording_id": "character-manual-candidate-001:global_en:IDS_PLAYER_ANG_WU_SHORT",
+      "evidence_kind": "full_name_component_candidate",
+      "supersedes_unapproved_wording_id": "character-training-names-draft-001:global_en:IDS_PLAYER_ANG_WU_SHORT",
+      "questions": [
+        "전체 한국어 이름에서 원문 짧은 이름에 대응하는 성분을 택한 후보이며, 짧은 UI 필드의 공식 한국어 표기까지 확인한 것은 아니다."
+      ]
+    }
+  ]
+}

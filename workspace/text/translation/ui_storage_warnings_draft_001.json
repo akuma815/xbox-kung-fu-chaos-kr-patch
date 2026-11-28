@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "draft_id": "ui-storage-warnings-draft-001",
+  "purpose": "six_storage_warning_drafts_with_preserved_line_segments",
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "context_package": "workspace/text/reports/storage_warning_context_001.json",
+  "control_policy": "work/analysis/inf_escape_policy_001.json",
+  "state": "in_progress_unapproved",
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "human_approval": "not_received",
+  "independent_review": "pending",
+  "candidate_decisions": [
+    {"decision_id": "candidate.feature.final_cut.001", "source_referent": "Final Cut replay/editing feature", "candidate": "파이널 컷", "scope": "Storage warning text; future related menu terms require consistency review", "state": "unapproved_candidate"},
+    {"decision_id": "candidate.storage.block.001", "source_referent": "Xbox storage block unit", "candidate": "블록", "scope": "Storage warnings", "state": "unapproved_candidate", "constraint": "Do not substitute MB/GB or infer a conversion."}
+  ],
+  "entries": [
+    {"id": "global_en:IDS_WARNING_FINAL_CUT_SAVE_FAIL", "draft_text": "파이널 컷을 저장할 빈 블록이 부족합니다.\\n이 파이널 컷을 저장하려면 파이널 컷 삭제\\n기능을 먼저 이용하세요. 계속하려면 A를 누르세요.", "decision_ids": ["candidate.feature.final_cut.001", "candidate.storage.block.001"], "questions": ["Delete Final Cuts를 기능 설명으로 옮겼다. 실제 삭제 메뉴의 라벨과 일치 여부를 이어 확인하며 따옴표로 확정 메뉴명을 표시하지 않았다."]},
+    {"id": "global_en:IDS_WARNING_FINAL_CUT_NO_LOAD", "draft_text": "이 파이널 컷을 불러올 수 없습니다.\\n계속하려면 A를 누르세요.", "decision_ids": ["candidate.feature.final_cut.001"]},
+    {"id": "global_en:IDS_WARNING_FINAL_CUT_NO_SLOTS", "draft_text": "파이널 컷이 이미 99개 저장되어 있습니다.\\n계속하려면 A를 누르세요.", "decision_ids": ["candidate.feature.final_cut.001"], "questions": ["이미 99개라는 원문 사실만 옮겼다. 상한값 99라는 별도 주장을 추가하지 않았다."]},
+    {"id": "global_en:IDS_WARNING_FINAL_CUT_SPACE", "draft_text": "Xbox에 빈 블록이 부족하여\\n파이널 컷을 저장할 수 없습니다. 55블록을 더 확보해야 합니다.\\n저장하지 않고 계속하려면 A, 공간을 확보하려면 B를 누르세요.", "decision_ids": ["candidate.feature.final_cut.001", "candidate.storage.block.001"], "questions": ["55는 추가로 확보할 블록 수로 유지했다. A는 저장하지 않고 계속, B는 공간 확보라는 서로 다른 선택을 보존했다."]},
+    {"id": "global_en:IDS_WARNING_OPTION_SPACE", "draft_text": "Xbox에 빈 블록이 부족합니다.\\n게임 설정과 진행 상황을 저장할 공간이 필요합니다.\\n게임 실행에는 빈 블록이 최소 1개 필요합니다.\\nA를 눌러 빈 블록을 더 확보하세요.", "decision_ids": ["candidate.storage.block.001"], "questions": ["원문 네 줄의 정보 순서를 유지했다. 번역 줄 너비와 원문의 연결 문장이 한국어에서 분리된 부분은 별도 의미·레이아웃 검토가 필요하다."]},
+    {"id": "global_en:IDS_WARNING_OPTION_CORUPT", "draft_text": "저장된 설정과 진행 상황을 불러올 수 없습니다.\\n설정과 진행 상황이 기본값으로 초기화됩니다.\\n계속하려면 A를 누르세요.", "questions": ["초기화의 대상이 설정과 진행 상황 모두임을 명시했다. 별도 복구 방법이나 안전 보장을 추가하지 않았다."]}
+  ],
+  "limits": ["Literal A/B labels and numbers are protected; no action-icon substitution.", "Raw newline token is one U+005C followed by U+006E; do not interpret JSON escaping as extra slashes.", "No warning was triggered and no save, deletion or dashboard operation was performed.", "Rendering flags, glyph coverage, line geometry and runtime remain unverified; not selected by the existing token-free builder."]
+}

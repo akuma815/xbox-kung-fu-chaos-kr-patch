@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "draft_id": "training-wood2-draft-001",
+  "purpose": "sixteen_nonempty_advanced_combo_subtitles_preserving_source_index_domain",
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "dynamic_index_evidence": "work/analysis/dynamic_training_text_001.json",
+  "consumer_evidence": "work/analysis/training_text_consumers_002.json",
+  "control_policy": "work/analysis/inf_escape_policy_001.json",
+  "state": "in_progress_unapproved",
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "human_approval": "not_received",
+  "independent_review": "pending",
+  "candidate_decisions": [
+    {"decision_id": "candidate.combat.combo.001", "candidate": "콤보", "scope": "Same unapproved linked-attack term as basic training subtitles", "state": "unapproved_candidate"},
+    {"decision_id": "candidate.combat.counter.001", "candidate": "반격", "scope": "Same unapproved counter-attack term as basic training subtitles", "state": "unapproved_candidate"},
+    {"decision_id": "candidate.combat.block_fast.001", "candidate": "방어 / 빠른 공격", "scope": "Same unapproved combat terms as basic training subtitles", "state": "unapproved_candidate"}
+  ],
+  "entries": [
+    {"id": "global_en:IDS_TRAIN_WOOD2_SUB0", "draft_text": "반격 다음에는 적을 쓰러뜨리는 공격을 이어라!", "decision_ids": ["candidate.combat.counter.001"]},
+    {"id": "global_en:IDS_TRAIN_WOOD2_SUB1", "draft_text": "반격 뒤에는 언제나 공격을 이어 보라!", "decision_ids": ["candidate.combat.counter.001"], "questions": ["Try의 시도 의미를 유지했다. 뒤 공격이 반드시 적중한다는 별도 보장은 이 항목에 넣지 않았다."]},
+    {"id": "global_en:IDS_TRAIN_WOOD2_SUB2", "draft_text": "반격이 맞으면, 이어지는 공격도 맞는다!", "decision_ids": ["candidate.combat.counter.001"], "questions": ["반격이 적중하면 후속 공격도 적중한다는 원문 조건부 진술을 유지했다. 실제 전투 판정의 모든 예외를 검증한 것으로 주장하지 않는다."]},
+    {"id": "global_en:IDS_TRAIN_WOOD2_SUB3", "draft_text": "반격 뒤에 막을 수 없는 공격을 이어라!", "decision_ids": ["candidate.combat.counter.001"]},
+    {"id": "global_en:IDS_TRAIN_WOOD2_SUB4", "draft_text": "이건 가장 강력한 콤보 중 하나다!", "decision_ids": ["candidate.combat.combo.001"], "questions": ["One Of를 유지하여 유일한 최강 콤보라고 바꾸지 않았다."]},
+    {"id": "global_en:IDS_TRAIN_WOOD2_SUB5", "draft_text": "반격 뒤에는 언제나 강력한 공격을 이어라!", "decision_ids": ["candidate.combat.counter.001"]},
+    {"id": "global_en:IDS_TRAIN_WOOD2_SUB6", "draft_text": "긴 콤보는 여러 적을 상대할 때 유용하다!", "decision_ids": ["candidate.combat.combo.001"]},
+    {"id": "global_en:IDS_TRAIN_WOOD2_SUB7", "draft_text": "긴 콤보는 방어하는 적을 상대할 때도 좋다!", "decision_ids": ["candidate.combat.combo.001", "candidate.combat.block_fast.001"]},
+    {"id": "global_en:IDS_TRAIN_WOOD2_SUB8", "draft_text": "콤보가 길어질수록 더 강력해진다!", "decision_ids": ["candidate.combat.combo.001"]},
+    {"id": "global_en:IDS_TRAIN_WOOD2_SUB9", "draft_text": "공격 뒤에 빠른 공격을 이어라!", "decision_ids": ["candidate.combat.block_fast.001"]},
+    {"id": "global_en:IDS_TRAIN_WOOD2_SUB10", "draft_text": "그러면 반격하려는 적의 허를 찌를 수 있다!", "decision_ids": ["candidate.combat.counter.001"], "questions": ["This는 바로 앞 공격→빠른 공격 문맥을 받는 연결로 유지했다."]},
+    {"id": "global_en:IDS_TRAIN_WOOD2_SUB11", "draft_text": "반격하기 좋아하는 적의 허를 찔러라!", "decision_ids": ["candidate.combat.counter.001"]},
+    {"id": "global_en:IDS_TRAIN_WOOD2_SUB12", "draft_text": "적이 방어하고 있다면, 막을 수 없는 공격을 덧붙여라!", "decision_ids": ["candidate.combat.block_fast.001"]},
+    {"id": "global_en:IDS_TRAIN_WOOD2_SUB13", "draft_text": "막을 수 없는 공격은 모두 콤보를 끝낸다!", "decision_ids": ["candidate.combat.combo.001"], "questions": ["All의 범위를 유지했다. 오직 이 공격만 콤보를 끝낸다는 역명제는 추가하지 않았다."]},
+    {"id": "global_en:IDS_TRAIN_WOOD2_SUB14", "draft_text": "콤보는 최대 네 번까지 이어진다!", "decision_ids": ["candidate.combat.combo.001"], "protected_quantity": {"source_expression": "Four", "draft_expression": "네 번", "value": 4}, "questions": ["길이 Four를 최대 네 번으로 옮겼다. 공격 입력 수·적중 수의 엄밀한 단위는 별도 의미 판단이 필요해 4연타나 4히트로 확정하지 않았다."]},
+    {"id": "global_en:IDS_TRAIN_WOOD2_SUB15", "draft_text": "공격을 조합해 훨씬 더 많은 콤보를 찾아내라!", "decision_ids": ["candidate.combat.combo.001"], "reachability": "outside_current_conditional_0_to_14_domain_unresolved", "questions": ["현재 확인한 15행 스폰 데이터 조건에서는 인덱스15가 범위 밖이다. 원문이 있으므로 초안은 남기되 정상 플레이 노출이나 전역 미사용을 단정하지 않는다."]}
+  ],
+  "empty_source_indices_preserved_without_translation_credit": [16,17,18,19,20,21,22,23,24,25,26],
+  "limits": [
+    "Sixteen nonempty records are authored out of the 27-record WOOD2 group; eleven empty records are not translated or counted as new work.",
+    "Indices 0..14 are only conditionally in range for the identified mystic data. Index15 reachability remains unresolved.",
+    "All entries are token-free. Source identifiers, source order and raw source bytes remain immutable.",
+    "No game file, ISO or canonical translation ledger is changed. No UI or emulator is used.",
+    "No claim of gameplay truth, all-route coverage, final wording, font capacity, layout or distribution eligibility."
+  ]
+}

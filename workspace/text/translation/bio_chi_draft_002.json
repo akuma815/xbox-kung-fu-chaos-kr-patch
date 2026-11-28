@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "draft_id": "bio-chi-draft-002",
+  "purpose": "complete_profile_prose_proposals_with_original_physical_row_links_not_reinsertion_input",
+  "source_baseline": "workspace/text/source/frontend_en_longtext_001.json",
+  "source_baseline_sha256": "d69e1fe98619208069358ccc2ac28f4526df8332c21780d7bade09e70d77478f",
+  "source_asset": "specialcasttextchi.inf",
+  "source_asset_sha256": "e83cb90d67b2bca035e06c8c203debab16bff69a2903f3d59da047ccfcba0046",
+  "source_context": "work/analysis/character_bio_context_002.json",
+  "source_context_sha256": "645c035605f17126ba6ae0b4b4fffae8f1638724db33b84b94c353d6d267f06f",
+  "name_draft": "workspace/text/translation/character_names_draft_002.json",
+  "name_draft_sha256": "086a0d2027358fb0ff2b1b69e1fdb5f47db2e73059d01a4375574352f0489764",
+  "entries": [
+    {
+      "context_unit_id": "chi_bio_context_002/display_name",
+      "wording_id": "bio-chi-draft-002:display_name",
+      "original_row_ids": [
+        "front_end_en/specialcasttextchi.inf@000000d2"
+      ],
+      "source_raw_sha256": "b157c35cfe31b17b7c2f8a1c264ccabf0b9c74c4635511dc7d8b427dc4734a30",
+      "draft_prose": "손오공",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-chi-draft-001:display_name"
+    },
+    {
+      "context_unit_id": "chi_bio_context_002/age_label",
+      "wording_id": "bio-chi-draft-002:age_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextchi.inf@000000ee"
+      ],
+      "source_raw_sha256": "53a1fe8c4fcc694ef788cb65cb979da2ddb1126e3cb2307d8c36a87a79c0fbf1",
+      "draft_prose": "나이:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-chi-draft-001:age_label"
+    },
+    {
+      "context_unit_id": "chi_bio_context_002/age_value",
+      "wording_id": "bio-chi-draft-002:age_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextchi.inf@00000102"
+      ],
+      "source_raw_sha256": "5a4cdf9a4e67bfb734444f71c464483e4a1d0bab1b55c9cce7a62732833751a6",
+      "draft_prose": "1,000세 이상.",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-chi-draft-001:age_value"
+    },
+    {
+      "context_unit_id": "chi_bio_context_002/born_label",
+      "wording_id": "bio-chi-draft-002:born_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextchi.inf@0000012c"
+      ],
+      "source_raw_sha256": "0b7d7eeee74580766311d9a3f826037085d958da34394d03899d678a0414147f",
+      "draft_prose": "출생:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-chi-draft-001:born_label"
+    },
+    {
+      "context_unit_id": "chi_bio_context_002/born_value",
+      "wording_id": "bio-chi-draft-002:born_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextchi.inf@00000142"
+      ],
+      "source_raw_sha256": "5490b705e00e207e518af2ab79859f508e5167025efc3ce13388baeb0d13e44e",
+      "draft_prose": "자신의 해.",
+      "questions": [
+        "Year of Himself는 자기 자신을 가리키는 농담이다. 설명용으로 원숭이띠로 고치지 않았다. 이어지는 별자리 원숭이 역시 원문의 의도적 불일치로 남겼다."
+      ],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-chi-draft-001:born_value"
+    },
+    {
+      "context_unit_id": "chi_bio_context_002/sign_label",
+      "wording_id": "bio-chi-draft-002:sign_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextchi.inf@00000172"
+      ],
+      "source_raw_sha256": "ca553a3d63a780fdd9526596cc50c2591574c06a0ab4fa8254e7304b3df1c874",
+      "draft_prose": "별자리:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-chi-draft-001:sign_label"
+    },
+    {
+      "context_unit_id": "chi_bio_context_002/sign_value",
+      "wording_id": "bio-chi-draft-002:sign_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextchi.inf@00000188"
+      ],
+      "source_raw_sha256": "4eb2db1e06df68c0d53622326424a2bda93fd3f1ba4b0e5e91248fad202e783e",
+      "draft_prose": "원숭이.",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-chi-draft-001:sign_value"
+    },
+    {
+      "context_unit_id": "chi_bio_context_002/hobbies_label",
+      "wording_id": "bio-chi-draft-002:hobbies_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextchi.inf@000001a6"
+      ],
+      "source_raw_sha256": "315a0388506eeeb5d4993f7042e8f63db4dc39aeba382d384dfead28019a4b5d",
+      "draft_prose": "취미:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-chi-draft-001:hobbies_label"
+    },
+    {
+      "context_unit_id": "chi_bio_context_002/hobbies_value",
+      "wording_id": "bio-chi-draft-002:hobbies_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextchi.inf@000001c2",
+        "front_end_en/specialcasttextchi.inf@00000210"
+      ],
+      "source_raw_sha256": "4b1a1c39121cc15bfae853a1eaf18a95b25cf04cf435849e686e970b337cd2c7",
+      "draft_prose": "속임수, 마술, 아랫도리에서 벌레 떼기.",
+      "questions": [
+        "Nether regions는 아랫도리를 뜻하며 저승이 아니다. 원문의 천박한 반전과 어감 강도를 검토한다."
+      ],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-chi-draft-001:hobbies_value"
+    },
+    {
+      "context_unit_id": "chi_bio_context_002/possession_label",
+      "wording_id": "bio-chi-draft-002:possession_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextchi.inf@00000236"
+      ],
+      "source_raw_sha256": "e801f7707dad968953b3ab60d543bea14168978a0fb4aa18dd3ff1cc17c6e746",
+      "draft_prose": "세상에서 가장 소중한 소유물:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-chi-draft-001:possession_label"
+    },
+    {
+      "context_unit_id": "chi_bio_context_002/possession_value",
+      "wording_id": "bio-chi-draft-002:possession_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextchi.inf@00000284"
+      ],
+      "source_raw_sha256": "290fc91ddcc5107839d2751fb180632389465ddc9ef890dc302cb1135bccbc39",
+      "draft_prose": "마법의 지팡이.",
+      "questions": [
+        "원문은 이름 없는 Magical staff다. 공식 인물명 손오공을 쓰더라도 여의봉이나 다른 서유기 설정을 가져오지 않았다."
+      ],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-chi-draft-001:possession_value"
+    },
+    {
+      "context_unit_id": "chi_bio_context_002/life_history_label",
+      "wording_id": "bio-chi-draft-002:life_history_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextchi.inf@000002b0"
+      ],
+      "source_raw_sha256": "f45d934b3ae9f32e5fb0338b6b32d0e5c6346cfb77f61118b0571c0e590e937d",
+      "draft_prose": "살아온 이야기:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-chi-draft-001:life_history_label"
+    },
+    {
+      "context_unit_id": "chi_bio_context_002/life_history_value",
+      "wording_id": "bio-chi-draft-002:life_history_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextchi.inf@000002d6",
+        "front_end_en/specialcasttextchi.inf@0000031c",
+        "front_end_en/specialcasttextchi.inf@00000360",
+        "front_end_en/specialcasttextchi.inf@000003a4",
+        "front_end_en/specialcasttextchi.inf@000003e6",
+        "front_end_en/specialcasttextchi.inf@0000042e",
+        "front_end_en/specialcasttextchi.inf@00000476",
+        "front_end_en/specialcasttextchi.inf@000004bc",
+        "front_end_en/specialcasttextchi.inf@000004fe",
+        "front_end_en/specialcasttextchi.inf@00000544",
+        "front_end_en/specialcasttextchi.inf@0000058c",
+        "front_end_en/specialcasttextchi.inf@000005d8"
+      ],
+      "source_raw_sha256": "e8b66949fec0a3247d2103d3ad8c0320b33f36731d08063f35bb50afeebbc851",
+      "draft_prose": "아득히 먼 옛날, 산신은 동물 왕국의 모든 생물을 성대한 잔치에 초대했다. 하지만 동물 11마리와 손오공만 나타났다. 산신은 참석한 동물들에게 상으로 각자의 이름을 딴 해를 하나씩 주었다. 손오공은 술에 취해 산신이 가장 아끼는 식탁보에 오줌을 쌌다. 격분한 산신은 손오공을 불사신으로 만들어, 손오공이 저지른 일을 \"반성할 시간을 아주 넉넉히\" 주었다.",
+      "questions": [
+        "산신은 이름 없는 Mountain God이며 옥황상제나 부처로 바꾸지 않았다. 11마리와 손오공의 합계는12다.",
+        "불사는 잔치 참석의 상이 아니라 손오공의 음주 후 소변 행위에 대한 벌이다.",
+        "An infinity ago를 아득히 먼 옛날로 자연화한 후보다. 기존 신화의 사건이나 정확한 연대는 추가하지 않았다."
+      ],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-chi-draft-001:life_history_value"
+    },
+    {
+      "context_unit_id": "chi_bio_context_002/film_history_label",
+      "wording_id": "bio-chi-draft-002:film_history_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextchi.inf@00000614"
+      ],
+      "source_raw_sha256": "644d075b0461fe843d57515ead7a4cb6ffe95956dc81cda7474b9480c9c451e2",
+      "draft_prose": "영화 경력:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-chi-draft-001:film_history_label"
+    },
+    {
+      "context_unit_id": "chi_bio_context_002/film_history_value",
+      "wording_id": "bio-chi-draft-002:film_history_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextchi.inf@0000063a",
+        "front_end_en/specialcasttextchi.inf@00000682",
+        "front_end_en/specialcasttextchi.inf@000006ca",
+        "front_end_en/specialcasttextchi.inf@00000718",
+        "front_end_en/specialcasttextchi.inf@0000075e",
+        "front_end_en/specialcasttextchi.inf@000007ac",
+        "front_end_en/specialcasttextchi.inf@000007f4",
+        "front_end_en/specialcasttextchi.inf@0000083e",
+        "front_end_en/specialcasttextchi.inf@00000882",
+        "front_end_en/specialcasttextchi.inf@000008c8",
+        "front_end_en/specialcasttextchi.inf@0000090e",
+        "front_end_en/specialcasttextchi.inf@00000956"
+      ],
+      "source_raw_sha256": "c2e51b0d3d6a3acd902e65e909468485cabe0a48a135bbbd6a2f0451ce9a9de8",
+      "draft_prose": "어느 날 손오공은 팅의 초기 실험 단편영화 \"안달루시아의 원숭이\" 촬영장에 나타났다. 그때까지 팅은 살아 있는 배우를 단 한 명도 쓰지 않았다. 초기 편집본은 진흙 웅덩이가 햇볕에 말라 먼지가 되는 장면뿐이었다. 팅은 손오공의 등장을 징조로 받아들이고 그를 각본에 넣었다. 이후 손오공은 팅의 영화적 상징 체계에서 빠질 수 없는 존재가 되었다.",
+      "questions": [
+        "Un Singe Andalusia는 안달루시아의 원숭이라는 미승인 번역 제목이다. 실험영화 맥락의 실재 영화 연상은 강하지만 공식 패러디 대응으로 확정하지 않는다.",
+        "팅은 샤오 팅이다. 손오공이 오기 전 이미 촬영하던 작품에 그를 추가했으며 처음부터 그를 위해 작품을 만든 것으로 바꾸지 않았다.",
+        "살아 있는 배우를 쓰지 않았다는 말 뒤에 초기 편집본이 말라 가는 웅덩이뿐이었다는 설명을 남겼다. 죽은 배우를 촬영했다는 뜻이 아니다.",
+        "cinematic symbology를 영화적 상징 체계로 옮긴 후보이며 실제 영화 내 반복 출연 장면을 새로 확인한 것은 아니다."
+      ],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-chi-draft-001:film_history_value"
+    }
+  ],
+  "logical_units": 15,
+  "source_physical_rows": 56,
+  "physical_rows_selected_for_product_build": 0,
+  "source_reflow_performed": false,
+  "source_controls_preserved_in_context": true,
+  "prose_contains_runtime_controls": false,
+  "consumer_followup": "work/analysis/character_bio_consumer_001.json",
+  "independent_review": "pending_for_revision_002",
+  "human_approval": false,
+  "distribution_eligible": false,
+  "runtime_verified": false,
+  "selected_for_build": false,
+  "known_gates": [
+    "Original bytes, source row IDs, control declarations, blank rows and CRLF remain untouched.",
+    "Logical prose is not a runtime row or insertion input; explicit renderer-aware layout is separate.",
+    "Names of roles and fictional films, wordplay, cultural adaptation and narrator register are unapproved.",
+    "No canonical translation, INF, JAM, font or ISO is changed."
+  ],
+  "previous_draft": "workspace/text/translation/bio_chi_draft_001.json",
+  "previous_draft_sha256": "8f555e7acaf87568104c0abadf50178c24f7e9cd3e483aa686c57bd72425ede3",
+  "previous_authored_input": {
+    "authored_input": "workspace/text/translation/bio_chi_xui_authored_001.json",
+    "authored_input_sha256": "2fa7917063f470c2b1602226bd2dfc1e2d9710adbcde2588fa80e65cbf0a351a"
+  },
+  "revision_source": "workspace/scripts/revise_cap_chi_biographies_002.py",
+  "revision_source_sha256": "358b26df3d312305d15221b180db7a967c4a435c430e306ad7af34026ef9fbfc",
+  "revision_rationale": "독립 검토에서 지적된 반성 주체의 지시 대상 혼동을 피하도록 자신이 대신 손오공이로 명시했다."
+}

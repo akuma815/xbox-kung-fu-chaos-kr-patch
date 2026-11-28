@@ -1,0 +1,17 @@
+# Lights wording revision: final static candidate
+
+The user-directed first film cue is now 라이트!. Exactly the parent-selected development manifest 744f3cfc4c72f45661e955f9624d9ecc605b010c6a9030d8dfe9205281b220e1 and artifact manifest b602d7592b741a9d2325b935b0fbddd1bab6699eb2aa0504fe8c1048598d7a26 were used. The new lights PNG SHA256 is bfb62342fed8c384435e3a6f2a43539643a40c3714442b1995dbb706bc87c489. The other four selected PNG paths and hashes are identical to the previous selection.
+
+Output: candidate_001/global_en.txd SHA256 077885e5e2b54eefa7af271f9ffa71423e6a199290b2c85dc0cc32ee263ea524. candidate_001/global_en.group SHA256 38a67b1fa9da219b8632d5cf577602cc8a9821e812bf30c5146f71eab09b85fb.
+
+The five-item candidate is rebuilt from the same immutable ISO007-selected baseline, never from a mutable prior candidate. Two complete encodes agree byte-for-byte. Exactly 3530 registered disjoint BC3 blocks change 49297 bytes from baseline. All non-target bytes, native headers, dimensions, mips, protected blocks and decoded RGBA are unchanged. Independent standards decoding and Pillow agree exactly. Inverting all writes reconstructs the complete baseline TXD and JAM.
+
+Compared to the prior film candidate, exactly 5089 bytes differ, all within the allowed hud_lights blocks. The other four complete native records are byte-identical. All existing fonts, strings, locked label, loading image, non-target textures, archive members, headers and padding are preserved. Prior candidate files remain unchanged. The no-op, 24 negative protection/input tests and 14 consumer-slice bindings also pass in this new work directory.
+
+The actual decoded native PNGs were inspected in native-size dark/light source/art/BC3 comparisons. 라이트! 카메라! 액션! are readable and unclipped in the static preview. Rounded lettering and occupied width still differ from the original angular style; this is a provisional development design rather than final human artwork approval. Lossy BC3 edge/color changes remain, and white highlights are lower contrast on a white background. New lights foreground composite mean channel error is about3.64/255 on dark and3.91/255 on white; these measurements are not visual acceptance thresholds. Other four native images and their metrics are unchanged.
+
+User-facing technical preview: candidate_001/lights_camera_action_native_preview.png, SHA256 b3a321841a5480418fb3cac7c44373de2ed6faed48c4fe04d857b1d73ce684a3. It alpha-composites the three actual BC3-decoded 256x64 PNGs without scaling, recoloring or re-rendering glyphs. The small header says Native texture preview / not gameplay. preview_provenance.json binds its decoded inputs.
+
+Independent verifier has received the complete candidate location and hashes. No independent pass is claimed by this producer report. ISO007 remains unchanged and no new ISO was created. No GUI, GPU, emulator, focus/input or transfer operation occurred. Runtime remains NOT_RUN. Development-only and non-distributable, not a release candidate.
+
+Implementation note: the prior generic pipeline source was copied unchanged, not monkey-patched. A new explicit driver validates the selected manifest and current wording pins. The manifest deliberately omits duplicated envelope/stroke fields for unchanged artwork; those four inputs are verified by exact prior path/hash/RGBA identity and the unchanged authoritative native-envelope specification. No missing field is substituted into new lights artwork, which must explicitly specify the exact new literal, envelope and one-pixel stroke.

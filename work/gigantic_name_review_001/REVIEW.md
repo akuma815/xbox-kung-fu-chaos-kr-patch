@@ -1,0 +1,44 @@
+# Gigantic name alternative: independent review 001
+
+## Decision summary
+
+The four proposals are review candidates, not approved replacements. None is selected, distributed, or newly attributed to a past build. Source identity and full source lines are retained in report.json. The reviewer personally viewed the bound 512x256 ship texture: its upper-left lettering visibly reads GIGANTIC. TITANIC in asset and key names does not change that transcription.
+
+The original full functional unit was read: main-stage descriptions say Attack Of The Icebergs; level instructions say to fight up a sinking ocean liner, avoid sliding objects and water, throw objects at enemies, and fight in the last lifeboat. Ninja Challenge adds three Stars and Chop & Styx, plus a Super Attack hint. Closing and deleted-scene instructions establish rescue/life rings/seal and iceberg-bumping as distinct related scenes. All matching TITANIC records and every Gigantic reference are retained byte-checked in report.json, including lock requirements. This context supports a large fracture/shipwreck reading of Crack. It does not establish an additional bawdy, drug, or racial reading, nor an exact moment at which a hull visibly splits.
+
+Gigantic operates both as the English adjective “enormous” in Gigantic Crack and as the fictional ship lettering. Its sound and sinking-liner setting evoke Titanic; that relationship is an interpretation supported by the source combination, not permission to replace the visible name. 자이갠틱 is a plausible sound rendering of English gigantic (initial /dʒaɪ/, stressed /gæn/, ending /tɪk/). It is a proposed project rendering, not a verified official Korean name. The English ending -antic is not especially recognizable as Korean 타이타닉, so transliteration does not preserve the full joke for Korean readers.
+
+## Per-unit findings
+
+1. **global_en:IDS_TITANIC_MAIN_TITLE — Gigantic Crack → 자이갠틱: 대균열.** Source line SHA256 356037f6f22421d111dc618f7e35a519db80f8087d672e5ead65e2e6e84164bc. This keeps the fictional ship sound and the major-fracture idea; 대 supplies the size otherwise lost when Gigantic becomes a name. However, the colon introduces name-plus-subtitle syntax absent from the source, rather than preserving its adjective/noun ambiguity. 대균열 is an elevated disaster-title phrase; it can suggest a major rupture or rift, whereas Crack is shorter and punchier. This is a defensible adaptation for human selection, not a literal equivalence or approved improvement. Known conditional consumers: ORNATE styles14 and39, including selected-stage and unlock-title routes.
+
+2. **global_en:TIT_TITANIC_MAIN_TITLE — Gigantic Crack → 자이갠틱: 대균열.** Source line SHA256 b9042d6b4a4019f166c66e227bff07b4e11b329a560172f73f8ff60059c5f1e6. Reviewed as its own source record. Same movie/stage identity and exact English title support the same wording as unit1. The distinct plain-title table route uses ORNATE style0; approval or fitting on the stage selector cannot stand in for this screen. Colon is ordinary authored punctuation, not a preserved control code.
+
+3. **global_en:IDS_TITANIC_MF_SAVE — Gigantic Crack Shoot → 자이갠틱 대균열 촬영.** Source line SHA256 daa6177727c8c2fd82b8db75b2d730f9c09b9674fefcdfe9c7e3c56acf01754d. 촬영 is appropriate to the filmmaking/saved-film context, not weapon shooting. It retains both title components and distinct stage3/mode0 identity. Removing the colon makes the Korean phrase less clearly name-plus-subtitle, but is a coherent proposed save-label variation if explicitly selected with the titles. It should not be described as exactly the title plus 촬영. Style20/SIMPLE0.9 is the known saved-row route. Preserve original stored names, path/hash/deletion behavior and the original42 recognition contract. Neither this candidate nor 타이타닉 촬영 is shipped Korean alias history. No new alias registry or save was written here.
+
+4. **Ship texture GIGANTIC → 자이갠틱.** The proposed sound rendering makes the ship name consistent with the proposed titles. It loses the immediately readable English adjective and the original Latin-capital lettering's visual joke/style. Keeping GIGANTIC unchanged is a feasible wording/scope alternative that preserves source artwork, even if title text is Korean. A Korean ship label requires separate graphic design, mapping/reachability and runtime assessment; no SIMPLE/ORNATE width can establish its fit. No masks, pixels, font assets, or texture bytes were changed. The bound PNG and native-structure/member identities are preserved with the proposal.
+
+## Old wording, alternatives and recommendation
+
+타이타닉 is concise and immediately evokes the famous film for Korean readers. It loses Crack entirely and replaces the fictional GIGANTIC with the real movie/ship name. Prior manual-context records contain a Korean 타이타닉 adaptation beside a nonidentical English transcription; this does not prove it is the official Korean title of this exact source revision, nor does it name the visible ship. The present review does not independently inspect or authenticate that manual. Existing frozen references are historical evidence, not approval of semantic loss.
+
+The proposed connected set is more source-complete and is suitable to present as an option, subject to its explicit losses and glyph/consumer work. Alternatives for human comparison, not newly adopted drafts:
+
+- Retain the fictional-name sound plus a fracture subtitle, as proposed: strongest connected identity and fracture preservation; weaker instantly recognizable Titanic joke and new subtitle syntax.
+- Meaning-led 거대한 균열: retains adjective+noun meaning with less invented title structure, but no Korean proper-name echo linking it to GIGANTIC and weaker film allusion. This option has not been font-measured here.
+- Preserve English GIGANTIC on the ship while selecting Korean title/save text: protects source graphic lettering and avoids unproved texture editing, but Korean-to-English identity needs deliberate presentation judgment.
+- Retain the old 타이타닉 adaptation only if a human expressly chooses familiar-film recognition over both fictional identity and Crack. It is not a semantically equivalent fallback or a technical remedy for unavailable glyphs.
+
+A stronger Korean sound parody would be a new creative drafting assignment with its own review; this review does not invent or silently choose one. Do not shorten or alter the proposed words simply to fit the present font supply.
+
+## Dependency closure
+
+Catalog016 contains five exact title-name references: the two title records and three lock records. The latter are **LOCK_LEVEL_4_CLOSING** (Get 3 Stars On Gigantic Crack To Unlock; TITANIC_CLOSING lock), **LOCK_COMBAT_POINTS** (Get 4 Stars On Gigantic Crack To Unlock; remaining-rewards package), and **LOCK_VARIETY_CHOP_2** (Get 5 Stars On Gigantic Crack To Unlock; miniseries CHOP_2 lock). Their current Korean strings use ‘타이타닉’. report.json retains each complete source/catalog record, source raw bytes, wording ID, context path/hash, role and current unapproved status. Context files are pinned.
+
+These three are additional dependent references, not three newly drafted alternatives. A selection changing only the four requested proposals would leave inconsistent player-facing stage names in progression instructions. Reauthor/review each affected lock individually while preserving its distinct 3/4/5-star requirement and functional role. Do not bulk-replace or normalize the frozen catalog. The search covers this exact catalog and the complete extracted English INF, not every audio/graphic/localized asset in the game.
+
+## Mechanical evidence and limits
+
+Run python -B work/gigantic_name_review_001/review.py --check from the project root. It checks the candidate hash, all supplied input pins, source records against extracted INF bytes, accepted006 ABC hashes, and reproducible output. It reuses the existing audit015 abc/metrics functions, with the actual source style blocks for0/14/39/20. Inputs are read-only and new writes are confined here. Accepted006 means independently accepted static supply, not font integration or runtime acceptance.
+
+Each title route and all99 saved slot labels receive exact available-ABC checks. A missing glyph produces an explicit list and null width; no replacement or guessed missing-glyph advance is used. The aggregate float32 metric model is not exact x87 execution, clipping, shadow/Wonk geometry, layout, GPU rasterization, residency or presentation approval. The 127-unit composed-name bound is a storage/construction contract, not a screen-width limit. No pixel fitting threshold is inferred from source text length or rectangle differences. No actual save, emulator, UI/window/input, original source asset, prior candidate, catalog or build is modified. Semantic approval, route completion, integrated font coverage, alias compatibility and runtime validation remain open.

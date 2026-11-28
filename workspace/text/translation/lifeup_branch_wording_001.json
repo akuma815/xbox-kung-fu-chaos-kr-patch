@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-11-08T06:19:59.279362+00:00",
+  "author": "Parent localization worker; two existing experimental phrases adopted for independent bounded development review, not a corpus rewrite",
+  "source_text": "LIFE UP!",
+  "source_native": "global_en.group/global_en.txd/hud_lifeup",
+  "source_behavior": "One source graphic/enum3 before UseLongEnergyBar rules+64 branch; zero increments stock byone, nonzero increases energy and clamps1.0. Actual ordinary Mini-Series nonzero selections traced.",
+  "entries": [
+    {
+      "id": "hud_lifeup:lives",
+      "condition": "Original actual branch rules+64 ==0, not an independent speculative flag reread",
+      "draft_text": "목숨 +1!",
+      "rationale": "User confirmed observed lives meaning; code increments one. Exact plusone retained.",
+      "planned_tile": "upper128x32",
+      "human_wording_approval": false
+    },
+    {
+      "id": "hud_lifeup:energy",
+      "condition": "Original actual branch rules+64 !=0",
+      "draft_text": "체력 회복!",
+      "rationale": "Preserves positive energy recovery without promising a full refill; existing PoisonLair instruction draft already uses 체력. Does not change source energy amount or clamp.",
+      "planned_tile": "lower128x32",
+      "human_wording_approval": false
+    }
+  ],
+  "inputs": [
+    {
+      "path": "work/lifeup_rule_scope_001/REPORT.md",
+      "sha256": "d680e7089dbdc0f54c4ab3a4e7af05e962734e74aa55a8ea57fdb9846c21875c"
+    },
+    {
+      "path": "work/lifeup_branch_design_001/REPORT.md",
+      "sha256": "f1cc91cc8f86a5f1fc1d364843c8608833968142a5053e11f9b31a947741b56c"
+    },
+    {
+      "path": "work/life_hud_font_001/REPORT.md",
+      "sha256": "d7dc7a0514c0a60afb92192448d7613ea6b59d6859458d189eb9b2685152bf4c"
+    },
+    {
+      "path": "docs/miniseries_candi_lucy_monkey_instructions_draft_002.md",
+      "sha256": "fa3ebfa3b677f436febbaabcb66680ce1e3fbf1dc191012bf3f82219e3916cbe"
+    }
+  ],
+  "user_term_evidence": {
+    "message_id": "Sentinel_d2673f3bf0548191a8f48e35c97878ba",
+    "text": "표시 상 목숨이 맞아"
+  },
+  "renderer_proposal": "Existing Galmuri experimental art from life_hud_font_001, same128x32 consumer descriptor, proposed128x64 two-tile atlas. Exactfont/art pins and BC3/seam tests required; not selected in anyISO.",
+  "system_name_consistency": "Existing instructions identify the original award as 라이프 업 while describing its context effect. Two effect-specific popups are newdevelopment wording, not blanket approval to rename every LifeUp reference automatically.",
+  "state": "unapproved_development_wording_pending_independent_review",
+  "human_artwork_approval": false,
+  "human_layout_approval": false,
+  "selected_for_product_build": false,
+  "distribution_eligible": false,
+  "runtime": "NOT_RUN",
+  "code_status": "Near-fit in-place branch/UV design under independent review. No current patch or atlas integration."
+}

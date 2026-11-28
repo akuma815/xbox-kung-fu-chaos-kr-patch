@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "purpose": "mechanical_split_of_exact_parent_authored_input_no_prose_change",
+  "authoring_origin": {
+    "path": "workspace/text/translation/level_descriptions_authored_001.json",
+    "sha256": "b59866e30e0062d7a9b8bb76ec425faba4b44410b30437589141fe081fd9d7cf",
+    "exact_original_metadata": {
+      "schema_version": 1,
+      "authored_by": "parent_localization_worker",
+      "purpose": "Individually authored development drafts for complete level-selection descriptions and their associated unlock notices. Not approved, selected, or runtime verified.",
+      "context": "work/analysis/level_instruction_context_001.json",
+      "context_sha256": "21cad12a89148a241259730ad4399a6fcd90a603770454932ac2d4997cdaf1c6",
+      "notes": [
+        "All translations below are first-draft individual choices, not a rule-based rewrite of existing translated prose.",
+        "Quoted scene and training names refer to current development title candidates, including the separately reviewed 지독한 조롱 replacement. These are not claimed to be human-approved titles.",
+        "Descriptions at 3 and at 4 are separate source records. Preserve their exact thresholds and local-here versus global-everywhere scope; do not infer the selector solely from the suffix.",
+        "Ordinary, battle, and championship descriptions preserve the source promotional wording. They do not establish the active combat-rule selector or runtime win conditions.",
+        "Jurassic Ass Kicking, Bridge Over Troubled Waters, Hot Potato Princess, haunted Kung Fu, film filters, and the three final survival jokes remain adaptation/terminology review candidates.",
+        "Current 미니시리즈 menu wording is used here. Earlier 미니 시리즈 lock spacing is a separate editorial consistency candidate, not automatically changed.",
+        "Missing, null, or empty source entries are not invented. Full source units, raw bytes, source order, and live consumer context belong to the serializer context package."
+      ]
+    },
+    "original_unit_ids": [
+      "level-unit:TITANIC_MAIN",
+      "level-unit:TITANIC_CLOSING",
+      "level-unit:TITANIC_DELETED",
+      "level-unit:DINOSAUR_MAIN",
+      "level-unit:DINOSAUR_CLOSING",
+      "level-unit:DINOSAUR_DELETED"
+    ]
+  },
+  "entries": [
+    {
+      "id": "global_en:IDS_TITANIC_MF_DESC",
+      "draft_text": "빙산의 습격!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_TITANIC_MF_DESC_3",
+      "draft_text": "여기서 별 4개를 따면 신나는 새 플레이 방식이 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_TITANIC_MF_DESC_4",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_BAT_TITANIC_MF_DESC",
+      "draft_text": "빙산의 습격!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_CHAMP_TITANIC_MF_DESC",
+      "draft_text": "빙산의 습격!",
+      "notes": []
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_4_MAIN",
+      "draft_text": "‘수련의 길: 고급 콤보’를 완료하면 해제",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_TITANIC_CS_DESC",
+      "draft_text": "물에 빠진 배우들을 구하라!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_TITANIC_CS_DESC_3",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_TITANIC_CS_DESC_4",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_4_CLOSING",
+      "draft_text": "‘타이타닉’에서 별 3개를 획득하면 해제",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_TITANIC_DS_DESC",
+      "draft_text": "출렁이는 빙산 위의 액션!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_TITANIC_DS_DESC_3",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_TITANIC_DS_DESC_4",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_BAT_TITANIC_DS_DESC",
+      "draft_text": "출렁이는 빙산 위의 액션!",
+      "notes": []
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_4_DELETED",
+      "draft_text": "‘운명의 물개’에서 별 3개를 획득하면 해제",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_MF_DESC",
+      "draft_text": "쥐라기 엉덩이 걷어차기!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_MF_DESC_3",
+      "draft_text": "여기서 별 4개를 따면 끝내주는 필름 필터가 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_MF_DESC_4",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_BAT_DINOSAUR_MF_DESC",
+      "draft_text": "쥐라기 엉덩이 걷어차기!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_CHAMP_DINOSAUR_MF_DESC",
+      "draft_text": "쥐라기 엉덩이 걷어차기!",
+      "notes": []
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_5_MAIN",
+      "draft_text": "‘촬영 막후의 난투극’에서 별 3개를 획득하면 해제",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_CS_DESC",
+      "draft_text": "험한 물 위의 다리에서 한바탕 소동!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_CS_DESC_3",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_CS_DESC_4",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_5_CLOSING",
+      "draft_text": "‘공룡의 습격’에서 별 3개를 획득하면 해제",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_DS_DESC",
+      "draft_text": "수련잎 위에서 쿵푸 한 판!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_DS_DESC_3",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_DS_DESC_4",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!",
+      "notes": []
+    },
+    {
+      "id": "global_en:IDS_BAT_DINOSAUR_DS_DESC",
+      "draft_text": "수련잎 위에서 쿵푸 한 판!",
+      "notes": []
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_5_DELETED",
+      "draft_text": "‘기어오르는 물고기, 떨어지는 거북이’에서 별 3개를 획득하면 해제",
+      "notes": []
+    }
+  ],
+  "human_approval": false,
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "runtime_verified": false
+}

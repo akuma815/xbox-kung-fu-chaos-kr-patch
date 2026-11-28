@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "draft_id": "ui-battle-flow-draft-001",
+  "purpose": "bounded_battle_navigation_and_settings_draft",
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "state": "in_progress_unapproved",
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "human_approval": "not_received",
+  "context_package": "workspace/text/reports/ui_battle_flow_001/context.json",
+  "independent_review": "pending",
+  "reused_wording": [{"id": "global_en:IDS_BUTTON_SELECT", "wording_id": "ui-title-menu-draft-001:global_en:IDS_BUTTON_SELECT", "source_draft": "workspace/text/translation/ui_title_menu_draft_001.json"}],
+  "candidate_decisions": [
+    {"decision_id": "candidate.mode.battle.001", "source_referent": "Battle Game mode", "candidate": "대전", "scope": "Battle mode labels", "state": "unapproved_candidate", "related_wording": "ui-title-menu-draft-001:global_en:IDS_MAIN_MENU_BUTTON_BATTLE"},
+    {"decision_id": "candidate.mode.free_for_all.001", "source_referent": "Free for All / GAME_MODE_FREE_FOR_ALL", "candidate": "개인전", "scope": "Battle mode choice", "state": "unapproved_candidate"},
+    {"decision_id": "candidate.mode.team_play.001", "source_referent": "Team Play / GAME_MODE_TEAM", "candidate": "팀전", "scope": "Battle mode choice", "state": "unapproved_candidate"},
+    {"decision_id": "candidate.action.taunt_powerup.001", "source_referent": "Power-up With Taunting / BatAllowTauntMoves", "candidate": "도발로 파워업", "scope": "Battle rule toggle label", "state": "unapproved_candidate", "question": "파워업의 구체적 효과나 지속 시간은 이 라벨만으로 확정하지 않는다. 도발 액션 설명과 함께 용어를 검토한다."}
+  ],
+  "entries": [
+    {"id": "global_en:IDS_BATTLE_MODE_TITLE", "draft_text": "대전", "decision_ids": ["candidate.mode.battle.001"]},
+    {"id": "global_en:IDS_BUTTON_BACK", "draft_text": "뒤로"},
+    {"id": "global_en:IDS_BATTLE_MODE_BUTTON_FREE", "draft_text": "개인전", "decision_ids": ["candidate.mode.free_for_all.001"]},
+    {"id": "global_en:IDS_BATTLE_MODE_SUBTITLE_FREE", "draft_text": "나 자신을 위해 싸워라!"},
+    {"id": "global_en:IDS_BATTLE_MODE_BUTTON_TEAM", "draft_text": "팀전", "decision_ids": ["candidate.mode.team_play.001"]},
+    {"id": "global_en:IDS_BATTLE_MODE_SUBTITLE_TEAM", "draft_text": "어쩌면 마음에 드는 사람들을 위해 싸워라!", "questions": ["원문의 Maybe를 남긴 농담형 초안이다. 그럭저럭 마음에 드는 사람들로 바꾸면 불확실성 대신 호감의 정도를 뜻하게 되어 자동 채택하지 않았다."]},
+    {"id": "global_en:IDS_BUTTON_CONTINUE", "draft_text": "계속"},
+    {"id": "global_en:IDS_CHAR_TITLE", "draft_text": "캐릭터 선택"},
+    {"id": "global_en:IDS_LEVEL_SELECT_TITLE", "draft_text": "어느 장면?", "questions": ["촬영을 소재로 한 원문의 SCENE을 유지했다. 촬영 세트라는 기존 후보와 같은 개념인지, 이 제목만 의문형으로 둘지는 검토 대상이다."]},
+    {"id": "global_en:IDS_BATTLE_DETAILS_TITLE", "draft_text": "대전 설정", "decision_ids": ["candidate.mode.battle.001"]},
+    {"id": "global_en:IDS_NUMBER_WINS_TITLE", "draft_text": "승리에 필요한 라운드 수 ", "questions": ["NUMBER_OF_WINS에 연결된 라벨이다. 총 경기 라운드 수나 제한 시간으로 바꾸지 않았으며 원문의 마지막 공백 1개를 보존했다."]},
+    {"id": "global_en:COMBAT_RULE_TITLE", "draft_text": "전투 규칙"},
+    {"id": "global_en:IDS_POWER_UP_TITLE", "draft_text": "도발로 파워업", "decision_ids": ["candidate.action.taunt_powerup.001"]},
+    {"id": "global_en:GAME_SPEED_TITLE", "draft_text": "게임 속도"}
+  ],
+  "limits": [
+    "No character names, level names, unlock conditions, control tokens or dynamic value labels are translated in this batch.",
+    "Runtime, geometry, glyph coverage and presentation remain unverified.",
+    "Candidates are not approved terms, production-ledger entries or ISO inputs."
+  ]
+}

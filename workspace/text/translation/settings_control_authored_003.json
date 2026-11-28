@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "authored_by": "parent_localization_worker",
+  "purpose": "Individually authored53 contextualized settings and control UI records. Development proposals only; not approved, built or released.",
+  "context": "work/settings_control_context_001/context.json",
+  "context_sha256": "704ac3683691987f846d68d4c3db7edc18be1ef4e2f092fba122469e47789b11",
+  "human_approval": false,
+  "selected_for_build": false,
+  "notes": [
+    "Read complete EN/FR/DE target text, twelve screen units, dynamic option branches, current control and combat instructions and current term candidates. Source-controlled values and remappable action icons are not rewritten.",
+    "This53-record authored scope is the60 prose/UI records minus the seven held prose records: IDS_ACTION_TITLE, COMBAT_RULE_STINKY_SUB, FILM_EFFECT_50S_SUB and the four Good Or Bad volume subtitles. Those seven, three music titles and nineteen protected/icon/numeric/config records stay source-only. None is declared globally unused or counted as translated.",
+    "Ten action labels distinguish Attack, Heavy Attack, Fast Attack, Spin Attack, Running Attack and Grab/Trip/Throw. They follow current training candidates and the applicable Korean manual terms 방어, 조롱하기 and 필살기. No physical controller buttons are inserted.",
+    "MOJO retains the established full rule: victory depends on longest possession, not accumulating several mojo objects. The short source's Most Mojo is made explicit consistently with its complete instruction. Kills, lives, style and wooden-man descriptions remain distinct.",
+    "Game-speed subtitles retain the source's increasingly comic pace. The French V_SLOW wording says faster but the English source, German support, named enum and current Slow label establish slower leisure. No acceleration multiplier is invented.",
+    "Fifties and Seventies are written as50년대 and70년대. These two individually authored number-word conversions preserve decade meaning; they are not inserted control arguments or changed game values. FILM_EFFECT_80S means None, not the1980s. Bare screen means absence of the filter, not a black or blank display. The Blob reference remains held separately.",
+    "Cool Cam uses the current 쿨 캠 candidate. None/Minimal/Gratuitous becomes 끄기/최소/과하게. English excess and Shed Loads govern over the misleading French/German free-of-charge words. No unproved slow-motion, cut, duration or frequency description is added.",
+    "The power-up question preserves both taunting and injury, and keeps identical YES/NO questions. Zoom preserves movement in both directions. Shao Ting guidance is distinct from voice volume and replay commentary. Current 샤오 팅 spelling is retained without claiming new official-name approval.",
+    "Win goals are first-to1..5 rounds, not best-of match lengths. Source numeric digits remain exact. Saving Options remains an in-progress status, not a success assertion.",
+    "Wording, era notation, comic tone and all presentation choices remain unapproved. Consumer membership, font supply, layout and runtime are separate checks. No existing translation, source asset, canonical file or ISO is changed.",
+    "Five independently authored whole-record win-goal corrections replace the earlier ambiguous Korean N라운드 object with 라운드 N승. This denotes a win-count target, never a numbered round or a best-of series. The prior author file is retained; no rule-based prose transformation is performed.",
+    "Independent source review found that authored002 made the power-up itself taunt and injure. Two whole-record corrections now explicitly make the player earn the power-up through taunting and injury. This neither invents button order nor changes the identical YES/NO question. Historical001/002 remain preserved."
+  ],
+  "entries": [
+    {
+      "id": "global_en:IDS_ACTION_JUMP",
+      "draft_text": "점프"
+    },
+    {
+      "id": "global_en:IDS_ACTION_ATTACK",
+      "draft_text": "공격"
+    },
+    {
+      "id": "global_en:IDS_ACTION_HEAVY_ATTACK",
+      "draft_text": "강한 공격"
+    },
+    {
+      "id": "global_en:IDS_ACTION_FAST_ATTACK",
+      "draft_text": "빠른 공격"
+    },
+    {
+      "id": "global_en:IDS_ACTION_WIDE_ATTACK",
+      "draft_text": "스핀 어택"
+    },
+    {
+      "id": "global_en:IDS_ACTION_RUNNING_ATTACK",
+      "draft_text": "달리기 공격"
+    },
+    {
+      "id": "global_en:IDS_ACTION_TRIP",
+      "draft_text": "잡기/넘어뜨리기/던지기"
+    },
+    {
+      "id": "global_en:IDS_ACTION_BLOCK",
+      "draft_text": "방어"
+    },
+    {
+      "id": "global_en:IDS_ACTION_TAUNT",
+      "draft_text": "조롱하기"
+    },
+    {
+      "id": "global_en:IDS_ACTION_SPECIAL",
+      "draft_text": "필살기"
+    },
+    {
+      "id": "global_en:COMBAT_RULE_SCORE_SUB",
+      "draft_text": "가장 많은 적을 죽인 배우가 승리한다"
+    },
+    {
+      "id": "global_en:COMBAT_RULE_TAKES_SUB",
+      "draft_text": "목숨이 가장 많은 배우가 승리한다"
+    },
+    {
+      "id": "global_en:COMBAT_RULE_MOJO_SUB",
+      "draft_text": "모조를 가장 오래 지닌 배우가 승리한다"
+    },
+    {
+      "id": "global_en:COMBAT_RULE_POINTS_SUB",
+      "draft_text": "최고의 쿵푸로 가장 높은 점수를 얻은 배우가 승리한다"
+    },
+    {
+      "id": "global_en:COMBAT_RULE_WOODEN_MAN_SUB",
+      "draft_text": "목각 인형을 가장 많이 부순 배우가 승리한다"
+    },
+    {
+      "id": "global_en:GAME_SPEED_VV_SLOW_SUB",
+      "draft_text": "느긋함의 극치, 아주아주 천천히"
+    },
+    {
+      "id": "global_en:GAME_SPEED_V_SLOW_SUB",
+      "draft_text": "더 느긋한 속도로 싸워라"
+    },
+    {
+      "id": "global_en:GAME_SPEED_SLOW_SUB",
+      "draft_text": "느긋하게 싸워라"
+    },
+    {
+      "id": "global_en:GAME_SPEED_NORMAL_SUB",
+      "draft_text": "딱 알맞게 싸워라"
+    },
+    {
+      "id": "global_en:GAME_SPEED_FAST_SUB",
+      "draft_text": "속도를 높여라"
+    },
+    {
+      "id": "global_en:GAME_SPEED_V_FAST_SUB",
+      "draft_text": "초고속 싸움꾼처럼 싸워라"
+    },
+    {
+      "id": "global_en:GAME_SPEED_VV_FAST_SUB",
+      "draft_text": "회오리바람 같은 광전사처럼 싸워라"
+    },
+    {
+      "id": "global_en:FILM_EFFECT_UNLOCK",
+      "draft_text": "<0.8>쿵푸 영화 효과"
+    },
+    {
+      "id": "global_en:FILM_EFFECT_50S",
+      "draft_text": "50년대"
+    },
+    {
+      "id": "global_en:FILM_EFFECT_70S",
+      "draft_text": "70년대"
+    },
+    {
+      "id": "global_en:FILM_EFFECT_80S",
+      "draft_text": "없음"
+    },
+    {
+      "id": "global_en:FILM_EFFECT_70S_SUB",
+      "draft_text": "영화의 황금기"
+    },
+    {
+      "id": "global_en:FILM_EFFECT_80S_SUB",
+      "draft_text": "화면도 꾸밈없이 맨몸으로"
+    },
+    {
+      "id": "global_en:COOL_CAMERA_NONE",
+      "draft_text": "끄기"
+    },
+    {
+      "id": "global_en:COOL_CAMERA_MIN",
+      "draft_text": "최소"
+    },
+    {
+      "id": "global_en:COOL_CAMERA_FULL",
+      "draft_text": "과하게"
+    },
+    {
+      "id": "global_en:COOL_CAMERA_NONE_SUB",
+      "draft_text": "쿨 캠은 눈곱만큼도 없다"
+    },
+    {
+      "id": "global_en:COOL_CAMERA_MIN_SUB",
+      "draft_text": "쿨 캠도 조금쯤은 괜찮겠지?"
+    },
+    {
+      "id": "global_en:COOL_CAMERA_FULL_SUB",
+      "draft_text": "쿨 캠 액션을 산더미처럼 쏟아붓는다"
+    },
+    {
+      "id": "global_en:IDS_POWER_UP_YES_SUB",
+      "draft_text": "조롱도 하고 상처도 입혀 파워업을 얻고 싶나?"
+    },
+    {
+      "id": "global_en:IDS_POWER_UP_NO_SUB",
+      "draft_text": "조롱도 하고 상처도 입혀 파워업을 얻고 싶나?"
+    },
+    {
+      "id": "global_en:IDS_ZOOM_CAMERA_YES_SUB",
+      "draft_text": "카메라가 가까워졌다 멀어졌다 하길 바라나?"
+    },
+    {
+      "id": "global_en:IDS_ZOOM_CAMERA_NO_SUB",
+      "draft_text": "카메라가 가까워졌다 멀어졌다 하길 바라나?"
+    },
+    {
+      "id": "global_en:IDS_ANG_WU_DIRECT_TITLE",
+      "draft_text": "샤오 팅의 연출"
+    },
+    {
+      "id": "global_en:IDS_ANG_WU_DIRECT_YES_SUB",
+      "draft_text": "샤오 팅이 할 일을 알려 주길 바라나?"
+    },
+    {
+      "id": "global_en:IDS_ANG_WU_DIRECT_NO_SUB",
+      "draft_text": "샤오 팅이 할 일을 알려 주길 바라나?"
+    },
+    {
+      "id": "global_en:GAME_WINS_ONE_SUB",
+      "draft_text": "대스타라면 남보다 먼저 라운드 1승을 거둬야 한다"
+    },
+    {
+      "id": "global_en:GAME_WINS_TWO_SUB",
+      "draft_text": "대스타라면 남보다 먼저 라운드 2승을 거둬야 한다"
+    },
+    {
+      "id": "global_en:GAME_WINS_THREE_SUB",
+      "draft_text": "대스타라면 남보다 먼저 라운드 3승을 거둬야 한다"
+    },
+    {
+      "id": "global_en:GAME_WINS_FOUR_SUB",
+      "draft_text": "대스타라면 남보다 먼저 라운드 4승을 거둬야 한다"
+    },
+    {
+      "id": "global_en:GAME_WINS_FIVE_SUB",
+      "draft_text": "대스타라면 남보다 먼저 라운드 5승을 거둬야 한다"
+    },
+    {
+      "id": "global_en:IDS_SOUND_VOLUME_DIRECTOR",
+      "draft_text": "샤오 팅 목소리 음량"
+    },
+    {
+      "id": "global_en:IDS_FINALCUT_VOLUME_DIRECTOR",
+      "draft_text": "샤오 팅의 해설"
+    },
+    {
+      "id": "global_en:IDS_OPTIONS_SUBTITLE_SAVING",
+      "draft_text": "설정 저장 중"
+    },
+    {
+      "id": "global_en:IDS_CONTROLLER_1",
+      "draft_text": "컨트롤러 1"
+    },
+    {
+      "id": "global_en:IDS_CONTROLLER_2",
+      "draft_text": "컨트롤러 2"
+    },
+    {
+      "id": "global_en:IDS_CONTROLLER_3",
+      "draft_text": "컨트롤러 3"
+    },
+    {
+      "id": "global_en:IDS_CONTROLLER_4",
+      "draft_text": "컨트롤러 4"
+    }
+  ],
+  "supersedes_authored_file": "workspace/text/translation/settings_control_authored_002.json",
+  "supersedes_authored_sha256": "cff4ca4b905c8f55d7c5364f6a6b5904ce43e6af6f7b108daca54673508a47b5"
+}

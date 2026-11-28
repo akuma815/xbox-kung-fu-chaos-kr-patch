@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "authored_by": "parent_localization_worker",
+  "purpose": "Four individually authored film/music-label working proposals. Proper-name rendering choices remain unapproved; no game input is selected.",
+  "context": "work/settings_control_context_001/context.json",
+  "context_sha256": "704ac3683691987f846d68d4c3db7edc18be1ef4e2f092fba122469e47789b11",
+  "research": "work/film_music_title_research_001/research.json",
+  "research_sha256": "a792c502a7740fe7f6a9f6d6fc4f709ef6a9897819f92ed2fb0e6355ecdcb1cc",
+  "human_approval": false,
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "notes": [
+    "Read all four source rows in EN/FR/DE, the complete sound and Final Cut option screens, film-effect enum and subtitle context, current catalog015 neighbors, actual protected music-credit excerpt and all title-research findings before individually writing these proposals.",
+    "The Blob allusion is paired with Fifties. The1958 identity is strongly supported, but this candidate adds neither a year nor an unverified official Korean film title. It preserves The Blob exactly inside Korean prose and does not invent grain, monochrome, damage or another visual effect. In particular it does not substitute the1988 remake title.",
+    "쿵푸 카오스 follows the current game-name candidate. 엔터 더 드래곤 and 쿵푸 파이팅 are transparent Korean phonetic renderings of the exact displayed English names, not claims about official Korean song titles. They do not replace the track title with the film's Korean title 용쟁호투 or imply a particular edit/master.",
+    "Protected credits remain byte-identical: Lalo Schifrin / Warner Bros. /1973 and Carl Douglas / SMV /(p)2002 copyright2002. This work does not reinterpret those dates as composition dates or claim the game uses a1974 recording.",
+    "Only the game-provided names are proposed here. User soundtrack database strings and all user media, identifiers, saved selection state and source credits stay unchanged. The built-in soundtrack raw escape-disabled copy and song keyed factory must retain their distinct consumer contracts.",
+    "Final proper-name/style choices, font supply, copied UTF-16 bounds, actual line geometry and runtime rendering remain separately reviewable. Original English retention remains an available human option. These proposals are outside catalog015, canonical ledger and every game build."
+  ],
+  "entries": [
+    {"id": "global_en:FILM_EFFECT_50S_SUB", "draft_text": "영화 ‘The Blob’의 분위기로"},
+    {"id": "global_en:IDS_MUSIC_KUNG_FU_CHAOS", "draft_text": "쿵푸 카오스"},
+    {"id": "global_en:IDS_MUSIC_ENTER_THE_DRAGON", "draft_text": "엔터 더 드래곤"},
+    {"id": "global_en:IDS_MUSIC_KUNG_FU_FIGHTING", "draft_text": "쿵푸 파이팅"}
+  ]
+}

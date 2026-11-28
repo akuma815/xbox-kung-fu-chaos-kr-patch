@@ -1,0 +1,1 @@
+Independent source-first static verification only. Run python -B verify.py --verify for byte-identical report replay. No producer imports or executions. No runtime, GPU, full-scene, human, product or release acceptance.

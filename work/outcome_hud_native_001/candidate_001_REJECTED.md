@@ -1,0 +1,1 @@
+Rejected development encode: ten nonzero source-art fringe alpha pixels quantized to zero. No alpha spill or bbox change. Replaced by candidate_002 with constrained nonzero alpha selectors. Never merge candidate_001. Its code hash records the original producer revision, which has been superseded.

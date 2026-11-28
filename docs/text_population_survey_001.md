@@ -1,0 +1,783 @@
+# Text population metadata survey 001
+
+{
+  "container_count": 176,
+  "container_extensions": {
+    ".level": 26,
+    ".group": 150
+  },
+  "statuses": {
+    "enumerated_metadata": 176
+  },
+  "previously_extracted": 12,
+  "member_extension_counts": {
+    ".abc": 12,
+    ".anm": 2103,
+    ".bin": 1,
+    ".dds": 22,
+    ".dff": 1210,
+    ".fes": 452,
+    ".inf": 33,
+    ".ini": 1,
+    ".txd": 88,
+    ".txt": 97,
+    ".wav": 2758
+  },
+  "candidate_count": 595,
+  "additional_candidate_count": 52,
+  "candidate_extensions": {
+    ".txt": 97,
+    ".fes": 452,
+    ".inf": 33,
+    ".wav": 1,
+    ".abc": 12
+  }
+}
+
+Source SHA-256: 3056e92c978abe7a3473b1f4d2833f00437c689690c853487583d74f1c8680f2 (full before/after hashes equal).
+
+All 176 root .group/.level targets are included; cdx/ demos are excluded. Existing extraction status is based on extraction_manifest.json. No original asset extraction or GUI/runtime operation was performed.
+
+## Candidate inventory
+
+|Container|Member|ISO offset|Bytes|Previously extracted container|
+|---|---|---:|---:|---|
+|adventure.level|adv_entity.txt|0x11B8000|303303|False|
+|adventure.level|adv_collision.txt|0x14EA800|16|False|
+|adventure_closing_scene.level|advcs_collision.txt|0x8F8000|16|False|
+|adventure_closing_scene.level|advcs_entity.txt|0x8FB000|5693|False|
+|adventure_deleted_scene.level|advds_collision.txt|0x19F6800|16|False|
+|adventure_deleted_scene.level|advds_entity.txt|0x1B08000|47394|False|
+|dinosaur.level|din_collision.txt|0x4E75000|16|False|
+|dinosaur.level|din_entity.txt|0x555A000|283751|False|
+|dinosaur_closing_scene.level|dincs_entity.txt|0x5E1C800|15701|False|
+|dinosaur_closing_scene.level|dincs_collision.txt|0x5E34800|16|False|
+|dinosaur_deleted_scene.level|dinds_collision.txt|0x66E1000|16|False|
+|dinosaur_deleted_scene.level|dinds_entity.txt|0x66FC800|70201|False|
+|dojo.level|doj_entity.txt|0x8784000|12418|False|
+|dojo.level|doj_collision.txt|0x8788000|16|False|
+|dojo_deleted_scene.level|dojds_collision.txt|0x80BB800|16|False|
+|dojo_deleted_scene.level|dojds_entity.txt|0x80BF000|522807|False|
+|forest.level|for_entity.txt|0x92D8800|352185|False|
+|forest.level|for_collision.txt|0x9517800|16|False|
+|forest_closing_scene.level|forcs_collision.txt|0x8D06000|16|False|
+|forest_closing_scene.level|forcs_entity.txt|0x8F45000|6616|False|
+|forest_deleted_scene.level|fords_collision.txt|0xA924800|16|False|
+|forest_deleted_scene.level|fords_entity.txt|0xA955000|98950|False|
+|front_end_de.group|warnfinalcutspace.fes|0xC378800|415|True|
+|front_end_de.group|battleresults.fes|0xC379000|2142|True|
+|front_end_de.group|battlefinalresultsdel.fes|0xC37A000|2204|True|
+|front_end_de.group|specialcasttextxui.inf|0xC37B000|2298|True|
+|front_end_de.group|varietyresultsfail.fes|0xC37C000|1632|True|
+|front_end_de.group|specialcasttextchop.fes|0xC37C800|803|True|
+|front_end_de.group|specialcastmenu.fes|0xC37D000|11328|True|
+|front_end_de.group|payoffcharacter.fes|0xC380000|10743|True|
+|front_end_de.group|gameoptions.fes|0xC383000|1423|True|
+|front_end_de.group|champresultsfirstquit.fes|0xC383800|1354|True|
+|front_end_de.group|aitestdetails.fes|0xC384000|582|True|
+|front_end_de.group|aitestcharacters.fes|0xC384800|1575|True|
+|front_end_de.group|specialcasttextang.inf|0xC385000|2248|True|
+|front_end_de.group|warngameoptions.fes|0xC386000|337|True|
+|front_end_de.group|varietyfinalresultswin.fes|0xC386800|706|True|
+|front_end_de.group|storyresultsfinish.fes|0xC387000|1639|True|
+|front_end_de.group|soundoptions.fes|0xC387800|2476|True|
+|front_end_de.group|gameglobaloptions.fes|0xC388800|1756|True|
+|front_end_de.group|champstatsfinal.fes|0xC389000|582|True|
+|front_end_de.group|champskiptosuddendeath.fes|0xC389800|617|True|
+|front_end_de.group|champdetails.fes|0xC38A000|1356|True|
+|front_end_de.group|battlestatssd.fes|0xC38A800|601|True|
+|front_end_de.group|battlefinalstatsdel.fes|0xC38B000|611|True|
+|front_end_de.group|aitestfinalresults.fes|0xC38B800|1051|True|
+|front_end_de.group|specialcasttextspa.inf|0xC38C000|2142|True|
+|front_end_de.group|warnfinalcutnoload.fes|0xC38D000|289|True|
+|front_end_de.group|varietylevel.fes|0xC38D800|626|True|
+|front_end_de.group|trainresultwin.fes|0xC38E000|1624|True|
+|front_end_de.group|trainingcharacterfree.fes|0xC38E800|14104|True|
+|front_end_de.group|champcharactersteam.fes|0xC392000|14914|True|
+|front_end_de.group|storyresultswin.fes|0xC396000|1641|True|
+|front_end_de.group|champstatsdel.fes|0xC396800|584|True|
+|front_end_de.group|champmode.fes|0xC397000|1121|True|
+|front_end_de.group|battleresultsdel.fes|0xC397800|2515|True|
+|front_end_de.group|battledetails.fes|0xC398800|1393|True|
+|front_end_de.group|specialcasttextluc.inf|0xC399000|2092|True|
+|front_end_de.group|specialcasttextcap.inf|0xC39A000|1960|True|
+|front_end_de.group|varietycharacter.fes|0xC39A800|10768|True|
+|front_end_de.group|specialdemos.fes|0xC39D800|248|True|
+|front_end_de.group|specialcasttextxui.fes|0xC39E000|793|True|
+|front_end_de.group|finalcutsave.fes|0xC39E800|507|True|
+|front_end_de.group|champresultsfinal.fes|0xC39F000|1053|True|
+|front_end_de.group|specialcasttextnin.inf|0xC39F800|2274|True|
+|front_end_de.group|specialcasttextchiki.fes|0xC3A0800|826|True|
+|front_end_de.group|specialcasttextcaptain.fes|0xC3A1000|800|True|
+|front_end_de.group|confirmdeletefc.fes|0xC3A1800|1007|True|
+|front_end_de.group|champresultsclosing.fes|0xC3A2000|1252|True|
+|front_end_de.group|battlestatsdel.fes|0xC3A2800|601|True|
+|front_end_de.group|battleresultssd.fes|0xC3A3000|2170|True|
+|front_end_de.group|credits.inf|0xC3A4000|16488|True|
+|front_end_de.group|trainresultfinalwin.fes|0xC3A8800|1258|True|
+|front_end_de.group|demoxbox.fes|0xC3A9000|226|True|
+|front_end_de.group|battleresultsdelsd.fes|0xC3A9800|2543|True|
+|front_end_de.group|battlecharacters.fes|0xC3AA800|14097|True|
+|front_end_de.group|warnfinalcutfail.fes|0xC3AE000|291|True|
+|front_end_de.group|varietyresultswin.fes|0xC3AE800|1616|True|
+|front_end_de.group|storycharacter.fes|0xC3AF000|10362|True|
+|front_end_de.group|specialcasttextlucy.fes|0xC3B2000|815|True|
+|front_end_de.group|demorating.fes|0xC3B2800|220|True|
+|front_end_de.group|champstatsmain.fes|0xC3B3000|580|True|
+|front_end_de.group|battleskiptosuddendeath.fes|0xC3B3800|584|True|
+|front_end_de.group|battlestatsdelsd.fes|0xC3B4000|605|True|
+|front_end_de.group|battlestats.fes|0xC3B4800|597|True|
+|front_end_de.group|battlemode.fes|0xC3B5000|1121|True|
+|front_end_de.group|trainresultfail.fes|0xC3B5800|1619|True|
+|front_end_de.group|storyresults.fes|0xC3B6000|1637|True|
+|front_end_de.group|specialfeatures.fes|0xC3B6800|2669|True|
+|front_end_de.group|champresultsmain.fes|0xC3B7800|1443|True|
+|front_end_de.group|champintro.fes|0xC3B8000|578|True|
+|front_end_de.group|battlelevelinitial.fes|0xC3B8800|639|True|
+|front_end_de.group|battledetailsinitial.fes|0xC3B9000|1721|True|
+|front_end_de.group|specialcasttextlam.inf|0xC3B9800|2098|True|
+|front_end_de.group|varietyfinalresultsfail.fes|0xC3BA800|723|True|
+|front_end_de.group|specialtrailer.fes|0xC3BB000|497|True|
+|front_end_de.group|attracttitlemovie.fes|0xC3BB800|561|True|
+|front_end_de.group|warnfinalcutnoslots.fes|0xC3BC000|290|True|
+|front_end_de.group|mainmenu_demo.fes|0xC3BC800|3984|True|
+|front_end_de.group|mainmenu.fes|0xC3BD800|3560|True|
+|front_end_de.group|battlecharactersteam.fes|0xC3BE800|14918|True|
+|front_end_de.group|unlockgeneric.fes|0xC3C2800|528|True|
+|front_end_de.group|trainingcharacter.fes|0xC3C3000|10369|True|
+|front_end_de.group|specialcredits.fes|0xC3C6000|559|True|
+|front_end_de.group|specialcasttextninja.fes|0xC3C6800|784|True|
+|front_end_de.group|warnoptionscorrupt.fes|0xC3C7000|335|True|
+|front_end_de.group|traininggame.fes|0xC3C7800|4986|True|
+|front_end_de.group|specialcasttextwu.fes|0xC3C9000|817|True|
+|front_end_de.group|champresultsdeleted.fes|0xC3C9800|1442|True|
+|front_end_de.group|champlevel.fes|0xC3CA000|606|True|
+|front_end_de.group|attracttitledemo.fes|0xC3CA800|559|True|
+|front_end_de.group|aitestresults.fes|0xC3CB000|924|True|
+|front_end_de.group|specialcasttextcho.inf|0xC3CB800|1998|True|
+|front_end_de.group|specialcasttextchi.inf|0xC3CC000|2832|True|
+|front_end_de.group|testresults.fes|0xC3CD000|1398|True|
+|front_end_de.group|storydetails.fes|0xC3CD800|658|True|
+|front_end_de.group|storydemo.fes|0xC3CE000|658|True|
+|front_end_de.group|specialfinalcutsmenu.fes|0xC3CE800|542|True|
+|front_end_de.group|specialcasttextlam.fes|0xC3CF000|823|True|
+|front_end_de.group|devmicrosoft.fes|0xC3CF800|400|True|
+|front_end_de.group|devjam.fes|0xC3D0000|404|True|
+|front_end_de.group|champcharacters.fes|0xC3D0800|13554|True|
+|front_end_de.group|battlefinalstats.fes|0xC3D4000|607|True|
+|front_end_de.group|battlefinalresults.fes|0xC3D4800|1829|True|
+|front_end_de.group|attractmovie.fes|0xC3D5000|450|True|
+|front_end_de.group|attractdemo.fes|0xC3D5800|454|True|
+|front_end_de.group|specialcasttextspanky.fes|0xC3D6000|796|True|
+|front_end_de.group|finalcutsmenudelete.fes|0xC3D6800|526|True|
+|front_end_de.group|finalcutoptions.fes|0xC3D7000|2878|True|
+|front_end_de.group|controlleroptions.fes|0xC3D8000|5471|True|
+|front_end_de.group|battlelevel.fes|0xC3D9800|625|True|
+|front_end_en.group|warnfinalcutspace.fes|0xC3DB800|415|True|
+|front_end_en.group|battleresults.fes|0xC3DC000|2142|True|
+|front_end_en.group|battlefinalresultsdel.fes|0xC3DD000|2204|True|
+|front_end_en.group|specialcasttextxui.inf|0xC3DE000|2002|True|
+|front_end_en.group|varietyresultsfail.fes|0xC3DE800|1632|True|
+|front_end_en.group|specialcasttextchop.fes|0xC3DF000|803|True|
+|front_end_en.group|specialcastmenu.fes|0xC3DF800|11328|True|
+|front_end_en.group|payoffcharacter.fes|0xC3E2800|10743|True|
+|front_end_en.group|gameoptions.fes|0xC3E5800|1423|True|
+|front_end_en.group|champresultsfirstquit.fes|0xC3E6000|1354|True|
+|front_end_en.group|aitestdetails.fes|0xC3E6800|582|True|
+|front_end_en.group|aitestcharacters.fes|0xC3E7000|1575|True|
+|front_end_en.group|specialcasttextang.inf|0xC3E7800|1988|True|
+|front_end_en.group|warngameoptions.fes|0xC3E8000|337|True|
+|front_end_en.group|varietyfinalresultswin.fes|0xC3E8800|706|True|
+|front_end_en.group|storyresultsfinish.fes|0xC3E9000|1639|True|
+|front_end_en.group|soundoptions.fes|0xC3E9800|2476|True|
+|front_end_en.group|gameglobaloptions.fes|0xC3EA800|1756|True|
+|front_end_en.group|champstatsfinal.fes|0xC3EB000|582|True|
+|front_end_en.group|champskiptosuddendeath.fes|0xC3EB800|617|True|
+|front_end_en.group|champdetails.fes|0xC3EC000|1356|True|
+|front_end_en.group|battlestatssd.fes|0xC3EC800|601|True|
+|front_end_en.group|battlefinalstatsdel.fes|0xC3ED000|611|True|
+|front_end_en.group|aitestfinalresults.fes|0xC3ED800|1051|True|
+|front_end_en.group|specialcasttextspa.inf|0xC3EE000|1948|True|
+|front_end_en.group|warnfinalcutnoload.fes|0xC3EE800|289|True|
+|front_end_en.group|varietylevel.fes|0xC3EF000|626|True|
+|front_end_en.group|trainresultwin.fes|0xC3EF800|1624|True|
+|front_end_en.group|trainingcharacterfree.fes|0xC3F0000|14104|True|
+|front_end_en.group|champcharactersteam.fes|0xC3F3800|14914|True|
+|front_end_en.group|storyresultswin.fes|0xC3F7800|1641|True|
+|front_end_en.group|champstatsdel.fes|0xC3F8000|584|True|
+|front_end_en.group|champmode.fes|0xC3F8800|1121|True|
+|front_end_en.group|battleresultsdel.fes|0xC3F9000|2515|True|
+|front_end_en.group|battledetails.fes|0xC3FA000|1393|True|
+|front_end_en.group|specialcasttextluc.inf|0xC3FA800|1916|True|
+|front_end_en.group|specialcasttextcap.inf|0xC3FB000|1900|True|
+|front_end_en.group|varietycharacter.fes|0xC3FB800|10768|True|
+|front_end_en.group|specialdemos.fes|0xC3FE800|248|True|
+|front_end_en.group|specialcasttextxui.fes|0xC3FF000|793|True|
+|front_end_en.group|finalcutsave.fes|0xC3FF800|507|True|
+|front_end_en.group|champresultsfinal.fes|0xC400000|1053|True|
+|front_end_en.group|specialcasttextnin.inf|0xC400800|1896|True|
+|front_end_en.group|specialcasttextchiki.fes|0xC401000|826|True|
+|front_end_en.group|specialcasttextcaptain.fes|0xC401800|800|True|
+|front_end_en.group|confirmdeletefc.fes|0xC402000|1007|True|
+|front_end_en.group|champresultsclosing.fes|0xC402800|1252|True|
+|front_end_en.group|battlestatsdel.fes|0xC403000|601|True|
+|front_end_en.group|battleresultssd.fes|0xC403800|2170|True|
+|front_end_en.group|credits.inf|0xC404800|15406|True|
+|front_end_en.group|trainresultfinalwin.fes|0xC408800|1258|True|
+|front_end_en.group|demoxbox.fes|0xC409000|226|True|
+|front_end_en.group|battleresultsdelsd.fes|0xC409800|2543|True|
+|front_end_en.group|battlecharacters.fes|0xC40A800|14097|True|
+|front_end_en.group|warnfinalcutfail.fes|0xC40E000|291|True|
+|front_end_en.group|varietyresultswin.fes|0xC40E800|1616|True|
+|front_end_en.group|storycharacter.fes|0xC40F000|10362|True|
+|front_end_en.group|specialcasttextlucy.fes|0xC412000|815|True|
+|front_end_en.group|demorating.fes|0xC412800|220|True|
+|front_end_en.group|champstatsmain.fes|0xC413000|580|True|
+|front_end_en.group|battleskiptosuddendeath.fes|0xC413800|584|True|
+|front_end_en.group|battlestatsdelsd.fes|0xC414000|605|True|
+|front_end_en.group|battlestats.fes|0xC414800|597|True|
+|front_end_en.group|battlemode.fes|0xC415000|1121|True|
+|front_end_en.group|trainresultfail.fes|0xC415800|1619|True|
+|front_end_en.group|storyresults.fes|0xC416000|1637|True|
+|front_end_en.group|specialfeatures.fes|0xC416800|2669|True|
+|front_end_en.group|champresultsmain.fes|0xC417800|1443|True|
+|front_end_en.group|champintro.fes|0xC418000|578|True|
+|front_end_en.group|battlelevelinitial.fes|0xC418800|639|True|
+|front_end_en.group|battledetailsinitial.fes|0xC419000|1721|True|
+|front_end_en.group|specialcasttextlam.inf|0xC419800|1930|True|
+|front_end_en.group|varietyfinalresultsfail.fes|0xC41A000|723|True|
+|front_end_en.group|specialtrailer.fes|0xC41A800|497|True|
+|front_end_en.group|attracttitlemovie.fes|0xC41B000|561|True|
+|front_end_en.group|warnfinalcutnoslots.fes|0xC41B800|290|True|
+|front_end_en.group|mainmenu_demo.fes|0xC41C000|3984|True|
+|front_end_en.group|mainmenu.fes|0xC41D000|3560|True|
+|front_end_en.group|battlecharactersteam.fes|0xC41E000|14918|True|
+|front_end_en.group|unlockgeneric.fes|0xC422000|528|True|
+|front_end_en.group|trainingcharacter.fes|0xC422800|10369|True|
+|front_end_en.group|specialcredits.fes|0xC425800|559|True|
+|front_end_en.group|specialcasttextninja.fes|0xC426000|784|True|
+|front_end_en.group|warnoptionscorrupt.fes|0xC426800|335|True|
+|front_end_en.group|traininggame.fes|0xC427000|4986|True|
+|front_end_en.group|specialcasttextwu.fes|0xC428800|817|True|
+|front_end_en.group|champresultsdeleted.fes|0xC429000|1442|True|
+|front_end_en.group|champlevel.fes|0xC429800|606|True|
+|front_end_en.group|attracttitledemo.fes|0xC42A000|559|True|
+|front_end_en.group|aitestresults.fes|0xC42A800|924|True|
+|front_end_en.group|specialcasttextcho.inf|0xC42B000|1752|True|
+|front_end_en.group|specialcasttextchi.inf|0xC42B800|2466|True|
+|front_end_en.group|testresults.fes|0xC42C800|1398|True|
+|front_end_en.group|storydetails.fes|0xC42D000|658|True|
+|front_end_en.group|storydemo.fes|0xC42D800|658|True|
+|front_end_en.group|specialfinalcutsmenu.fes|0xC42E000|542|True|
+|front_end_en.group|specialcasttextlam.fes|0xC42E800|823|True|
+|front_end_en.group|devmicrosoft.fes|0xC42F000|400|True|
+|front_end_en.group|devjam.fes|0xC42F800|404|True|
+|front_end_en.group|champcharacters.fes|0xC430000|13554|True|
+|front_end_en.group|battlefinalstats.fes|0xC433800|607|True|
+|front_end_en.group|battlefinalresults.fes|0xC434000|1829|True|
+|front_end_en.group|attractmovie.fes|0xC434800|450|True|
+|front_end_en.group|attractdemo.fes|0xC435000|454|True|
+|front_end_en.group|specialcasttextspanky.fes|0xC435800|796|True|
+|front_end_en.group|finalcutsmenudelete.fes|0xC436000|526|True|
+|front_end_en.group|finalcutoptions.fes|0xC436800|2878|True|
+|front_end_en.group|controlleroptions.fes|0xC437800|5471|True|
+|front_end_en.group|battlelevel.fes|0xC439000|625|True|
+|front_end_fr.group|warnfinalcutspace.fes|0xCB84000|415|True|
+|front_end_fr.group|battleresults.fes|0xCB84800|2142|True|
+|front_end_fr.group|battlefinalresultsdel.fes|0xCB85800|2204|True|
+|front_end_fr.group|specialcasttextxui.inf|0xCB86800|2372|True|
+|front_end_fr.group|varietyresultsfail.fes|0xCB87800|1632|True|
+|front_end_fr.group|specialcasttextchop.fes|0xCB88000|803|True|
+|front_end_fr.group|specialcastmenu.fes|0xCB88800|11328|True|
+|front_end_fr.group|payoffcharacter.fes|0xCB8B800|10743|True|
+|front_end_fr.group|gameoptions.fes|0xCB8E800|1423|True|
+|front_end_fr.group|champresultsfirstquit.fes|0xCB8F000|1354|True|
+|front_end_fr.group|aitestdetails.fes|0xCB8F800|582|True|
+|front_end_fr.group|aitestcharacters.fes|0xCB90000|1575|True|
+|front_end_fr.group|specialcasttextang.inf|0xCB90800|2324|True|
+|front_end_fr.group|warngameoptions.fes|0xCB91800|337|True|
+|front_end_fr.group|varietyfinalresultswin.fes|0xCB92000|706|True|
+|front_end_fr.group|storyresultsfinish.fes|0xCB92800|1639|True|
+|front_end_fr.group|soundoptions.fes|0xCB93000|2476|True|
+|front_end_fr.group|gameglobaloptions.fes|0xCB94000|1756|True|
+|front_end_fr.group|champstatsfinal.fes|0xCB94800|582|True|
+|front_end_fr.group|champskiptosuddendeath.fes|0xCB95000|617|True|
+|front_end_fr.group|champdetails.fes|0xCB95800|1356|True|
+|front_end_fr.group|battlestatssd.fes|0xCB96000|601|True|
+|front_end_fr.group|battlefinalstatsdel.fes|0xCB96800|611|True|
+|front_end_fr.group|aitestfinalresults.fes|0xCB97000|1051|True|
+|front_end_fr.group|specialcasttextspa.inf|0xCB97800|2054|True|
+|front_end_fr.group|warnfinalcutnoload.fes|0xCB98800|289|True|
+|front_end_fr.group|varietylevel.fes|0xCB99000|626|True|
+|front_end_fr.group|trainresultwin.fes|0xCB99800|1624|True|
+|front_end_fr.group|trainingcharacterfree.fes|0xCB9A000|14104|True|
+|front_end_fr.group|champcharactersteam.fes|0xCB9D800|14914|True|
+|front_end_fr.group|storyresultswin.fes|0xCBA1800|1641|True|
+|front_end_fr.group|champstatsdel.fes|0xCBA2000|584|True|
+|front_end_fr.group|champmode.fes|0xCBA2800|1121|True|
+|front_end_fr.group|battleresultsdel.fes|0xCBA3000|2515|True|
+|front_end_fr.group|battledetails.fes|0xCBA4000|1393|True|
+|front_end_fr.group|specialcasttextluc.inf|0xCBA4800|2244|True|
+|front_end_fr.group|specialcasttextcap.inf|0xCBA5800|2144|True|
+|front_end_fr.group|varietycharacter.fes|0xCBA6800|10768|True|
+|front_end_fr.group|specialdemos.fes|0xCBA9800|248|True|
+|front_end_fr.group|specialcasttextxui.fes|0xCBAA000|793|True|
+|front_end_fr.group|finalcutsave.fes|0xCBAA800|507|True|
+|front_end_fr.group|champresultsfinal.fes|0xCBAB000|1053|True|
+|front_end_fr.group|specialcasttextnin.inf|0xCBAB800|2268|True|
+|front_end_fr.group|specialcasttextchiki.fes|0xCBAC800|826|True|
+|front_end_fr.group|specialcasttextcaptain.fes|0xCBAD000|800|True|
+|front_end_fr.group|confirmdeletefc.fes|0xCBAD800|1007|True|
+|front_end_fr.group|champresultsclosing.fes|0xCBAE000|1252|True|
+|front_end_fr.group|battlestatsdel.fes|0xCBAE800|601|True|
+|front_end_fr.group|battleresultssd.fes|0xCBAF000|2170|True|
+|front_end_fr.group|credits.inf|0xCBB0000|17188|True|
+|front_end_fr.group|trainresultfinalwin.fes|0xCBB4800|1258|True|
+|front_end_fr.group|demoxbox.fes|0xCBB5000|226|True|
+|front_end_fr.group|battleresultsdelsd.fes|0xCBB5800|2543|True|
+|front_end_fr.group|battlecharacters.fes|0xCBB6800|14097|True|
+|front_end_fr.group|warnfinalcutfail.fes|0xCBBA000|291|True|
+|front_end_fr.group|varietyresultswin.fes|0xCBBA800|1616|True|
+|front_end_fr.group|storycharacter.fes|0xCBBB000|10362|True|
+|front_end_fr.group|specialcasttextlucy.fes|0xCBBE000|815|True|
+|front_end_fr.group|demorating.fes|0xCBBE800|220|True|
+|front_end_fr.group|champstatsmain.fes|0xCBBF000|580|True|
+|front_end_fr.group|battleskiptosuddendeath.fes|0xCBBF800|584|True|
+|front_end_fr.group|battlestatsdelsd.fes|0xCBC0000|605|True|
+|front_end_fr.group|battlestats.fes|0xCBC0800|597|True|
+|front_end_fr.group|battlemode.fes|0xCBC1000|1121|True|
+|front_end_fr.group|trainresultfail.fes|0xCBC1800|1619|True|
+|front_end_fr.group|storyresults.fes|0xCBC2000|1637|True|
+|front_end_fr.group|specialfeatures.fes|0xCBC2800|2669|True|
+|front_end_fr.group|champresultsmain.fes|0xCBC3800|1443|True|
+|front_end_fr.group|champintro.fes|0xCBC4000|578|True|
+|front_end_fr.group|battlelevelinitial.fes|0xCBC4800|639|True|
+|front_end_fr.group|battledetailsinitial.fes|0xCBC5000|1721|True|
+|front_end_fr.group|specialcasttextlam.inf|0xCBC5800|2064|True|
+|front_end_fr.group|varietyfinalresultsfail.fes|0xCBC6800|723|True|
+|front_end_fr.group|specialtrailer.fes|0xCBC7000|497|True|
+|front_end_fr.group|attracttitlemovie.fes|0xCBC7800|561|True|
+|front_end_fr.group|warnfinalcutnoslots.fes|0xCBC8000|290|True|
+|front_end_fr.group|mainmenu_demo.fes|0xCBC8800|3984|True|
+|front_end_fr.group|mainmenu.fes|0xCBC9800|3560|True|
+|front_end_fr.group|battlecharactersteam.fes|0xCBCA800|14918|True|
+|front_end_fr.group|unlockgeneric.fes|0xCBCE800|528|True|
+|front_end_fr.group|trainingcharacter.fes|0xCBCF000|10369|True|
+|front_end_fr.group|specialcredits.fes|0xCBD2000|559|True|
+|front_end_fr.group|specialcasttextninja.fes|0xCBD2800|784|True|
+|front_end_fr.group|warnoptionscorrupt.fes|0xCBD3000|335|True|
+|front_end_fr.group|traininggame.fes|0xCBD3800|4986|True|
+|front_end_fr.group|specialcasttextwu.fes|0xCBD5000|817|True|
+|front_end_fr.group|champresultsdeleted.fes|0xCBD5800|1442|True|
+|front_end_fr.group|champlevel.fes|0xCBD6000|606|True|
+|front_end_fr.group|attracttitledemo.fes|0xCBD6800|559|True|
+|front_end_fr.group|aitestresults.fes|0xCBD7000|924|True|
+|front_end_fr.group|specialcasttextcho.inf|0xCBD7800|2098|True|
+|front_end_fr.group|specialcasttextchi.inf|0xCBD8800|2666|True|
+|front_end_fr.group|testresults.fes|0xCBD9800|1398|True|
+|front_end_fr.group|storydetails.fes|0xCBDA000|658|True|
+|front_end_fr.group|storydemo.fes|0xCBDA800|658|True|
+|front_end_fr.group|specialfinalcutsmenu.fes|0xCBDB000|542|True|
+|front_end_fr.group|specialcasttextlam.fes|0xCBDB800|823|True|
+|front_end_fr.group|devmicrosoft.fes|0xCBDC000|400|True|
+|front_end_fr.group|devjam.fes|0xCBDC800|404|True|
+|front_end_fr.group|champcharacters.fes|0xCBDD000|13554|True|
+|front_end_fr.group|battlefinalstats.fes|0xCBE0800|607|True|
+|front_end_fr.group|battlefinalresults.fes|0xCBE1000|1829|True|
+|front_end_fr.group|attractmovie.fes|0xCBE1800|450|True|
+|front_end_fr.group|attractdemo.fes|0xCBE2000|454|True|
+|front_end_fr.group|specialcasttextspanky.fes|0xCBE2800|796|True|
+|front_end_fr.group|finalcutsmenudelete.fes|0xCBE3000|526|True|
+|front_end_fr.group|finalcutoptions.fes|0xCBE3800|2878|True|
+|front_end_fr.group|controlleroptions.fes|0xCBE4800|5471|True|
+|front_end_fr.group|battlelevel.fes|0xCBE6000|625|True|
+|front_end_ja.group|japanwarn.fes|0xCBE7000|378|True|
+|front_end_ja.group|devjam.fes|0xCBE7800|398|True|
+|global_common.group|dojo_deleted_scene_waves2.txt|0xD097000|1051|True|
+|global_common.group|adventure_waves.txt|0xD097800|1796|True|
+|global_common.group|adventure_deleted_scene_waves.txt|0xD098000|856|True|
+|global_common.group|titanic_waves.txt|0xD0DA800|1780|True|
+|global_common.group|scifi_deleted_scene_waves2.txt|0xD0DB000|904|True|
+|global_common.group|scifi_deleted_scene_waves.txt|0xD0DB800|757|True|
+|global_common.group|levels.txt|0xD117800|29050|True|
+|global_common.group|warehouse_waves.txt|0xD12B800|547|True|
+|global_common.group|forest_deleted_scene_waves.txt|0xD12C000|748|True|
+|global_common.group|scifi_deleted_scene_waves1.txt|0xD172000|968|True|
+|global_common.group|dojo_deleted_scene_waves1.txt|0xD172800|1337|True|
+|global_common.group|dojo_deleted_scene_waves.txt|0xD19C000|550|True|
+|global_common.group|sounds.txt|0xD1B6000|29582|True|
+|global_common.group|scifi_waves.txt|0xD1C8800|2218|True|
+|global_common.group|kungfu_waves.txt|0xD1C9800|2022|True|
+|global_common.group|menus.txt|0xD200000|11167|True|
+|global_common.group|warehouse_waves2.txt|0xD206800|977|True|
+|global_common.group|survival2_waves.txt|0xD207000|1192|True|
+|global_common.group|forest_waves3.txt|0xD207800|942|True|
+|global_common.group|stadium_deleted_scene_waves.txt|0xD221800|895|True|
+|global_common.group|titanic_waves1.txt|0xD266800|745|True|
+|global_common.group|mystic_waves2.txt|0xD267000|913|True|
+|global_common.group|forest_waves2.txt|0xD267800|2150|True|
+|global_common.group|warehouse_waves1.txt|0xD2EF800|969|True|
+|global_common.group|adventure_waves1.txt|0xD2F0000|953|True|
+|global_common.group|forest_waves.txt|0xD311800|2317|True|
+|global_common.group|dinosaur_deleted_scene_waves.txt|0xD312800|988|True|
+|global_common.group|types.txt|0xD332000|1867|True|
+|global_common.group|kungfu_waves1.txt|0xD33C800|939|True|
+|global_common.group|forest_waves1.txt|0xD33D000|1552|True|
+|global_common.group|dinosaur_waves.txt|0xD33D800|1701|True|
+|global_common.group|ceffects.txt|0xD35F800|22200|True|
+|global_common.group|tit_deleted_scene_waves1.txt|0xD374800|760|True|
+|global_common.group|forest_deleted_scene_waves1.txt|0xD375000|376|True|
+|global_common.group|dinosaur_waves1.txt|0xD3D0800|1202|True|
+|global_common.group|hud_subtitleappear_01.wav|0xD40B800|22530|True|
+|global_common.group|variety.txt|0xD42C000|58662|True|
+|global_common.group|survival1_waves.txt|0xD45A000|1218|True|
+|global_common.group|dojo_deleted_scene_waves3.txt|0xD45A800|848|True|
+|global_common.group|titanic_deleted_scene_waves.txt|0xD4CB000|839|True|
+|global_common.group|survival3_waves.txt|0xD4CB800|1329|True|
+|global_common.group|mystic_waves.txt|0xD51B800|1201|True|
+|global_common.group|kungfu_deleted_scene_waves.txt|0xD51C000|569|True|
+|global_de.group|pausecontrolleroptions.fes|0xCD9C000|5446|True|
+|global_de.group|replaypause.fes|0xCD9D800|817|True|
+|global_de.group|pausestory.fes|0xCD9E000|2553|True|
+|global_de.group|pausebattle.fes|0xCD9F000|2573|True|
+|global_de.group|pause.fes|0xCDA0000|1796|True|
+|global_de.group|bioload.fes|0xCDA0800|193|True|
+|global_de.group|warncontroller1.fes|0xCDA1000|195|True|
+|global_de.group|varietyinitial.fes|0xCDA1800|719|True|
+|global_de.group|trainingintrofree.fes|0xCDA2000|761|True|
+|global_de.group|pausevarietyinst.fes|0xCDA2800|428|True|
+|global_de.group|champslydeath.fes|0xCDA3000|203|True|
+|global_de.group|battleinstructions.fes|0xCDA3800|723|True|
+|global_de.group|fontstyle.txt|0xCDA4000|19887|True|
+|global_de.group|pausetraining_demo.fes|0xCDA9000|2968|True|
+|global_de.group|pausestory_demo.fes|0xCDAA000|2964|True|
+|global_de.group|pausebio.fes|0xCDAB000|1104|True|
+|global_de.group|fe_font_numbers.abc|0xCDAB800|292|True|
+|global_de.group|battleslydeath.fes|0xCDAC000|204|True|
+|global_de.group|warncontroller4game.fes|0xCDAC800|293|True|
+|global_de.group|pausestoryinst.fes|0xCDAD000|426|True|
+|global_de.group|fe_font_simple.abc|0xCDAD800|5428|True|
+|global_de.group|warncontroller1game.fes|0xCDAF000|293|True|
+|global_de.group|trainingintrocombat.fes|0xCDAF800|765|True|
+|global_de.group|payoffoutro.fes|0xCDB0000|431|True|
+|global_de.group|pausechampinst.fes|0xCDB0800|426|True|
+|global_de.group|pausebattle_demo.fes|0xCDB1000|2971|True|
+|global_de.group|pausesoundoptions.fes|0xCDB2000|2079|True|
+|global_de.group|levelrestartconfirm.fes|0xCDB3000|1101|True|
+|global_de.group|finalcutintro.fes|0xCDB3800|841|True|
+|global_de.group|warncontrollerall.fes|0xCDB4000|199|True|
+|global_de.group|pausechampsingle.fes|0xCDB4800|2192|True|
+|global_de.group|confirmdemoquit.fes|0xCDB5800|1078|True|
+|global_de.group|fe_font_system.abc|0xCDB6000|5428|True|
+|global_de.group|strings.inf|0xCDB7800|193396|True|
+|global_de.group|warncontroller4.fes|0xCDE7000|195|True|
+|global_de.group|pausetraininst.fes|0xCDE7800|478|True|
+|global_de.group|gamequitconfirm.fes|0xCDE8000|1045|True|
+|global_de.group|warncontroller2game.fes|0xCDE8800|293|True|
+|global_de.group|storyinitial.fes|0xCDE9000|719|True|
+|global_de.group|payoffpreoutro.fes|0xCDE9800|441|True|
+|global_de.group|payoffload.fes|0xCDEA000|480|True|
+|global_de.group|payoffintro.fes|0xCDEA800|484|True|
+|global_de.group|pausevariety.fes|0xCDEB000|2570|True|
+|global_de.group|blank.fes|0xCDEC000|66|True|
+|global_de.group|pausepayoff.fes|0xCDEC800|1100|True|
+|global_de.group|fe_font_ornate.abc|0xCDED000|5428|True|
+|global_de.group|warncontroller3.fes|0xCDEE800|197|True|
+|global_de.group|champinstructions.fes|0xCDEF000|723|True|
+|global_de.group|warnload.fes|0xCDEF800|189|True|
+|global_de.group|testload.fes|0xCDF0000|208|True|
+|global_de.group|payoffgameoutro.fes|0xCDF0800|557|True|
+|global_de.group|pausetraining.fes|0xCDF1000|2570|True|
+|global_de.group|pausebattleinst.fes|0xCDF2000|431|True|
+|global_de.group|levelquitconfirm.fes|0xCDF2800|1086|True|
+|global_de.group|pausechamp.fes|0xCDF3000|2565|True|
+|global_de.group|warncontroller3game.fes|0xCDF4000|293|True|
+|global_de.group|warncontroller2.fes|0xCDF4800|195|True|
+|global_en.group|pausecontrolleroptions.fes|0xDD23800|5446|True|
+|global_en.group|replaypause.fes|0xDD25000|817|True|
+|global_en.group|pausestory.fes|0xDD25800|2553|True|
+|global_en.group|pausebattle.fes|0xDD26800|2573|True|
+|global_en.group|pause.fes|0xDD27800|1796|True|
+|global_en.group|bioload.fes|0xDD28000|193|True|
+|global_en.group|warncontroller1.fes|0xDD28800|195|True|
+|global_en.group|varietyinitial.fes|0xDD29000|719|True|
+|global_en.group|trainingintrofree.fes|0xDD29800|761|True|
+|global_en.group|pausevarietyinst.fes|0xDD2A000|428|True|
+|global_en.group|champslydeath.fes|0xDD2A800|203|True|
+|global_en.group|battleinstructions.fes|0xDD2B000|723|True|
+|global_en.group|fontstyle.txt|0xDD2B800|19887|True|
+|global_en.group|pausetraining_demo.fes|0xDD30800|2968|True|
+|global_en.group|pausestory_demo.fes|0xDD31800|2964|True|
+|global_en.group|pausebio.fes|0xDD32800|1104|True|
+|global_en.group|fe_font_numbers.abc|0xDD33000|292|True|
+|global_en.group|battleslydeath.fes|0xDD33800|204|True|
+|global_en.group|warncontroller4game.fes|0xDD34000|293|True|
+|global_en.group|pausestoryinst.fes|0xDD34800|426|True|
+|global_en.group|fe_font_simple.abc|0xDD35000|5428|True|
+|global_en.group|warncontroller1game.fes|0xDD36800|293|True|
+|global_en.group|trainingintrocombat.fes|0xDD37000|765|True|
+|global_en.group|payoffoutro.fes|0xDD37800|431|True|
+|global_en.group|pausechampinst.fes|0xDD38000|426|True|
+|global_en.group|pausebattle_demo.fes|0xDD38800|2971|True|
+|global_en.group|pausesoundoptions.fes|0xDD39800|2079|True|
+|global_en.group|levelrestartconfirm.fes|0xDD3A800|1101|True|
+|global_en.group|finalcutintro.fes|0xDD3B000|841|True|
+|global_en.group|warncontrollerall.fes|0xDD3B800|199|True|
+|global_en.group|pausechampsingle.fes|0xDD3C000|2192|True|
+|global_en.group|confirmdemoquit.fes|0xDD3D000|1078|True|
+|global_en.group|fe_font_system.abc|0xDD3D800|5428|True|
+|global_en.group|strings.inf|0xDD3F000|166910|True|
+|global_en.group|warncontroller4.fes|0xDD68000|195|True|
+|global_en.group|pausetraininst.fes|0xDD68800|478|True|
+|global_en.group|gamequitconfirm.fes|0xDD69000|1045|True|
+|global_en.group|warncontroller2game.fes|0xDD69800|293|True|
+|global_en.group|storyinitial.fes|0xDD6A000|719|True|
+|global_en.group|payoffpreoutro.fes|0xDD6A800|441|True|
+|global_en.group|payoffload.fes|0xDD6B000|480|True|
+|global_en.group|payoffintro.fes|0xDD6B800|484|True|
+|global_en.group|pausevariety.fes|0xDD6C000|2570|True|
+|global_en.group|blank.fes|0xDD6D000|66|True|
+|global_en.group|pausepayoff.fes|0xDD6D800|1100|True|
+|global_en.group|fe_font_ornate.abc|0xDD6E000|5428|True|
+|global_en.group|warncontroller3.fes|0xDD6F800|197|True|
+|global_en.group|champinstructions.fes|0xDD70000|723|True|
+|global_en.group|warnload.fes|0xDD70800|189|True|
+|global_en.group|testload.fes|0xDD71000|208|True|
+|global_en.group|payoffgameoutro.fes|0xDD71800|557|True|
+|global_en.group|pausetraining.fes|0xDD72000|2570|True|
+|global_en.group|pausebattleinst.fes|0xDD73000|431|True|
+|global_en.group|levelquitconfirm.fes|0xDD73800|1086|True|
+|global_en.group|pausechamp.fes|0xDD74000|2565|True|
+|global_en.group|warncontroller3game.fes|0xDD75000|293|True|
+|global_en.group|warncontroller2.fes|0xDD75800|195|True|
+|global_fr.group|pausecontrolleroptions.fes|0x1126F800|5446|True|
+|global_fr.group|replaypause.fes|0x11271000|817|True|
+|global_fr.group|pausestory.fes|0x11271800|2553|True|
+|global_fr.group|pausebattle.fes|0x11272800|2573|True|
+|global_fr.group|pause.fes|0x11273800|1796|True|
+|global_fr.group|bioload.fes|0x11274000|193|True|
+|global_fr.group|warncontroller1.fes|0x11274800|195|True|
+|global_fr.group|varietyinitial.fes|0x11275000|719|True|
+|global_fr.group|trainingintrofree.fes|0x11275800|761|True|
+|global_fr.group|pausevarietyinst.fes|0x11276000|428|True|
+|global_fr.group|champslydeath.fes|0x11276800|203|True|
+|global_fr.group|battleinstructions.fes|0x11277000|723|True|
+|global_fr.group|fontstyle.txt|0x11277800|19887|True|
+|global_fr.group|pausetraining_demo.fes|0x1127C800|2968|True|
+|global_fr.group|pausestory_demo.fes|0x1127D800|2964|True|
+|global_fr.group|pausebio.fes|0x1127E800|1104|True|
+|global_fr.group|fe_font_numbers.abc|0x1127F000|292|True|
+|global_fr.group|battleslydeath.fes|0x1127F800|204|True|
+|global_fr.group|warncontroller4game.fes|0x11280000|293|True|
+|global_fr.group|pausestoryinst.fes|0x11280800|426|True|
+|global_fr.group|fe_font_simple.abc|0x11281000|5428|True|
+|global_fr.group|warncontroller1game.fes|0x11282800|293|True|
+|global_fr.group|trainingintrocombat.fes|0x11283000|765|True|
+|global_fr.group|payoffoutro.fes|0x11283800|431|True|
+|global_fr.group|pausechampinst.fes|0x11284000|426|True|
+|global_fr.group|pausebattle_demo.fes|0x11284800|2971|True|
+|global_fr.group|pausesoundoptions.fes|0x11285800|2079|True|
+|global_fr.group|levelrestartconfirm.fes|0x11286800|1101|True|
+|global_fr.group|finalcutintro.fes|0x11287000|841|True|
+|global_fr.group|warncontrollerall.fes|0x11287800|199|True|
+|global_fr.group|pausechampsingle.fes|0x11288000|2192|True|
+|global_fr.group|confirmdemoquit.fes|0x11289000|1078|True|
+|global_fr.group|fe_font_system.abc|0x11289800|5428|True|
+|global_fr.group|strings.inf|0x1128B000|190056|True|
+|global_fr.group|warncontroller4.fes|0x112B9800|195|True|
+|global_fr.group|pausetraininst.fes|0x112BA000|478|True|
+|global_fr.group|gamequitconfirm.fes|0x112BA800|1045|True|
+|global_fr.group|warncontroller2game.fes|0x112BB000|293|True|
+|global_fr.group|storyinitial.fes|0x112BB800|719|True|
+|global_fr.group|payoffpreoutro.fes|0x112BC000|441|True|
+|global_fr.group|payoffload.fes|0x112BC800|480|True|
+|global_fr.group|payoffintro.fes|0x112BD000|484|True|
+|global_fr.group|pausevariety.fes|0x112BD800|2570|True|
+|global_fr.group|blank.fes|0x112BE800|66|True|
+|global_fr.group|pausepayoff.fes|0x112BF000|1100|True|
+|global_fr.group|fe_font_ornate.abc|0x112BF800|5428|True|
+|global_fr.group|warncontroller3.fes|0x112C1000|197|True|
+|global_fr.group|champinstructions.fes|0x112C1800|723|True|
+|global_fr.group|warnload.fes|0x112C2000|189|True|
+|global_fr.group|testload.fes|0x112C2800|208|True|
+|global_fr.group|payoffgameoutro.fes|0x112C3000|557|True|
+|global_fr.group|pausetraining.fes|0x112C3800|2570|True|
+|global_fr.group|pausebattleinst.fes|0x112C4800|431|True|
+|global_fr.group|levelquitconfirm.fes|0x112C5000|1086|True|
+|global_fr.group|pausechamp.fes|0x112C5800|2565|True|
+|global_fr.group|warncontroller3game.fes|0x112C6800|293|True|
+|global_fr.group|warncontroller2.fes|0x112C7000|195|True|
+|island.level|isl_collision.txt|0x11E3C000|16|False|
+|island.level|isl_entity.txt|0x11E66800|570519|False|
+|kungfu.level|kun_collision.txt|0xF89C800|16|False|
+|kungfu.level|kun_entity.txt|0xF997000|145705|False|
+|kungfu_closing_scene.level|kuncs_entity.txt|0x12E1B800|34602|False|
+|kungfu_closing_scene.level|kuncs_collision.txt|0x130D4000|16|False|
+|kungfu_deleted_scene.level|kunds_entity.txt|0x1375D000|9641|False|
+|kungfu_deleted_scene.level|kunds_collision.txt|0x137C2000|16|False|
+|mystic.level|mys_entity.txt|0x1581C000|12011|False|
+|mystic.level|mys_collision.txt|0x159B6800|16|False|
+|scifi.level|sci_entity.txt|0x17CEB000|464525|False|
+|scifi.level|sci_collision.txt|0x181A8800|16|False|
+|scifi_closing_scene.level|scics_collision.txt|0x179E2000|16|False|
+|scifi_closing_scene.level|scics_entity.txt|0x179E2800|11096|False|
+|scifi_deleted_scene.level|scids_collision.txt|0x18DAD000|16|False|
+|scifi_deleted_scene.level|scids_entity.txt|0x18E62000|17264|False|
+|stadium.level|sta_collision.txt|0x19403800|16|False|
+|stadium.level|sta_entity.txt|0x19404000|6480|False|
+|stadium_deleted_scene.level|stads_entity.txt|0x192A9000|4739|False|
+|stadium_deleted_scene.level|stads_collision.txt|0x192AA800|16|False|
+|styletest.level|sty_collision.txt|0x1950A000|16|False|
+|styletest.level|sty_entity.txt|0x1951F800|16076|False|
+|titanic.level|tit_collision.txt|0x19E28000|16|False|
+|titanic.level|tit_entity.txt|0x1A12E800|208152|False|
+|titanic_closing_scene.level|titcs_collision.txt|0x19877000|16|False|
+|titanic_closing_scene.level|titcs_entity.txt|0x1987C800|10419|False|
+|titanic_deleted_scene.level|titds_collision.txt|0x1AB63000|16|False|
+|titanic_deleted_scene.level|titds_entity.txt|0x1AB8A000|72636|False|
+|warehouse.level|war_collision.txt|0x1B606000|16|False|
+|warehouse.level|war_entity.txt|0x1B60A800|57901|False|
+
+## Claim limits
+
+- Names and pattern hits are candidates, not confirmed displayed strings.
+- No whole-game text completeness, runtime reachability, compression interpretation or translation workload claim.
+- All noncandidate payloads and other root extensions remain outside this investigation; embedded literals and graphics text may remain.
+
+See JSON for per-container header hashes, all member names, record/name/payload offsets, raw table fields, candidate hashes, and probe coverage. Bounds checks establish static metadata consistency, not loader semantics. Existing inputs were hashed and rechecked. No existing analysis files were written.
+
+## Findings
+
+- All 176 containers were enumerated successfully, with 6,777 member records. Twelve containers were already listed in the extraction manifest, leaving 164 newly surveyed containers.
+- No additional .inf, .fes, .abc, or .str member names occur outside those previously extracted containers.
+- The 52 additional extension/name candidates are exactly two .txt members in each of the 26 .level files: *_entity.txt and *_collision.txt. Their names do not establish player-visible text; consumer interpretation remains unresolved.
+- Across the complete scope, .inf = 33, .fes = 452, .abc = 12, .txt = 97, .str = 0. Candidate count 595 includes one font-name .wav heuristic hit; do not treat it as text automatically.
+- All 595 candidate contents fit within the 1 MiB probe limit. They were hashed fully and pattern-probed, not fully semantically parsed. Noncandidate member payloads were not scanned.
+- global_common.group/random.ini (2,662 bytes) and dsstdfx.bin (24,936 bytes) are enumerated but not candidate-content-probed by this filter. They remain unresolved, not excluded as non-text. The same limitation applies to other noncandidate payloads and nested/embedded text.
+- The three global_*.group/strings.inf files each have 1,115 line-pattern candidates. This does not establish control-token semantics or active language/runtime reachability.
+- Validation: 10 unit tests passed using python -B workspace/tests/test_text_population_survey.py. Tests cover valid metadata, signature, member extent, table bound, name pointer, unterminated name, total-size mismatch, bounded/short reads, and candidate classification. ISO SHA-256 matched the expected source before and after; inventory, prior parser and extraction manifest SHA-256 values remained unchanged.
+
+## Follow-up: complete reads of 52 level text members
+
+{
+  "files": 52,
+  "total_bytes": 3361201,
+  "maximum_bytes": 570519,
+  "ascii_text_files": 52,
+  "exact_key_hit_occurrences": 0,
+  "dynamic_template_occurrences": 0,
+  "semantic_candidate_lines": 105,
+  "unresolved_input_count": 105,
+  "unresolved_keys_found": [],
+  "unresolved_keys_remaining": [
+    "COMBAT_RULE_SUDDEN_DEATH",
+    "COMBAT_RULE_TAKES",
+    "CONTROLLER_CONFIG_FOUR",
+    "CONTROLLER_CONFIG_ONE",
+    "CONTROLLER_CONFIG_THREE",
+    "CONTROLLER_CONFIG_TWO",
+    "COOL_CAMERA_FULL",
+    "COOL_CAMERA_MIN",
+    "COOL_CAMERA_NONE",
+    "FILM_EFFECT_50S",
+    "FILM_EFFECT_70S",
+    "FILM_EFFECT_80S",
+    "GAME_SPEED_FAST",
+    "GAME_SPEED_NORMAL",
+    "GAME_SPEED_SLOW",
+    "GAME_SPEED_VV_FAST",
+    "GAME_SPEED_VV_SLOW",
+    "GAME_SPEED_V_FAST",
+    "GAME_SPEED_V_SLOW",
+    "GAME_WINS_FIVE",
+    "GAME_WINS_FOUR",
+    "GAME_WINS_ONE",
+    "GAME_WINS_THREE",
+    "GAME_WINS_TWO",
+    "IDS_ACTION_TITLE",
+    "IDS_ATTRACT_CONTROLLER",
+    "IDS_BUTTON_PLAY",
+    "IDS_CHAR_SUBTITLE_INSERT",
+    "IDS_C_RESULTS_LIFE_STAR",
+    "IDS_FC_SAVE_NAME",
+    "IDS_INSTRUCT_COMBAT_NINJA_TEAM",
+    "IDS_INSTRUCT_TITLE",
+    "IDS_INSTRUCT_VAR_CAPTAIN_4",
+    "IDS_INSTRUCT_VAR_CHIKI_4",
+    "IDS_INSTRUCT_VAR_CHOP_4",
+    "IDS_INSTRUCT_VAR_LAM_4",
+    "IDS_INSTRUCT_VAR_LUCY_4",
+    "IDS_INSTRUCT_VAR_NINJA_4",
+    "IDS_INSTRUCT_VAR_SPANKY_4",
+    "IDS_INSTRUCT_VAR_WU_4",
+    "IDS_INSTRUCT_VAR_XUITAN_4",
+    "IDS_PAUSE_BUTTON_RETIRE",
+    "IDS_PAUSE_SUBTITLE_RETIRE",
+    "IDS_PLAYER_CPU",
+    "IDS_PLAYER_FOUR",
+    "IDS_PLAYER_ONE",
+    "IDS_PLAYER_TEAM_FOUR_FULL",
+    "IDS_PLAYER_TEAM_ONE_FULL",
+    "IDS_PLAYER_TEAM_THREE_FULL",
+    "IDS_PLAYER_TEAM_TWO_FULL",
+    "IDS_PLAYER_THREE",
+    "IDS_PLAYER_TWO",
+    "IDS_SOMETHING",
+    "IDS_SPECAIL_BUTTON_ONLINE",
+    "IDS_SPECIAL_SUBTITLE_ONLINE",
+    "IDS_TRAIN_WOOD1_SUB0",
+    "IDS_TRAIN_WOOD1_SUB1",
+    "IDS_TRAIN_WOOD1_SUB10",
+    "IDS_TRAIN_WOOD1_SUB11",
+    "IDS_TRAIN_WOOD1_SUB12",
+    "IDS_TRAIN_WOOD1_SUB13",
+    "IDS_TRAIN_WOOD1_SUB14",
+    "IDS_TRAIN_WOOD1_SUB2",
+    "IDS_TRAIN_WOOD1_SUB3",
+    "IDS_TRAIN_WOOD1_SUB4",
+    "IDS_TRAIN_WOOD1_SUB5",
+    "IDS_TRAIN_WOOD1_SUB6",
+    "IDS_TRAIN_WOOD1_SUB7",
+    "IDS_TRAIN_WOOD1_SUB8",
+    "IDS_TRAIN_WOOD1_SUB9",
+    "IDS_TRAIN_WOOD2_SUB0",
+    "IDS_TRAIN_WOOD2_SUB1",
+    "IDS_TRAIN_WOOD2_SUB10",
+    "IDS_TRAIN_WOOD2_SUB11",
+    "IDS_TRAIN_WOOD2_SUB12",
+    "IDS_TRAIN_WOOD2_SUB13",
+    "IDS_TRAIN_WOOD2_SUB14",
+    "IDS_TRAIN_WOOD2_SUB15",
+    "IDS_TRAIN_WOOD2_SUB16",
+    "IDS_TRAIN_WOOD2_SUB17",
+    "IDS_TRAIN_WOOD2_SUB18",
+    "IDS_TRAIN_WOOD2_SUB19",
+    "IDS_TRAIN_WOOD2_SUB2",
+    "IDS_TRAIN_WOOD2_SUB20",
+    "IDS_TRAIN_WOOD2_SUB21",
+    "IDS_TRAIN_WOOD2_SUB22",
+    "IDS_TRAIN_WOOD2_SUB23",
+    "IDS_TRAIN_WOOD2_SUB24",
+    "IDS_TRAIN_WOOD2_SUB25",
+    "IDS_TRAIN_WOOD2_SUB26",
+    "IDS_TRAIN_WOOD2_SUB3",
+    "IDS_TRAIN_WOOD2_SUB4",
+    "IDS_TRAIN_WOOD2_SUB5",
+    "IDS_TRAIN_WOOD2_SUB6",
+    "IDS_TRAIN_WOOD2_SUB7",
+    "IDS_TRAIN_WOOD2_SUB8",
+    "IDS_TRAIN_WOOD2_SUB9",
+    "IDS_TRAIN_WOOD_SUB",
+    "PLAYER_DIFFICULTY_EASY",
+    "PLAYER_DIFFICULTY_HARD",
+    "PLAYER_DIFFICULTY_MEDIUM",
+    "PLAYER_TEAM_FOUR",
+    "PLAYER_TEAM_ONE",
+    "PLAYER_TEAM_THREE",
+    "PLAYER_TEAM_TWO"
+  ]
+}
+
+All source members matched the prior candidate SHA-256. Full ISO SHA-256 was checked before and after again. The XBE key report was read-only and its hash remained unchanged. Exact-key matches and printf-like templates are indexed separately from heuristic context lines, with member and ISO offsets in JSON. No hit is proof of absence or unused text. No runtime claim or translation was produced.
+
+Follow-up conclusion: all 52 members contain only printable ASCII plus tab/CR/LF. All 26 collision members are 16 bytes with the Gamedata empty-brace structure; the 26 entity files total 3,360,785 bytes and begin with Objects. Exact IDS_/LOCK_ or known unresolved identifiers and printf-style IDS_/LOCK_ templates yielded zero hits. Therefore all 105 XBE-report unresolved IDs remain unresolved, including the 42 WOOD1/WOOD2 subtitle keys. The 105 heuristic context lines include CWoodenManSpawnEntity/woodenman names, which are not evidence connecting those subtitle keys. Follow-up tests bring the total to 13 passing tests, including exact-token boundaries, dynamic templates and nontext detection. This survey is static read-only evidence only.

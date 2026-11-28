@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "draft_id": "miniseries-captain-xui-shao-instructions-draft-001",
+  "purpose": "explicit_complete_instruction_and_lock_pairs",
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "context_package": "workspace/text/reports/miniseries_captain_xui_shao_instructions_001/context.json",
+  "authored_path": "workspace/text/translation/miniseries_captain_xui_shao_instructions_authored_001.json",
+  "authored_sha256": "c251dd3fcfef3674bfcd4f7b1209dad886858490a084f3a9b1dee22fb3df912c",
+  "selected_groups": [
+    "CAPTAIN_1",
+    "CAPTAIN_2",
+    "CAPTAIN_3",
+    "XUI_1",
+    "XUI_2",
+    "XUI_3",
+    "SHAO_1",
+    "SHAO_2",
+    "SHAO_3"
+  ],
+  "entries": [
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_CAPTAIN_1",
+      "draft_text": "너는 슈퍼 영웅이다. 산속 은신처에서\\n조용히 지내고 있는데 못된 여자 둘이\\n쳐들어온다!\\n다행히 너는 엄청난 힘을 지녔다!\\n\\n너는 방어할 수 있지만 놈들은 네 공격을 막지 못한다!\\nKO를 날릴 때마다 여자들이 발판 밖으로 떨어진다!\\n네 목숨은 5개, 놈들의 목숨은 20개다!"
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_CAPTAIN_1",
+      "draft_text": "닌자 챌린지를 완료하면 해제"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_CAPTAIN_2",
+      "draft_text": "정글에서 토끼를 사냥하던 너는\\n여자 둘을 만난다!\\n귀여운 토끼 둘을 데려가\\n집에서 함께 놀고 싶다고 하자,\\n여자들이 산탄총을 꺼내 공격한다!\\n산탄총 공격을 피해라!\\n네 목숨은 5개, 여자들의 목숨은 10개다!"
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_CAPTAIN_2",
+      "draft_text": "닌자 챌린지를 완료하면 해제"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_CAPTAIN_3",
+      "draft_text": "사악한 유령 5명이 마을을 괴롭힌다!\\n캡틴 원톤이 구하러 왔다!!!\\n\\n유령 5명을\\n필살기로 깔아뭉개서 없애라!\\n다른 공격으로는 피해를 줄 수 없다!"
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_CAPTAIN_3",
+      "draft_text": "닌자 챌린지를 완료하면 해제"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_XUITAN_1",
+      "draft_text": "정글에서 휴가를 보내던 너는\\n황열병에 걸리더니 배가 고파진다!\\n먹을 게 더 필요하다! 커다란 물고기를 잡자!\\n그런데 발견한 물고기는 아주 빠르다!\\n\\n거북이로 거대 물고기를 10번 맞혀라!\\n강에 남은 거북이는 몇 마리 안 되니\\n한 마리도 허투루 쓰지 마라!\\n황열병의 기묘한 효과를 조심해라!"
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_XUITAN_1",
+      "draft_text": "공룡의 습격에서 별 5개를 받으면 해제"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_XUITAN_2",
+      "draft_text": "짓궂은 원숭이가 어떤 여자보다도\\n높이 뛸 수 있다고 으스대는 소리를 듣는다.\\n혼쭐을 내 주려고 너는 정오에\\n점프 대결을 하자고 한다!\\n\\n\\j로 회전하는 장대를 뛰어넘어라.\\n\\s로 장대를 쳐라. 목숨은 각각 5개다!"
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_XUITAN_2",
+      "draft_text": "도굴꾼에서 별 5개를 받으면 해제"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_XUITAN_3",
+      "draft_text": "새로운 종류의 닌자들이 숲을 위협한다!\\n놈들은 몸을 숨기는 투명술을 터득했다!\\n위협을 끝내려면 놈들이 너무 강해지기 전에\\n찾아내서 물리쳐야 한다!\\n\\n투명 닌자들을 찾아내서\\n최대한 많이 물리쳐라!\\n닌자 요새에 사는\\n투명 닌자 두목을 물리쳐라!\\n"
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_XUITAN_3",
+      "draft_text": "기어오르는 물고기, 떨어지는 거북이에서 별 5개를 받으면 해제"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_WU_1",
+      "draft_text": "너는 장대 위에 오래 서 있기 세계 기록을 \\n세워서 동네 신문에 이름을 올릴 작정이다!\\n이겨야 할 다른 참가자가 3명 있다!\\n심판들이 점심을 먹으러 간 틈에\\n다른 참가자 3명을 장대에서 떨어뜨려라!\\n심판들이 돌아오기 전에 끝내야 한다!\\n\\n장대 사이를 뛰어다니며 경쟁자들을 두들겨 패라!\\n네 목숨은 5개, 상대는 각각 2개다!"
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_WU_1",
+      "draft_text": "다른 미니 시리즈를 모두 완료하면 해제"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_WU_2",
+      "draft_text": "샤오 팅이 싸움을 배운 건 1950년이다.\\n플레이보이 펜트하우스 파티에 초대받았는데,\\n펜트하우스도 토끼 아가씨도 없고\\n토끼 닌자들만 우글거렸기 때문이다!\\n\\n너와 캡틴은 3분 안에\\n토끼 닌자들을 모두 없애야 한다!\\n토끼 닌자들은 모욕에도 끄떡없으니\\n조롱은 금지다!"
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_WU_2",
+      "draft_text": "다른 미니 시리즈를 모두 완료하면 해제"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_WU_3",
+      "draft_text": "샤오 팅이 가장 두려워하는 악몽은?\\n바로 광대 원숭이들이다!!! 그는 닌자 유령이\\n가득한 어두운 정글에서 사악한 광대 원숭이들과\\n싸우는 자기 모습을 떠올린다!\\n\\n광대 원숭이 5명을 물리쳐 제정신을 지켜라!\\n네 목숨은 9개지만 유령들이\\n그 목숨을 빼앗으려 든다!"
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_WU_3",
+      "draft_text": "다른 미니 시리즈를 모두 완료하면 해제"
+    }
+  ],
+  "state": "in_progress_unapproved",
+  "human_approval": "not_received",
+  "independent_review": "pending",
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "runtime_verified": false
+}

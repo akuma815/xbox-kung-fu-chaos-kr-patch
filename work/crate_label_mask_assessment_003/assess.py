@@ -1,0 +1,14 @@
+from pathlib import Path
+from PIL import Image,ImageDraw
+import numpy as np,json,hashlib,collections
+R=Path(r'G:\Downloads\Korean Traslate Project\Games\Kung Fu Chaos');A=R/'work/crate_label_proposal_001';B=R/'work/crate_label_proposal_002';O=R/'work/crate_label_mask_assessment_003';H=lambda p:hashlib.sha256(p.read_bytes()).hexdigest();pins={str(p.relative_to(R)):H(p) for d in [A,B] for p in d.iterdir() if p.is_file()};(O/'prior_pins_before.json').write_text(json.dumps(pins,indent=2))
+src=Image.open(A/'source_mip0.png').convert('RGBA');s=np.array(src);plate=Image.open(B/'synthetic_textured_plate.png').convert('RGBA');p=np.array(plate);mask=np.array(Image.open(B/'english_removal_mask.png'))>0;allowed=np.array(Image.open(B/'allowed_mask.png'))>0;ink=np.array(Image.open(B/'korean_ink_mask.png'))>0;d=json.loads((B/'donor_map.json').read_text());rows=[]
+for name,box in [('fragile',[28,4,116,16]),('care',[16,80,108,112])]:
+ x0,y0,x1,y1=box;m=mask[y0:y1,x0:x1];area=(y1-y0)*(x1-x0);dd=[hi-lo for x,y,lo,hi in d if x0<=x<x1 and y0<=y<y1];rows.append(dict(region=name,box=box,proposal001_plate_reconstruction_pixels=area,proposal002_mask_pixels=int(m.sum()),proposal002_preserved_before_korean=area-int(m.sum()),proposal002_exact_actual_plate_changed_pixels=int(np.any(s[y0:y1,x0:x1]!=p[y0:y1,x0:x1],axis=2).sum()),donor_gap_10_or_more=sum(v>=10 for v in dd),max_donor_gap=max(dd),rows=[dict(y=y,selected=sum(bool(mask[y,x]) for x in range(x0,x1))) for y in range(y0,y1)]))
+assert np.array_equal(s[~mask],p[~mask]);assert np.array_equal(s[:,:,3],p[:,:,3]);assert np.all(~mask|allowed)
+# Diagnostic overlay, not candidate artwork. Red marks only the removal mask.
+over=src.copy();red=Image.new('RGBA',src.size,(255,0,0,255));alpha=Image.fromarray((mask*110).astype('uint8'));over=Image.composite(red,over,alpha);sheet=Image.new('RGBA',(512,128))
+for i,im in enumerate([src,Image.open(B/'english_removal_mask.png').convert('RGBA'),over,plate]):sheet.paste(im,(128*i,0))
+sheet.save(O/'mask_assessment_native.png');sheet.resize((2048,512),Image.Resampling.NEAREST).save(O/'mask_assessment_diagnostic_4x.png')
+result=dict(regions=rows,total_mask_pixels=int(mask.sum()),all_unselected_plate_rgba_exact=True,all_alpha_exact=True,mask_within_001_envelope=True,new_artwork_variant=False,threshold_tuning=False,conclusion='002 already removes source-bright English strokes/fringes rather than the whole rectangle. It is not certified pixel-minimal. Long same-column donor gaps and ambiguous compressed boundary colors remain.',scope='Assessment of frozen001/002 only; no fresh whole-ISO rehash in this assessment. Source identity inherited from verified002.')
+(O/'findings.json').write_text(json.dumps(result,indent=2));after={p:H(R/p) for p in pins};assert after==pins;(O/'prior_pins_after.json').write_text(json.dumps(after,indent=2));print(json.dumps(rows,indent=2)[:900])

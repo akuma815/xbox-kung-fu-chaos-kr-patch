@@ -1,0 +1,9 @@
+{
+  "purpose": "Four individually authored full replacement candidates. No replacement rule, catalog selection or ISO modification.",
+  "entries": [
+    {"id":"global_en:LOCK_GAME_CHAMPIONSHIP", "draft_text":"‘최악의 근접 조우’에서 별 3개를 획득하면 해제", "notes":["정적 참조 감사에서 확인한 SCIFI_DELETED 제목 후보와 일치시켰다. 원문의 Close Encounters 복수형과 제목 Close Encounter 단수형의 차이는 원본에서 고치지 않았다. 별3개 조건과 기존 문장 구조는 유지했다."]},
+    {"id":"global_en:IDS_POWER_UP_TITLE", "draft_text":"조롱으로 파워업", "notes":["매뉴얼의 조롱하기와 새 안내문의 같은 Taunt 동작에 맞춘 개별 후보이다. 조롱만으로 즉시 필살기가 발동한다는 뜻이나 고정 버튼을 추가하지 않았다. 기존 ISO의 도발로 파워업은 이 파일로 변경되지 않는다."]},
+    {"id":"global_en:IDS_NC_TRAIN_2_TITLE", "draft_text":"<0.9>수련의 길:\\n지독한\\n조롱", "notes":["같은 Taunt 동작과 연결된 훈련 제목을 개별적으로 조롱으로 맞춘 후보이다. 원문의0.9와두줄바꿈을유지한다. 제목 어조와 행 배치는 미승인이다."]},
+    {"id":"global_en:TIT_NC_TRAIN_2_TITLE", "draft_text":"수련의 길: 지독한 조롱", "notes":["같은 훈련의 한 줄 제목이며 위의 서식 있는 제목과 같은 표현이다. 별도 새ID로 세거나 기존 인물·훈련 초안 전체를 덮어쓰지 않는다."]}
+  ]
+}

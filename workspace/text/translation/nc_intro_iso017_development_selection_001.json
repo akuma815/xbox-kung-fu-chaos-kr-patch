@@ -1,0 +1,92 @@
+{
+  "schema": "kungfu_next_video_scoped_approval_v1",
+  "created_utc": "2026-11-08T12:41:42.594943+00:00",
+  "approved_wording_timing_sha256": "38be9723f39eb6fcb74c142a1847ae22d782e815c27939897546feeb895f72b0",
+  "scope": "replace video/nc_intro_en.wmv only; preserve all 1014 strings/fonts/HUD/assets/code",
+  "payload": {
+    "path": "work/nc_intro_asf_compatibility_001/nc_intro_016_explicit_padding.wmv",
+    "sha256": "04a0962b2f8f3140b26b32fb86de6f195a070863fcdcc5324a7e17511689e4fc",
+    "bytes": 4281505
+  },
+  "authorization_evidence": {
+    "ongoing_user_task": "자 한글화 스킬 절차에 따라서 계속 진행하자. 추가로 쿵푸 카오스 타이틀도 한글로 만들어볼꺼야",
+    "wording_approval_quote": "이걸로 확정할께",
+    "wording_approval_message_id": "Sentinel_798d7d0bfb6c8191a38a1c364b12e83f",
+    "reported_failure_quote": "전반적으로 개선되긴 했는데 여전히 깨짐",
+    "implementation_decision": "Select the independently checked lossless explicit-padding ASF payload for one isolated development ISO017 comparison. Preserve exact ISO016 compressed media, approved wording/timing and original audio. This is a reversible implementation step for the ongoing localization and reported playback fault, not human approval of native quality or proof of repair.",
+    "reported_failure_message_id": "Sentinel_a03c279b02e081919c9b31e2fedcc18d"
+  },
+  "allow_build": true,
+  "development_only": true,
+  "release_candidate": false,
+  "native_runtime": "NOT_RUN",
+  "human_native_quality_approved": false,
+  "native_corruption_fix_proven": false,
+  "independent_evidence": {
+    "work/nc_intro_asf_compatibility_001/PACKAGE_FREEZE.json": "29fcc3c415b75b74aece3a2165a6406cf6ece39a455ea00c0302dda714c3d2a3",
+    "work/nc_intro_asf_compatibility_001/REPORT.md": "368cb0ec09666845f01d887c0c6ddf2545520d488d3b070ef6652bf4552c2312",
+    "work/nc_intro_asf_compatibility_001/correction_manifest.json": "c8ef62672c223acb889cc5c76ba79fbe79714714f7c5176c3047cc508c7c73e5",
+    "work/nc_intro_asf_state_independent_001/PACKAGE_FREEZE.json": "50579fd23e74e95162345e7bc1fb023c60dc8e12351306d23206bea48ffd91ea",
+    "work/nc_intro_asf_state_independent_001/FINAL_AUDIT.txt": "313c8f500cbbaa0b29a8861691e3c95f451b684794ae65de19ceeeea634a1db5",
+    "work/nc_intro_microsoft_independent_verify_001/artifact_manifest.json": "0c70b8220b06ae86806ce37e726a17353c0dc39679091aa5f456fdd6b0e13845",
+    "docs/iso016_video_corruption_001.json": "0eea2b6efea633c076d47a64a64e16b0811843c9013f165df1230ca7efaf0668",
+    "docs/build_retention_001.json": "ffb01b38e9b512493de338b1af7100af4cc6fd3a2a744952f25108b09f292fd9",
+    "docs/current_runtime_hdd.json": "9549b7065ff7be6546a334b0742e0ccd3e2680f3a9991e1b9fa52269909c34cc"
+  },
+  "sample_representation": {
+    "video_packets": 562,
+    "decoded_real_pictures": 555,
+    "terminal_all_skip_packets": 7,
+    "terminal_input_positions": [
+      686,
+      687,
+      688,
+      689,
+      690,
+      691,
+      692
+    ],
+    "middle_omitted_duplicate_positions": 131,
+    "approved_presentation_grid_positions": 693,
+    "real_packets_and_source_audio_unchanged": true,
+    "no_following_prediction_picture_after_terminal_dummy": true,
+    "middle_dummy_insertion_rejected_due_native_rounding_state_uncertainty": true
+  },
+  "required_runtime_checks": [
+    "Record exact ISO017 hash and environment without changing active save disk",
+    "Ninja Challenge card2/frame179/5.973s and preceding/following motion; previous015 card3a corruption",
+    "All nine approved card onsets, clearances, holds and 3a/3b transition",
+    "Last spoken line audible in full and natural transition to character selection",
+    "Ordinary skip and re-entry without stale subtitles, damaged picture or audio"
+  ],
+  "not_authorized": [
+    "UI, xemu or configuration action without applicable fresh permission",
+    "HDD, EEPROM or save access/change",
+    "Deleting016, recreating absent015 or retired older ISOs",
+    "Release/distribution or changed Korean wording/timing"
+  ],
+  "native_comparison_baseline": {
+    "artifact": "build/poc_integrated_1014_016/KungFuChaos_Integrated1014_HUD64_BioNames9_Exit2_IntroSub_Dev_016.iso",
+    "sha256": "9a53b84d54257b8c881588e3e85dcf6080e0665edb0758e85daea743021e7abf",
+    "runtime": "USER_REPORTED_CORRUPTION"
+  },
+  "container_comparison": {
+    "all_compressed_media_objects_unchanged": 627,
+    "all_decoded_video_pictures_unchanged": 555,
+    "audio_objects_whole": 65,
+    "asf_packets": 209,
+    "explicit_padding_length_every_packet": true,
+    "stale_padding_losses_under_bounded_native_model": 0,
+    "source016_negative_control_losses": 8,
+    "simple_index_entries_preserved_and_remapped": 28,
+    "no_reencoding": true,
+    "native_callback_and_runtime_causality_remain_unproved": true
+  },
+  "past_output_015": {
+    "status": "OBSERVED_ABSENT_REASON_UNKNOWN",
+    "not_part_of_original15_retirements": true,
+    "do_not_recreate": true,
+    "full_source_reconstruction_and_actual016_comparison_required": true,
+    "not_permission_to_skip_other_missing_inputs": true
+  }
+}

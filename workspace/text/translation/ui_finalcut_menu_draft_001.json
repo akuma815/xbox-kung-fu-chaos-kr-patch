@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "draft_id": "ui-finalcut-menu-draft-001",
+  "purpose": "bounded_final_cut_options_save_and_delete_confirmation_wording",
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "context_package": "workspace/text/reports/ui_finalcut_menu_001/context.json",
+  "state": "in_progress_unapproved",
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "human_approval": "not_received",
+  "independent_review": "pending",
+  "candidate_decisions": [
+    {"decision_id": "candidate.feature.final_cut.001", "candidate": "파이널 컷", "scope": "Replay feature; extends the same unapproved candidate used in storage warnings", "state": "unapproved_candidate"},
+    {"decision_id": "candidate.final_cut.soundtrack_playlist_song.001", "candidate": "사운드트랙 / 사운드트랙 곡", "scope": "Separate replay playlist and song controls, not interchangeable", "state": "unapproved_candidate"},
+    {"decision_id": "candidate.final_cut.delete_permanence.001", "candidate": "완전히, 영원히 삭제", "scope": "Explicit source consequence in the affirmative delete subtitle; no deletion is performed", "state": "unapproved_candidate"}
+  ],
+  "entries": [
+    {"id": "global_en:IDS_FINALCUT_VOLUME_MUSIC", "draft_text": "음악 음량", "same_expression_as": "ui-settings-draft-001:global_en:IDS_SOUND_VOLUME_MUSIC"},
+    {"id": "global_en:IDS_FINALCUT_VOLUME_EFFECTS", "draft_text": "효과음 음량", "same_expression_as": "ui-settings-draft-001:global_en:IDS_SOUND_VOLUME_EFFECTS"},
+    {"id": "global_en:IDS_FINALCUT_VOLUME_CHAR", "draft_text": "캐릭터 목소리 음량", "same_expression_as": "ui-settings-draft-001:global_en:IDS_SOUND_VOLUME_CHAR"},
+    {"id": "global_en:IDS_FINALCUT_SUBTITLE_CHAR", "draft_text": "우렁찬 목소리? 가냘픈 목소리?", "same_expression_as": "ui-settings-draft-001:global_en:IDS_SOUND_SUBTITLE_CHAR"},
+    {"id": "global_en:IDS_FINALCUT_SUBTITLE_DIRECTOR", "draft_text": "감독의 속삭임? 아니면 고함?", "same_expression_as": "ui-settings-draft-001:global_en:IDS_SOUND_SUBTITLE_DIRECTOR"},
+    {"id": "global_en:IDS_FINALCUT_OPTION_STRACK", "draft_text": "사운드트랙", "same_expression_as": "ui-settings-draft-001:global_en:IDS_SOUND_OPTION_SOUNDTRACK", "decision_ids": ["candidate.final_cut.soundtrack_playlist_song.001"]},
+    {"id": "global_en:IDS_FINALCUT_SUBTITLE_STRACK", "draft_text": "배경 음악 재생 목록을 골라라!", "decision_ids": ["candidate.final_cut.soundtrack_playlist_song.001"], "questions": ["Playlist와 song이 별도 조절 항목이므로 재생 목록을 한 곡과 구별했다. 실제 목록 이름은 이 초안에 포함하지 않는다."]},
+    {"id": "global_en:IDS_FINALCUT_OPTION_TUNE", "draft_text": "사운드트랙 곡", "decision_ids": ["candidate.final_cut.soundtrack_playlist_song.001"]},
+    {"id": "global_en:IDS_FINALCUT_SUBTITLE_TUNE", "draft_text": "배경에 깔 음악 한 곡을 골라라!", "decision_ids": ["candidate.final_cut.soundtrack_playlist_song.001"]},
+    {"id": "global_en:IDS_FINALCUT_OPTIONS_TITLE", "draft_text": "파이널 컷", "decision_ids": ["candidate.feature.final_cut.001"]},
+    {"id": "global_en:IDS_FC_SAVE_TITLE", "draft_text": "파이널 컷 저장 완료", "decision_ids": ["candidate.feature.final_cut.001"], "questions": ["화면 제목 Saved의 완료 상태만 옮겼다. 실패 분기나 실제 저장 성공을 검증했다는 뜻은 아니다."]},
+    {"id": "global_en:IDS_SPECAIL_BUTTON_FIANL_CUT", "draft_text": "파이널 컷", "decision_ids": ["candidate.feature.final_cut.001"], "questions": ["원본 키의 SPECAIL/FIANL 철자는 수정하지 않는다. 복수형 Cuts는 한국어 메뉴의 집합 명칭으로 옮겼다."]},
+    {"id": "global_en:IDS_SPECIAL_SUBTITLE_FINAL_CUT", "draft_text": "네 형편없는 활약을 담은 편집실 영상을 감상해라!", "decision_ids": ["candidate.feature.final_cut.001"], "questions": ["원작의 플레이어를 놀리는 어조를 유지한 후보이며 별도 화자 신원은 단정하지 않는다. 편집실 영상이라는 영화 제작 비유의 자연스러움은 사람 검토가 필요하다."]},
+    {"id": "global_en:IDS_FINALCUT_TITLE", "draft_text": "파이널 컷", "decision_ids": ["candidate.feature.final_cut.001"]},
+    {"id": "global_en:IDS_CONFIRM_FC_DELETE_TITLE", "draft_text": "파이널 컷을 삭제할까?", "decision_ids": ["candidate.feature.final_cut.001", "candidate.final_cut.delete_permanence.001"]},
+    {"id": "global_en:IDS_CONFIRM_FC_DELETE_YES", "draft_text": "예", "decision_ids": ["candidate.final_cut.delete_permanence.001"]},
+    {"id": "global_en:IDS_CONFIRM_FC_DELETE_NO", "draft_text": "아니요", "decision_ids": ["candidate.final_cut.delete_permanence.001"]},
+    {"id": "global_en:IDS_CONFIRM_FC_DELETE_SUB_YES", "draft_text": "이 파이널 컷을 완전히, 영원히 삭제한다!", "decision_ids": ["candidate.feature.final_cut.001", "candidate.final_cut.delete_permanence.001"], "questions": ["Permanently와 Forever의 강조 및 이 파이널 컷이라는 대상을 유지했다. 실제 복원 가능성을 별도로 주장하지 않는다."]},
+    {"id": "global_en:IDS_CONFIRM_FC_DELETE_SUB_NO", "draft_text": "이 파이널 컷은 그대로 둔다", "decision_ids": ["candidate.feature.final_cut.001", "candidate.final_cut.delete_permanence.001"]},
+    {"id": "global_en:IDS_B_RESULTS_BUTTON_SAVE_FC", "draft_text": "파이널 컷 저장", "decision_ids": ["candidate.feature.final_cut.001"]},
+    {"id": "global_en:LOCK_FINALCUTS", "draft_text": "이미 저장했잖아, 바보야!", "questions": ["원문의 Dummy를 포함한 놀림을 유지했다. 인물의 말투로 확정하지 않는다. lock 속성의 실제 표시 분기는 별도 소비자 분석 대상으로 남긴다."]}
+  ],
+  "deferred": [
+    {"id": "global_en:IDS_FINALCUT_SUBTITLE_MUSIC", "reason": "Good Or Bad의 어색한 원문 해석은 기존 음향 묶음과 함께 검토한다."},
+    {"id": "global_en:IDS_FINALCUT_SUBTITLE_EFFECTS", "reason": "Good Or Bad의 어색한 원문 해석은 기존 음향 묶음과 함께 검토한다."},
+    {"id": "global_en:IDS_FINALCUT_VOLUME_DIRECTOR", "reason": "Shao Ting의 한국어 인명 표기는 미승인이다."}
+  ],
+  "limits": [
+    "Only 21 directly referenced, token-free entries are authored here; dynamic name/list/replay/empty-state strings are researched separately.",
+    "All terminology and prose remain unapproved. No draft was merged into the authoritative translation ledger or ISO.",
+    "Source bytes, IDs, record boundaries and original spelling are not changed.",
+    "FES links establish static context, not rendering reachability, layout capacity, storage success or deletion behavior.",
+    "No UI, save, deletion, playback or emulator action was performed."
+  ]
+}

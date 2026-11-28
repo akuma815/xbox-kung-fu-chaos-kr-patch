@@ -1,0 +1,5 @@
+import pathlib,json,hashlib
+O=pathlib.Path(r'G:\Downloads\Korean Traslate Project\Games\Kung Fu Chaos\work\nc_intro_gap_review_002')
+d={'status':'REVIEW','group':3,'preferred_korean':'주인공은 수수께끼의 닌자 일족과 싸우고, 수많은 이들이 한 폭의 그림처럼 고통스럽게 죽어 갈 거다!','source_verified':False,'English_verbatim':False,'finalwording':False,'buildselection':False,'original_English_ASR':[{'pcm_start':7.92,'pcm_end':10.62,'text':' The star will fight, mysterious clan of ninja.'},{'pcm_start':10.74,'pcm_end':12.9,'text':' Many will perish in picturesque agony.'}],'uncertainties':['clan/plan','ninja/ninjas','picturesque agony idiom','localized French cannot verify exact English wording'],'authorship':'Individually authored provisional Korean review candidate; no rule-based corpus transformation.'}
+(O/'review_candidate.json').write_text(json.dumps(d,ensure_ascii=False,indent=2),encoding='utf-8')
+(O/'artifact_hashes.json').write_text(json.dumps({p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in O.iterdir() if p.is_file() and p.name!='artifact_hashes.json'},indent=2),encoding='utf-8')

@@ -1,0 +1,45 @@
+# Offline isolated HDD cache exclusion
+
+Status: static checks passed; independent review required before runtime. Not launched. No claim of causal fix, game-language success, or release readiness.
+
+## Output
+- Standalone clone: xbox_hdd_cache_excluded.qcow2
+- Physical size: 1542979584 bytes; virtual size: 8589934592 bytes.
+- SHA256: 5d560c07ca2edcb6aa0614e7ffa51232ec425eccc0ec1f68d15e05552180ffbd
+- Original source: H:\xemu-win-release\xbox_hdd.qcow2
+- Source before/after SHA256: e618ea7b68f67959365c0087c62bddd051311f6c6014c4b8b6ca7736cb89e8cd
+- Source before/after size 1542979584 and mtime_ns 1794058638102235300.
+- Exact008 ISO before/after SHA256: 91c008b970035fc2cedeb505d505b02d273c0603aac2d3b4a5c46d52c8c70b56
+
+## Scope
+Only Partition4, guest offset 0x2EE80000, length 0x2EE00000. Its cached global_en.group, loader_en.group and front_end_en.group each match the complete immutable extracted original bytes and differ from independently resolved root files of the rehashed exact008 ISO. Thus all three qualify for exclusion. No common containers or ID markers changed.
+
+Three directory name-length bytes become E5; only their 167 FAT16 chain entries become 0000. There are 170 expected writes, covering 337 bytes, of which 324 differ. Directory records otherwise retain original bytes, and deleted file payload remains untouched. Active root entries 26 to23; allocated clusters 3195 to3028. No broad cache reset, filesystem formatting, mounting, runtime launch, settings/EEPROM change or previous-clone access occurred.
+
+## Format basis
+FATX research by the fatx-tools author explicitly describes file deletion as freeing the complete FAT chain and marking the directory name-length E5, leaving remaining entry and payload intact. Its layout specifies a4096-byte header followed by one aligned FAT, without a persistent free-space counter. This implementation changes no additional metadata. References checked2026-11-08:
+- https://aerosoul94.github.io/blog/2020/02/25/fatx-reading-and-recovery.html (FATX Structure; Deleting Files)
+- https://sourceforge.net/p/xbox-linux/mailman/xbox-linux-devel/thread/00A02311-B82D-11D6-ADE7-003065E1FB16@c64.org/ (original FATX driver author's E5/FF and free-cluster semantics)
+- https://www.qemu.org/docs/master/interop/qcow2.html (QCOW2v3 header, normal cluster mappings, refcount tables)
+
+Bounded profile: FATX16,16384-byte clusters, root1, flat ordinary-file directory, FFFF chain terminator. QCOW2v3,65536-byte clusters, no backing file, encryption, snapshots, dirty/corrupt/extended/external features, compatible or autoclear flags. Refcount order4. Unsupported profiles reject rather than guess.
+
+## Integrity proof
+A fresh full physical copy was created exclusively and its initial size/SHA matched original before any final writes. Every final write was planned from immutable source with exact prior bytes, target name, guest and physical coordinates. Physical clusters22 and23 are normal allocated nonzero clusters with copied flag and refcount1. All active L1/L2 guest mappings were scanned for physical aliases, and data mappings were disjoint from header/L1/L2/refcount metadata. No QCOW2 metadata changes were allowed.
+
+All root allocation metadata, including unnamed retained entries, was reconciled against every allocated FAT cluster before and after. No unrelated file content was opened. No cycles, crosslinks, orphan chains or allocation leaks remain. A complete chunkwise physical comparison accounts for every differing byte and proves every protected range, retained file byte, root marker, disk header and other partition unchanged. Restoring planned old bytes in memory reproduces original bytes and original SHA exactly. Replaying the deterministic plan in memory reproduces output bytes exactly, without extra full disk copies.
+
+Independent reread used the pre-existing QCOW2/FATX reader, not the new writer's reader. It confirms the three active names absent, while build.id, language.id, global_common.group and front_end_common.group retain exact logical bytes, hashes and directory/chain metadata. This is static verification, not an independent engineering review or runtime evidence.
+
+## Evidence and commands
+- write_plan.json: exact source pins, targets/chains, comparisons and170 writes.
+- initial_copy_identity.json: pre-mutation clone identity.
+- verification.json: full complement/inverse/replay checks, allocation reconciliation and after pins.
+- independent_verification.json: separate prior-parser result.
+- negative_controls.json and additional_negative_controls.json: stale pin/bytes, wrong partition/target, overlapping/protected writes, unallocated/zero/nonexclusive/compressed/reserved mappings, shared refcount and unsupported header profiles rejected with in-memory mutations only.
+- evidence_manifest.json: script/evidence hashes.
+- Read-only full verifier: python -B cache_exclusion.py verify
+- Independent read-only verifier: python -B independent_readonly_verify.py
+- plan/build modes are exclusive-create and refuse existing outputs. Do not rerun build against this folder.
+
+The source and ISO were rehashed stable. Prior runtime clones were not read or written. The clone must remain offline pending independent review. Any emulator run will make this exact output hash historical; preserve this artifact or use a separately authorized runtime copy.

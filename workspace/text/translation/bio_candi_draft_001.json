@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "draft_id": "bio-candi-draft-001",
+  "purpose": "complete_profile_prose_proposals_with_original_physical_row_links_not_reinsertion_input",
+  "source_baseline": "workspace/text/source/frontend_en_longtext_001.json",
+  "source_baseline_sha256": "d69e1fe98619208069358ccc2ac28f4526df8332c21780d7bade09e70d77478f",
+  "source_asset": "specialcasttextspa.inf",
+  "source_asset_sha256": "530e2978cb91fc01b5214675c1aae11fb592dfebdeec8bb3a5f822c60e129268",
+  "source_context": "work/analysis/character_bio_context_001.json",
+  "source_context_sha256": "a3904392a1a7c75bbdff4062e20a48e21538ecbd328edbc94a6fa4add58e6667",
+  "name_draft": "workspace/text/translation/character_names_draft_002.json",
+  "name_draft_sha256": "086a0d2027358fb0ff2b1b69e1fdb5f47db2e73059d01a4375574352f0489764",
+  "entries": [
+    {
+      "context_unit_id": "candi_bio_context_001/display_name",
+      "wording_id": "bio-candi-draft-001:display_name",
+      "original_row_ids": [
+        "front_end_en/specialcasttextspa.inf@000000d2"
+      ],
+      "source_raw_sha256": "da44a8216c8d01e53928543756cf6cced5c892eb44726f7053d0c04a488577db",
+      "draft_prose": "캔디 롤",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "candi_bio_context_001/age_label",
+      "wording_id": "bio-candi-draft-001:age_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextspa.inf@000000f6"
+      ],
+      "source_raw_sha256": "53a1fe8c4fcc694ef788cb65cb979da2ddb1126e3cb2307d8c36a87a79c0fbf1",
+      "draft_prose": "나이:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "candi_bio_context_001/age_value",
+      "wording_id": "bio-candi-draft-001:age_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextspa.inf@0000010a"
+      ],
+      "source_raw_sha256": "eb052406e1759be4ac2c65cdce35efff3a162f422b7182af3f3b03ff3673b223",
+      "draft_prose": "22세.",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "candi_bio_context_001/born_label",
+      "wording_id": "bio-candi-draft-001:born_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextspa.inf@00000120"
+      ],
+      "source_raw_sha256": "0b7d7eeee74580766311d9a3f826037085d958da34394d03899d678a0414147f",
+      "draft_prose": "출생:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "candi_bio_context_001/born_value",
+      "wording_id": "bio-candi-draft-001:born_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextspa.inf@00000136"
+      ],
+      "source_raw_sha256": "1000ad3eba189a5c412f5ac39785c7a24c1711b1958086b67f688736eea074db",
+      "draft_prose": "토끼띠.",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "candi_bio_context_001/sign_label",
+      "wording_id": "bio-candi-draft-001:sign_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextspa.inf@0000016c"
+      ],
+      "source_raw_sha256": "ca553a3d63a780fdd9526596cc50c2591574c06a0ab4fa8254e7304b3df1c874",
+      "draft_prose": "별자리:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "candi_bio_context_001/sign_value",
+      "wording_id": "bio-candi-draft-001:sign_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextspa.inf@00000182"
+      ],
+      "source_raw_sha256": "274b106cdf6679d3242a201f5de8a1f918fd92c779c29bd35e9cddd51af03357",
+      "draft_prose": "물병자리.",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "candi_bio_context_001/hobbies_label",
+      "wording_id": "bio-candi-draft-001:hobbies_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextspa.inf@000001a4"
+      ],
+      "source_raw_sha256": "315a0388506eeeb5d4993f7042e8f63db4dc39aeba382d384dfead28019a4b5d",
+      "draft_prose": "취미:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "candi_bio_context_001/hobbies_value",
+      "wording_id": "bio-candi-draft-001:hobbies_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextspa.inf@000001c0",
+        "front_end_en/specialcasttextspa.inf@00000200"
+      ],
+      "source_raw_sha256": "09f49164f2b4864b58d58588a4abd90b803df34e44bce1c1a390091c241040d5",
+      "draft_prose": "롤러스케이트 데이트, 친목 다지기, 요요 놀이.",
+      "questions": [
+        "Roller-dating은 롤러스케이트 데이트, schmoozing은 친목 다지기로 옮긴 후보다. 사교·수다·아첨의 어감 차이는 검토 대상이다."
+      ],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "candi_bio_context_001/possession_label",
+      "wording_id": "bio-candi-draft-001:possession_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextspa.inf@0000021c"
+      ],
+      "source_raw_sha256": "e801f7707dad968953b3ab60d543bea14168978a0fb4aa18dd3ff1cc17c6e746",
+      "draft_prose": "세상에서 가장 소중한 소유물:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "candi_bio_context_001/possession_value",
+      "wording_id": "bio-candi-draft-001:possession_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextspa.inf@0000026a",
+        "front_end_en/specialcasttextspa.inf@000002ba"
+      ],
+      "source_raw_sha256": "f4f6ecbfca175220bc62eb0c3b84510186ae84e8c9c9789cac26af3b9a641d8c",
+      "draft_prose": "요요, 롤러스케이트, 작은 검은 수첩.",
+      "questions": [
+        "Little black book의 관용적 연락처 의미는 가능하지만 내용이 명시되지 않아 작은 검은 수첩으로 두었다. 뜻풀이 후보는 별도 검토한다."
+      ],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "candi_bio_context_001/film_history_label",
+      "wording_id": "bio-candi-draft-001:film_history_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextspa.inf@000002cc"
+      ],
+      "source_raw_sha256": "644d075b0461fe843d57515ead7a4cb6ffe95956dc81cda7474b9480c9c451e2",
+      "draft_prose": "출연 영화:",
+      "questions": [
+        "후속 문단에는 영화뿐 아니라 운동·자기계발 비디오 출연도 있다. 원문 Film History 범위와 라벨의 자연스러움을 함께 검토한다."
+      ],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "candi_bio_context_001/film_history_value",
+      "wording_id": "bio-candi-draft-001:film_history_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextspa.inf@000002f2",
+        "front_end_en/specialcasttextspa.inf@0000033c",
+        "front_end_en/specialcasttextspa.inf@0000037e",
+        "front_end_en/specialcasttextspa.inf@000003be",
+        "front_end_en/specialcasttextspa.inf@00000400",
+        "front_end_en/specialcasttextspa.inf@00000442",
+        "front_end_en/specialcasttextspa.inf@00000486",
+        "front_end_en/specialcasttextspa.inf@000004ce",
+        "front_end_en/specialcasttextspa.inf@00000504",
+        "front_end_en/specialcasttextspa.inf@0000053c",
+        "front_end_en/specialcasttextspa.inf@0000057c",
+        "front_end_en/specialcasttextspa.inf@000005be",
+        "front_end_en/specialcasttextspa.inf@000005fe",
+        "front_end_en/specialcasttextspa.inf@00000640",
+        "front_end_en/specialcasttextspa.inf@00000680",
+        "front_end_en/specialcasttextspa.inf@000006c2",
+        "front_end_en/specialcasttextspa.inf@00000702",
+        "front_end_en/specialcasttextspa.inf@00000746",
+        "front_end_en/specialcasttextspa.inf@00000782"
+      ],
+      "source_raw_sha256": "c949991248fb5df0e375ff10de0eef5278db978abd1c2bb3694490d4aca5f735",
+      "draft_prose": "캔디는 불과 다섯 살 때 \"꼬마 태미와 마법의 버섯\"에 주연으로 출연하며 배우 생활을 시작했다. 이 영화에서 태미(캔디)는 동네 히피의 정원에 우연히 발을 들인다. 최신 장편영화 \"여대생 사교클럽 도살장\"에서는 언제나 축축함을 유지하는 영문 모를 힘을 지닌 귀신 들린 티셔츠를 입은 룸메이트들이 귀신에 들린다. 이 작품은 제작 과정이 난항을 겪었고, 끝내 개봉되지 않았다. 캔디는 운동 및 자기계발 비디오에도 여러 편 출연했는데, 크게 성공한 \"성질머리 피트니스: 분노 조절과 탄탄한 복근\"도 그중 하나다.",
+      "questions": [
+        "다섯 살은 배우 생활을 시작한 나이이며 현재 나이는22세다. 태미는 캔디의 배역이다.",
+        "마법의 버섯·히피 정원이라는 암시는 보존하되 섭취·중독·약물 사용을 새로 진술하지 않았다.",
+        "티셔츠를 입어 귀신에 들리는 룸메이트들은 영화 속 인물이며 배우의 실제 사건이 아니다. 영원히 축축한 힘과 미개봉 사실을 유지했다.",
+        "Hissyfitness의 hissy fit/fitness 결합을 성질머리 피트니스로 살린 의역 후보다. 공식 제목이 아니며 사람 검토가 필요하다.",
+        "캔디가 비디오에 출연했다는 원문을 지켰으며 감독 또는 제작자로 바꾸지 않았다."
+      ],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    }
+  ],
+  "logical_units": 13,
+  "source_physical_rows": 49,
+  "physical_rows_selected_for_product_build": 0,
+  "source_reflow_performed": false,
+  "source_controls_preserved_in_context": true,
+  "prose_contains_runtime_controls": false,
+  "consumer_followup": "work/analysis/character_bio_consumer_001.json",
+  "independent_review": "pending",
+  "human_approval": false,
+  "distribution_eligible": false,
+  "runtime_verified": false,
+  "selected_for_build": false,
+  "known_gates": [
+    "Raw original declarations, style controls, blank rows and exact CRLF are untouched.",
+    "Logical reading groups are not adopted runtime rows.",
+    "A separate renderer-aware target layout is required before insertion; no automatic wrapping assumed.",
+    "Film names, wordplay, narrator register and new role names are unapproved."
+  ]
+}

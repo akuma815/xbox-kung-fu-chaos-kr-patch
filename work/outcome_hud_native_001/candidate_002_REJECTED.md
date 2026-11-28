@@ -1,0 +1,1 @@
+Superseded: nearest positive selector preserved support but unnecessarily raised two fringe alpha errors to 71/119. Candidate_003 refits alpha endpoints under the nonzero-support constraint, avoiding that tradeoff. Do not merge candidate_002.

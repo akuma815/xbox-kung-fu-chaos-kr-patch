@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "draft_id": "level-kungfu-studio-survival-instructions-draft-001",
+  "purpose": "serialize_exact_authored_level_instructions",
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "context_package": "workspace/text/reports/level_kungfu_studio_survival_instructions_001/context.json",
+  "authored_path": "workspace/text/translation/level_kungfu_studio_survival_instructions_authored_002.json",
+  "authored_sha256": "8afcf6e1cc4add2d964228d4191f9bca17142d709c575f98390ab61dcded9bcf",
+  "entries": [
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_KUNGFU_MF",
+      "draft_text": "강변의 대난투다! 뭐든 던져라!\\n닫히는 차양을 달려 올라가라! 정크선 위에서 싸워라!\\n부두에서 주먹으로 승부를 내라!"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_KUNGFU_DS",
+      "draft_text": "회전하는 장대를 뛰어넘어라!\\n장대를 때려 회전 방향을 바꿔라!\\n점프로 뛰어넘고 스핀 어택으로 장대를 쳐라!"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_KUNGFU_CS",
+      "draft_text": "창문에서 스턴트맨들이 떨어진다! 구해라!\\n창문에서 큰 물건들도 떨어진다! 피해라!\\n\\n스턴트맨 40명을 튕겨 구하면 별 3개!\\n스턴트맨 65명을 튕겨 구하면 별 5개!\\n\\n\\j를 눌러 좌우로 빠르게 뛰어다녀라!"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_WAREHOUSE_MF",
+      "draft_text": "너를 질투하는 동료 배우들이 너를 제치고\\n주연 자리를 빼앗으려 한다!\\n모든 실력을 발휘해 한 번에 둘씩 상대해라!\\n\\n별 4개를 받아야 통과한다.\\n"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_WAREHOUSE_DS",
+      "draft_text": "촬영은 끝났지만 싸움은 이제 시작이다!\\n카메라 밖 철창 대결에서 동료 배우들과 싸워라!\\n네가 최고의 스타라는 걸 보여 줘라!"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_KUNGFU_MF",
+      "draft_text": "강변의 대난투다! 뭐든 던져라!\\n닫히는 차양을 달려 올라가라! 정크선 위에서 싸워라!\\n부두에서 주먹으로 승부를 내라!\\n\\n이 스테이지의 통과 조건:\\n닌자들을 물리쳐 별 3개 이상을 받아라!!\\n보스 쉬탄 사우어를 물리쳐라!!\\n쉬탄을 물리치지 못하면 별 2개를 잃는다!\\n\\n힌트: 목숨은 5개지만 황금 보상을\\n모으면 목숨을 더 얻을 수 있다!"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_KUNGFU_DS",
+      "draft_text": "회전하는 장대를 뛰어넘어라!\\n장대를 때려 회전 방향을 바꿔라!\\n\\n\\j를 눌러 뛰어넘어라!\\n\\s를 눌러 장대를 반대쪽으로 쳐내라!\\n\\n힌트: 본편 스테이지에서 적에게 둘러싸이면\\n스핀 어택 \\s로 싸울 공간을 확보해라!"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_WAREHOUSE_MF",
+      "draft_text": "너를 질투하는 동료 배우들이 너를 제치고\\n주연 자리를 빼앗으려 한다!\\n모든 실력을 발휘해 한 번에 둘씩 상대해라!\\n\\n이 스테이지의 통과 조건:\\n별 4개 이상을 받아라!\\n\\n힌트: 별 5개 평가를 원한다면\\n동료 배우에게 필살기를 써서 두 배 점수를 받아라!\\n"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_WAREHOUSE_DS",
+      "draft_text": "샤오 팅이 네 연기에 불만을 품었다!\\n너를 죽이고 네 배역을 직접 연기하려 한다!\\n그가 벌인 싸움에서 이겨 영화를 구해라!\\n\\n별 5개를 받아 닌자 챌린지를 완료해라!"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_SURVIVAL1",
+      "draft_text": "연기는 별 1개부터 5개까지 평가받는다!\\n닌자를 많이 죽여 더 좋은 평가를 받아라!!\\n\\n별 3개 이상을 받아야 통과한다!!!\\n\\n힌트: 기본 동작은 다음과 같다.\\n\\b - 방어\\n\\a - 공격\\n\\j - 점프\\n\\g - 넘어뜨리기/집기/던지기"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_SURVIVAL2",
+      "draft_text": "제한 시간이 다 되기 전에\\n최대한 많은 닌자를 죽여라!\\n\\n별 3개 이상을 받아야 통과한다!\\n\\n힌트: 강한 적에게는 방어 \\b와\\n반격 \\f를 쓰는 걸 잊지 마라!"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_SURVIVAL3",
+      "draft_text": "제한 시간이 다 되기 전에\\n최대한 많은 닌자를 죽여라!\\n\\n별 3개 이상을 받아야 통과한다!\\n\\n힌트: 적이 강할수록 물리쳤을 때\\n더 많은 점수를 받는다!"
+    }
+  ],
+  "state": "in_progress_unapproved",
+  "human_approval": "not_received",
+  "independent_review": "pending",
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "runtime_verified": false
+}

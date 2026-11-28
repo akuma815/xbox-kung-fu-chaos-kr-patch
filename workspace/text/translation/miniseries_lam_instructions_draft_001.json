@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "draft_id": "miniseries-lam-instructions-draft-001",
+  "purpose": "three_complete_instruction_and_lock_pairs",
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "context_package": "workspace/text/reports/miniseries_lam_instructions_001/context.json",
+  "entries": [
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_LAM_1",
+      "draft_text": "동네 술집에서 길고도 기나긴 하루를 보낸 뒤,\\n주민들과 소들 사이에 싸움이 벌어졌다!\\n걷기도, 앞을 보기도 힘든데,\\n너는 술친구들을 구하기로 했다!\\n\\n눈앞이 흐릿하다!\\n소를 피해서 주민 20명을 구해라!\\n\\j로 점프해 더 빨리 건너가라!"
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_LAM_1",
+      "draft_text": "어느 주정뱅이의 전설에서 별 5개를 받으면 해제"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_LAM_2",
+      "draft_text": "도시 생활에 지친 너는 조용하고 평화로운\\n빙산을 찾아 단식하며 명상에 잠긴다.\\n그런데 갑자기 사악한 얼음 닌자들이 쳐들어온다!\\n\\n\\a로 단단한 얼음벽을 부숴라!\\n60초 안에 모든 닌자를 빙산 밖으로 떨어뜨려라!\\n목숨은 5개다!\\n"
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_LAM_2",
+      "draft_text": "작은 빙산의 큰 소동에서 별 5개를 받으면 해제"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_LAM_3",
+      "draft_text": "산꼭대기라면 평화롭고 고요하겠지!\\n너는 신성한 산에 오르지만\\n웅크린 사무라이가 결투를 청한다!!\\n공기 속의 무언가가 너희 둘에게\\n엄청난 힘을 불어넣는다!\\n\\n목숨은 각각 10개다!\\n모든 KO가 초강력이다!!"
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_LAM_3",
+      "draft_text": "물소용돌이에서 별 5개를 받으면 해제"
+    }
+  ],
+  "state": "in_progress_unapproved",
+  "human_approval": "not_received",
+  "independent_review": "pending",
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "runtime_verified": false
+}

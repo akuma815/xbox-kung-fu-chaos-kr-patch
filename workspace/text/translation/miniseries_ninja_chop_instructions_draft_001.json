@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "draft_id": "miniseries-ninja-chop-instructions-draft-001",
+  "purpose": "explicit_complete_instruction_and_lock_pairs",
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "context_package": "workspace/text/reports/miniseries_ninja_chop_instructions_001/context.json",
+  "authored_path": "workspace/text/translation/miniseries_ninja_chop_instructions_authored_003.json",
+  "authored_sha256": "3fe72dcfcf8fb545841adc43dba7c0a61f6bf422e1a1837a4979e9751238bfd0",
+  "selected_groups": [
+    "NINJA_1",
+    "NINJA_2",
+    "NINJA_3",
+    "CHOP_1",
+    "CHOP_2",
+    "CHOP_3"
+  ],
+  "entries": [
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_NINJA_1",
+      "draft_text": "너는 가끔 밤이면 끔찍한 악몽을 꾼다!\\n이번엔 그림자 무리가 너를 덮친다!\\n두려움을 이겨 내고 그림자들을 물리쳐야만\\n잠에서 깨어날 수 있다! 실패하면\\n영영 깨어나지 못할지도 모른다!\\n\\n한 대만 맞혀도 그림자를 떨어뜨릴 수 있다!\\n별 5개를 90초 안에 받아라!\\n목숨은 5개다!"
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_NINJA_1",
+      "draft_text": "공주를 잡아라에서 별 5개를 받으면 해제"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_NINJA_2",
+      "draft_text": "너는 달에 도착한다. 뭐, 달 비슷한 곳에.\\n그런데 달 닌자들이 덮친다!\\n어째 생긴 건 평범한 닌자들과\\n똑같다!\\n\\n목숨은 5개다!\\n달 닌자들을 물리친 다음\\n두목인 루시를 물리쳐라!\\n여긴 중력이 훨씬 약하니 맞지 마라!"
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_NINJA_2",
+      "draft_text": "뇌를 훔치는 자의 침공에서 별 5개를 받으면 해제"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_NINJA_3",
+      "draft_text": "동네 술집에 돌아온 너는 멋진 여자를 발견한다.\\n\"안녕.\" 네가 말한다. \"난 닌자야.\"\\n\"혹시 네가 우리 가족을 죽였나 봐!\" 여자가 외친다!\\n\"그럼 나도 아마 널 죽여야겠다!\"\\n너희 둘은 너무 화가 나서\\n필살기가 아니면 어느 쪽도 멈출 수 없다!\\n\\n필살기를 쓰려면 다섯 번 조롱해야 한다!\\n필살기로 먼저 상대를 죽이는 쪽이 이긴다!"
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_NINJA_3",
+      "draft_text": "소수의 훌륭한 스턴트맨들에서 별 5개를 받으면 해제"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_CHOP_1",
+      "draft_text": "새로 발견된 옛 기록 영상이\\n로즈웰 UFO 추락 사건의 수수께끼를 풀어 준다!\\n추락 현장에 나타난 정체불명의 남자는\\n민망한 신체 검사를 당한 뒤 격분해서\\n외계인 5명을 쫓아다닌다!\\n\\n외계인 5명을 모두 60초 안에 \\g로 잡아라!\\n그리고 바구니 안으로 던져 넣어라!\\n옛 기록 영상은 아주 빠르게 재생된다!"
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_CHOP_1",
+      "draft_text": "복수의 날에서 별 5개를 받으면 해제"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_CHOP_2",
+      "draft_text": "피를 반쯤 나눈 형제가 버려진 무덤을\\n발견했다며 연락해 왔다! 함께 찾아가 보니\\n안에는 도굴꾼 둘이 있다!\\n혼쭐을 내 주고 금을 되찾아라!\\n\\n무덤 안 연기로 체력 막대가 계속 가득 찬다!\\n무덤이 봉인되기까지 남은 시간은 3분이다!\\n누가 들을지 모르니 조롱할 수 없다!\\n입 함정이나 항아리로 적을 8번 쓰러뜨려라!"
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_CHOP_2",
+      "draft_text": "타이타닉에서 별 5개를 받으면 해제"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_CHOP_3",
+      "draft_text": "도시에서 정직한 일자리를 찾던 너는\\n목숨을 건 목각인형 대결을 청하는\\n두 자매를 만난다!\\n둘이 하나를 상대하는 건 불공평하다 싶어\\n너는 몰래 칼에 독을 바른다!\\n쉬탄과 그 자매보다\\n목각인형을 더 많이 부숴라!\\n넘어뜨리기 \\g로 단번에 죽일 수 있다!"
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_CHOP_3",
+      "draft_text": "분노의 물고기에서 별 5개를 받으면 해제"
+    }
+  ],
+  "state": "in_progress_unapproved",
+  "human_approval": "not_received",
+  "independent_review": "pending",
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "runtime_verified": false
+}

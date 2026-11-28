@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "draft_id": "level-titles-draft-001",
+  "purpose": "23_provisional_paired_display_titles",
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "context_package": "workspace/text/reports/level_titles_001/context.json",
+  "entries": [
+    {
+      "id": "global_en:IDS_TITANIC_MAIN_TITLE",
+      "draft_text": "타이타닉"
+    },
+    {
+      "id": "global_en:TIT_TITANIC_MAIN_TITLE",
+      "draft_text": "타이타닉"
+    },
+    {
+      "id": "global_en:IDS_TITANIC_CLOSING_TITLE",
+      "draft_text": "운명의 물개"
+    },
+    {
+      "id": "global_en:TIT_TITANIC_CLOSING_TITLE",
+      "draft_text": "운명의 물개"
+    },
+    {
+      "id": "global_en:IDS_TITANIC_DELETED_TITLE",
+      "draft_text": "작은 빙산의\\n큰 소동"
+    },
+    {
+      "id": "global_en:TIT_TITANIC_DELETED_TITLE",
+      "draft_text": "작은 빙산의 큰 소동"
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_MAIN_TITLE",
+      "draft_text": "공룡의 습격"
+    },
+    {
+      "id": "global_en:TIT_DINOSAUR_MAIN_TITLE",
+      "draft_text": "공룡의 습격"
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_CLOSING_TITLE",
+      "draft_text": "기어오르는 물고기,\\n떨어지는 거북이"
+    },
+    {
+      "id": "global_en:TIT_DINOSAUR_CLOSING_TITLE",
+      "draft_text": "기어오르는 물고기, 떨어지는 거북이"
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_DELETED_TITLE",
+      "draft_text": "분노의 물고기"
+    },
+    {
+      "id": "global_en:TIT_DINOSAUR_DELETED_TITLE",
+      "draft_text": "분노의 물고기"
+    },
+    {
+      "id": "global_en:IDS_SCIFI_MAIN_TITLE",
+      "draft_text": "복수의 날"
+    },
+    {
+      "id": "global_en:TIT_SCIFI_MAIN_TITLE",
+      "draft_text": "복수의 날"
+    },
+    {
+      "id": "global_en:IDS_SCIFI_CLOSING_TITLE",
+      "draft_text": "<0.9>뇌를\\n훔치는 자의\\n침공"
+    },
+    {
+      "id": "global_en:TIT_SCIFI_CLOSING_TITLE",
+      "draft_text": "뇌를 훔치는 자의 침공"
+    },
+    {
+      "id": "global_en:IDS_SCIFI_DELETED_TITLE",
+      "draft_text": "<0.9>최악의\\n근접\\n조우"
+    },
+    {
+      "id": "global_en:TIT_SCIFI_DELETED_TITLE",
+      "draft_text": "최악의 근접 조우"
+    },
+    {
+      "id": "global_en:IDS_ADVENTURE_MAIN_TITLE",
+      "draft_text": "안개 짙은\\n밤의 결투"
+    },
+    {
+      "id": "global_en:TIT_ADVENTURE_MAIN_TITLE",
+      "draft_text": "안개 짙은 밤의 결투"
+    },
+    {
+      "id": "global_en:IDS_ADVENTURE_CLOSING_TITLE",
+      "draft_text": "도굴꾼"
+    },
+    {
+      "id": "global_en:TIT_ADVENTURE_CLOSING_TITLE",
+      "draft_text": "도굴꾼"
+    },
+    {
+      "id": "global_en:IDS_ADVENTURE_DELETED_TITLE",
+      "draft_text": "죽도록 튀겨라"
+    },
+    {
+      "id": "global_en:TIT_ADVENTURE_DELETED_TITLE",
+      "draft_text": "죽도록 튀겨라"
+    },
+    {
+      "id": "global_en:IDS_FOREST_MAIN_TITLE",
+      "draft_text": "<0.9>좋은 것과 나쁜 것,\\n그리고\\n못생긴 공주"
+    },
+    {
+      "id": "global_en:TIT_FOREST_MAIN_TITLE",
+      "draft_text": "좋은 것과 나쁜 것, 그리고 못생긴 공주"
+    },
+    {
+      "id": "global_en:IDS_FOREST_CLOSING_TITLE",
+      "draft_text": "공주를\\n잡아라"
+    },
+    {
+      "id": "global_en:TIT_FOREST_CLOSING_TITLE",
+      "draft_text": "공주를 잡아라"
+    },
+    {
+      "id": "global_en:IDS_FOREST_DELETED_TITLE",
+      "draft_text": "<0.9>장대 넷과\\n공주\\n하나"
+    },
+    {
+      "id": "global_en:TIT_FOREST_DELETED_TITLE",
+      "draft_text": "장대 넷과 공주 하나"
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_MAIN_TITLE",
+      "draft_text": "<0.9>어느\\n주정뱅이의\\n전설"
+    },
+    {
+      "id": "global_en:TIT_KUNGFU_MAIN_TITLE",
+      "draft_text": "어느 주정뱅이의 전설"
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_CLOSING_TITLE",
+      "draft_text": "소수의 훌륭한\\n스턴트맨들"
+    },
+    {
+      "id": "global_en:TIT_KUNGFU_CLOSING_TITLE",
+      "draft_text": "소수의 훌륭한 스턴트맨들"
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_DELETED_TITLE",
+      "draft_text": "물소용돌이"
+    },
+    {
+      "id": "global_en:TIT_KUNGFU_DELETED_TITLE",
+      "draft_text": "물소용돌이"
+    },
+    {
+      "id": "global_en:IDS_WAREHOUSE_MAIN_TITLE",
+      "draft_text": "누구나\\n평론가"
+    },
+    {
+      "id": "global_en:TIT_WAREHOUSE_MAIN_TITLE",
+      "draft_text": "누구나 평론가"
+    },
+    {
+      "id": "global_en:IDS_WAREHOUSE_DELETED_TITLE",
+      "draft_text": "샤오 팅의\\n대단원"
+    },
+    {
+      "id": "global_en:TIT_WAREHOUSE_DELETED_TITLE",
+      "draft_text": "샤오 팅의 대단원"
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_1_TITLE",
+      "draft_text": "촬영장\\n대소동!"
+    },
+    {
+      "id": "global_en:TIT_NC_SURVIVAL_1_TITLE",
+      "draft_text": "촬영장 대소동!"
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_2_TITLE",
+      "draft_text": "<0.9>조명!\\n카메라!\\n공격!"
+    },
+    {
+      "id": "global_en:TIT_NC_SURVIVAL_2_TITLE",
+      "draft_text": "조명! 카메라! 공격!"
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_3_TITLE",
+      "draft_text": "촬영 막후의\\n난투극"
+    },
+    {
+      "id": "global_en:TIT_NC_SURVIVAL_3_TITLE",
+      "draft_text": "촬영 막후의 난투극"
+    }
+  ],
+  "state": "in_progress_unapproved",
+  "human_approval": "not_received",
+  "independent_review": "pending",
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "runtime_verified": false
+}

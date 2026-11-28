@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "draft_id": "training-combo-length-candidate-002",
+  "purpose": "single_manual_informed_unit_clarification_not_bulk_rewrite",
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "context_package": "workspace/text/reports/training_combo_length_002/context.json",
+  "entries": [
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB14",
+      "draft_text": "콤보는 첫 공격 포함 최대 네 동작이다!",
+      "supersedes_unapproved_wording_id": "training-wood2-draft-001:global_en:IDS_TRAIN_WOOD2_SUB14",
+      "protected_quantity": {
+        "source_expression": "Four",
+        "draft_expression": "네 동작",
+        "value": 4,
+        "interpretation": "four total ordered moves including opener, not four successful hits or four extra moves"
+      },
+      "questions": [
+        "매뉴얼 인쇄26쪽의 4연타 콤보는 시작 동작 포함 네 묶음이다. X+A 동시 누름은 한 묶음으로 세므로 물리 버튼 누름 네 번이라고 쓰지 않았다.",
+        "원문 Maximum Four의 수량을 번역한 것이며 매뉴얼만으로 이 XBE의 전체 콤보 최대치를 실행 검증했다고 주장하지 않는다.",
+        "첫 공격을 포함한다는 명확화는 매뉴얼 근거를 따른 새 의미 선택 후보다. 사람 승인과 실제 표시 검증은 별도다."
+      ]
+    }
+  ],
+  "state": "in_progress_unapproved",
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "human_approval": "not_received",
+  "independent_review": "pending",
+  "explicit_supersession_for_future_draft_catalog": [
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB14",
+      "prior_wording_id": "training-wood2-draft-001:global_en:IDS_TRAIN_WOOD2_SUB14",
+      "new_wording_id": "training-combo-length-candidate-002:global_en:IDS_TRAIN_WOOD2_SUB14",
+      "prior_draft_path": "workspace/text/translation/training_wood2_draft_001.json",
+      "prior_draft_sha256": "c960bda8ac1ee50cd892c85990d1a538bdc6f944dc0f5fdc238a46cfa83a138f"
+    }
+  ]
+}

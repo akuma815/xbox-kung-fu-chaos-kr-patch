@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "authored_by": "parent_localization_worker",
+  "purpose": "Four individually written working proposals for the volume-subtitle joke. Not an automatic transformation, resolved human voice decision, or selected game input.",
+  "context": "work/settings_control_context_001/context.json",
+  "context_sha256": "704ac3683691987f846d68d4c3db7edc18be1ef4e2f092fba122469e47789b11",
+  "human_approval": false,
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "context_question_still_requires_human_voice_review": true,
+  "notes": [
+    "Read the full soundoptions.fes and finalcutoptions.fes functional screens, all EN/FR/DE source values, existing neighboring wording and semantic finding sound_good_or_bad. These are MusicVolume/SoundEffectsVolume and ReplayMusicVolume/ReplaySoundEffectsVolume captions, not sound-quality switches.",
+    "The proposed interpretation keeps the English good-or-bad and loudly joke, supported by French Bonne ou mauvaise, musique à fond / Bons ou mauvais, effets sonores à fond. It does not invent a good/bad selector, a mute state, or an instruction to leave actual volume permanently at maximum.",
+    "The terse playful Korean is an explicit author proposal. French is supporting evidence, not permission to normalize English source controls or a proof of one mandatory voice. Final human wording and source ellipsis interpretation remain review decisions.",
+    "Each Final Cut duplicate was read and individually written. Its wording matches the ordinary volume caption because this exact repeated joke and role are supported by the complete source context, not a global search-and-replace rule.",
+    "The confirmed route is subtitle style3 SIMPLE at0.8. Actual glyph metrics, full-screen layout and runtime rendering require separate verification. These proposals do not alter catalog015, previous packages, original INF, canonical ledger or any game build."
+  ],
+  "entries": [
+    {"id": "global_en:IDS_SOUND_SUBTITLE_MUSIC", "draft_text": "좋든 나쁘든 음악은 크게"},
+    {"id": "global_en:IDS_SOUND_SUBTITLE_EFFECTS", "draft_text": "좋든 나쁘든 효과음은 크게"},
+    {"id": "global_en:IDS_FINALCUT_SUBTITLE_MUSIC", "draft_text": "좋든 나쁘든 음악은 크게"},
+    {"id": "global_en:IDS_FINALCUT_SUBTITLE_EFFECTS", "draft_text": "좋든 나쁘든 효과음은 크게"}
+  ]
+}

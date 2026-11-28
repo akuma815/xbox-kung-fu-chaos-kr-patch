@@ -1,0 +1,663 @@
+{
+  "schema_version": 1,
+  "approval_id": "NCINTRO-USER-APPROVAL-001",
+  "created_utc": "2026-11-08T10:23:04.769843+00:00",
+  "scope": "Only first non-title nc_intro_en, exact eight Korean source groups and nine display cards in the approved MP4 version2. No other subtitles, 1014-string corpus, endings or title movie approval.",
+  "approval_evidence": {
+    "approval_message_id": "Sentinel_798d7d0bfb6c8191a38a1c364b12e83f",
+    "verbatim_user_quote": "이걸로 확정할께",
+    "prior_semantic_quotes": [
+      "영화 제작을 선언하는 장면이 더 맞는거 같다. 3번은 어차피 한글로 했을 때 단수 복수는 의미가 없지 않아? 8번은 불을 켜라는게 맞아",
+      "clan이 맞는거 같다"
+    ],
+    "clan_message_id": "Sentinel_ef37fad939b08191bf06acf9b7146475",
+    "artifact_resolution": "Parent explicitly identifies this reply as approval of the complete Library MP4 version2 pinned below.",
+    "source": "Trusted parent-supplied user transcript and artifact binding"
+  },
+  "approved_rendering": {
+    "path": "work/nc_intro_complete_preview_003/nc_intro_complete_review.mp4",
+    "bytes": 5896716,
+    "sha256": "f9b1c2d449a497ed36b0ac4b52ef7ab91501ab246465297c98f495e13d4504bd",
+    "library_version": 2,
+    "library_file_id": "libfile_fde3_f-b362e1489a908191af6081d7d07b56e9_e1904f4550408191bf522d7d372537a9",
+    "file_id": "file_0000000094b881f5833ce75ed719d56f",
+    "library_binding_verified_by": "Parent-provided delivery identity; local bytes independently hash-verified here",
+    "final_korean_wording_approved": true,
+    "reviewed_timing_approved": true,
+    "reviewed_presentation_approved": true,
+    "font_preference_scope": "This exact rendering only; not a lasting font-size preference for other videos."
+  },
+  "frozen_inputs": {
+    "draft": {
+      "path": "work/nc_intro_complete_review_draft_002/complete_eight_group_draft.json",
+      "bytes": 61526,
+      "sha256": "f4dce6d7c980773626d20139cd4008516b6c94483ef2f901b96506c9da182263"
+    },
+    "cards": {
+      "path": "work/nc_intro_complete_review_draft_002/nine_card_rendering_manifest.json",
+      "bytes": 13560,
+      "sha256": "40d17f3ac6a0e1eaf00cf9cef266e292ccea2f6435829c98e766b21f3c8420c0"
+    },
+    "approved_mp4": {
+      "path": "work/nc_intro_complete_preview_003/nc_intro_complete_review.mp4",
+      "bytes": 5896716,
+      "sha256": "f9b1c2d449a497ed36b0ac4b52ef7ab91501ab246465297c98f495e13d4504bd"
+    },
+    "payload_wmv": {
+      "path": "work/nc_intro_complete_wmv_diagnostic_002/nine_card_q2.wmv",
+      "bytes": 12248429,
+      "sha256": "0f33ed6c4d44a794e13cf6d83c3f217c6b950ee5fd85b3aec91dfbfaed400b39"
+    },
+    "audit": {
+      "path": "work/nc_intro_complete_independent_verify_001/media_independent_audit.json",
+      "bytes": 841887,
+      "sha256": "c7f9d971e397491a12714bd5b541b533bc5e6d174ec650377ffb29b3d8e4c3d6"
+    },
+    "mp4_plan": {
+      "path": "work/nc_intro_complete_preview_003/render_plan.json",
+      "bytes": 160996,
+      "sha256": "cedc2b8bc50efbaf52105bf228dc9c469d332bbdd2ee0ba03927e6e7688ccb03"
+    },
+    "wmv_plan": {
+      "path": "work/nc_intro_complete_wmv_diagnostic_002/render_plan.json",
+      "bytes": 169268,
+      "sha256": "dcdd78ee6112b50c03e30e06be7d9ea7a2b375785d76ee65743319d8fcfde5c2"
+    },
+    "container_checks": {
+      "path": "work/nc_intro_complete_wmv_diagnostic_002/card_and_container_checks.json",
+      "bytes": 5073,
+      "sha256": "7d31c923f028f334e8908ca91562317eb1e390b02611bdac24d9f21d035102ed"
+    },
+    "source": {
+      "path": "work/nc_intro_subtitles_001/source_verified.wmv",
+      "bytes": 5448871,
+      "sha256": "4584c11f5a3fc02c98a8b9f69942a0d7fa0ca4a6499f77b1d578c80513bdfa91"
+    }
+  },
+  "approved_groups": [
+    {
+      "cue_id": "NCINTRO-M-001",
+      "group_number": 1,
+      "korean_text": "세계 최고의 감독이 오늘 너희를 왜 불렀는지 궁금하겠지?",
+      "source_bound_record_pointer": "work/nc_intro_complete_review_draft_002/complete_eight_group_draft.json#/cues/0/source_bound_original_record",
+      "final_korean_wording_approved": true
+    },
+    {
+      "cue_id": "NCINTRO-M-002",
+      "group_number": 2,
+      "korean_text": "멍청한 연기자들아! 오늘은 쿵푸 카오스를 찍을 거다!",
+      "source_bound_record_pointer": "work/nc_intro_complete_review_draft_002/complete_eight_group_draft.json#/cues/1/source_bound_original_record",
+      "final_korean_wording_approved": true
+    },
+    {
+      "cue_id": "NCINTRO-M-003",
+      "group_number": 3,
+      "korean_text": "주인공은 수수께끼의 닌자 일족과 싸우고, 수많은 이들이 고통 속에 그림 같은 최후를 맞을 거다!",
+      "source_bound_record_pointer": "work/nc_intro_complete_review_draft_002/complete_eight_group_draft.json#/cues/2/source_bound_original_record",
+      "final_korean_wording_approved": true
+    },
+    {
+      "cue_id": "NCINTRO-M-004",
+      "group_number": 4,
+      "korean_text": "멍하니 서 있지 말고 연기를 시작해!",
+      "source_bound_record_pointer": "work/nc_intro_complete_review_draft_002/complete_eight_group_draft.json#/cues/3/source_bound_original_record",
+      "final_korean_wording_approved": true
+    },
+    {
+      "cue_id": "NCINTRO-M-005",
+      "group_number": 5,
+      "korean_text": "라이트!",
+      "source_bound_record_pointer": "work/nc_intro_complete_review_draft_002/complete_eight_group_draft.json#/cues/4/source_bound_original_record",
+      "final_korean_wording_approved": true
+    },
+    {
+      "cue_id": "NCINTRO-M-006",
+      "group_number": 6,
+      "korean_text": "카메라!",
+      "source_bound_record_pointer": "work/nc_intro_complete_review_draft_002/complete_eight_group_draft.json#/cues/5/source_bound_original_record",
+      "final_korean_wording_approved": true
+    },
+    {
+      "cue_id": "NCINTRO-M-007",
+      "group_number": 7,
+      "korean_text": "아니, 아니, 아니, 아니!",
+      "source_bound_record_pointer": "work/nc_intro_complete_review_draft_002/complete_eight_group_draft.json#/cues/6/source_bound_original_record",
+      "final_korean_wording_approved": true
+    },
+    {
+      "cue_id": "NCINTRO-M-008",
+      "group_number": 8,
+      "korean_text": "불을 켜라는 말이야, 멍청아!",
+      "source_bound_record_pointer": "work/nc_intro_complete_review_draft_002/complete_eight_group_draft.json#/cues/7/source_bound_original_record",
+      "final_korean_wording_approved": true
+    }
+  ],
+  "approved_cards": [
+    {
+      "card_id": "NCINTRO-M-001",
+      "source_cue_id": "NCINTRO-M-001",
+      "group_number": 1,
+      "korean_text": "세계 최고의 감독이 오늘 너희를 왜 불렀는지 궁금하겠지?",
+      "lines": [
+        "세계 최고의 감독이",
+        "오늘 너희를 왜 불렀는지 궁금하겠지?"
+      ],
+      "media_pts_interval": {
+        "start_seconds": 0.09299319727891156,
+        "end_seconds": 3.7,
+        "duration_seconds": 3.6070068027210884,
+        "characters_per_second_including_spaces": 8.594383569394413,
+        "nonspace_characters_per_second": 6.653716311789224
+      },
+      "actual_frame_range": {
+        "card_id": "NCINTRO-M-001",
+        "first_index": 3,
+        "last_index": 110,
+        "first_actual_pts": 0.1,
+        "last_actual_pts": 3.67,
+        "count": 108
+      },
+      "approved_mp4_render_details": [
+        {
+          "text": "세계 최고의 감독이",
+          "draw_xy": [
+            181,
+            241
+          ],
+          "pillow_text_bbox": [
+            -2,
+            5,
+            280,
+            40
+          ],
+          "actual_rgba_bounds": [
+            180,
+            246,
+            457,
+            281
+          ]
+        },
+        {
+          "text": "오늘 너희를 왜 불렀는지 궁금하겠지?",
+          "draw_xy": [
+            51,
+            281
+          ],
+          "pillow_text_bbox": [
+            -2,
+            5,
+            540,
+            40
+          ],
+          "actual_rgba_bounds": [
+            51,
+            286,
+            590,
+            321
+          ]
+        }
+      ],
+      "final_korean_wording_approved": true,
+      "reviewed_timing_and_presentation_approved": true
+    },
+    {
+      "card_id": "NCINTRO-M-002",
+      "source_cue_id": "NCINTRO-M-002",
+      "group_number": 2,
+      "korean_text": "멍청한 연기자들아! 오늘은 쿵푸 카오스를 찍을 거다!",
+      "lines": [
+        "멍청한 연기자들아!",
+        "오늘은 쿵푸 카오스를 찍을 거다!"
+      ],
+      "media_pts_interval": {
+        "start_seconds": 3.806,
+        "end_seconds": 8.046,
+        "duration_seconds": 4.239999999999999
+      },
+      "actual_frame_range": {
+        "card_id": "NCINTRO-M-002",
+        "first_index": 115,
+        "last_index": 241,
+        "first_actual_pts": 3.837,
+        "last_actual_pts": 8.041,
+        "count": 127
+      },
+      "approved_mp4_render_details": [
+        {
+          "text": "멍청한 연기자들아!",
+          "draw_xy": [
+            182,
+            241
+          ],
+          "actual_rgba_bounds": [
+            183,
+            246,
+            458,
+            281
+          ]
+        },
+        {
+          "text": "오늘은 쿵푸 카오스를 찍을 거다!",
+          "draw_xy": [
+            85,
+            281
+          ],
+          "actual_rgba_bounds": [
+            85,
+            286,
+            554,
+            321
+          ]
+        }
+      ],
+      "final_korean_wording_approved": true,
+      "reviewed_timing_and_presentation_approved": true
+    },
+    {
+      "card_id": "NCINTRO-M-003a",
+      "source_cue_id": "NCINTRO-M-003",
+      "group_number": 3,
+      "korean_text": "주인공은 수수께끼의 닌자 일족과 싸우고,",
+      "lines": [
+        "주인공은 수수께끼의",
+        "닌자 일족과 싸우고,"
+      ],
+      "media_pts_interval": {
+        "start_seconds": 8.08,
+        "end_seconds": 11.0,
+        "duration_seconds": 2.92
+      },
+      "actual_frame_range": {
+        "card_id": "NCINTRO-M-003a",
+        "first_index": 243,
+        "last_index": 329,
+        "first_actual_pts": 8.108,
+        "last_actual_pts": 10.978,
+        "count": 87
+      },
+      "approved_mp4_render_details": [
+        {
+          "text": "주인공은 수수께끼의",
+          "draw_xy": [
+            170,
+            241
+          ]
+        },
+        {
+          "text": "닌자 일족과 싸우고,",
+          "draw_xy": [
+            177,
+            280
+          ]
+        }
+      ],
+      "final_korean_wording_approved": true,
+      "reviewed_timing_and_presentation_approved": true
+    },
+    {
+      "card_id": "NCINTRO-M-003b",
+      "source_cue_id": "NCINTRO-M-003",
+      "group_number": 3,
+      "korean_text": "수많은 이들이 고통 속에 그림 같은 최후를 맞을 거다!",
+      "lines": [
+        "수많은 이들이 고통 속에",
+        "그림 같은 최후를 맞을 거다!"
+      ],
+      "media_pts_interval": {
+        "start_seconds": 11.0,
+        "end_seconds": 13.9,
+        "duration_seconds": 2.9000000000000004
+      },
+      "actual_frame_range": {
+        "card_id": "NCINTRO-M-003b",
+        "first_index": 330,
+        "last_index": 416,
+        "first_actual_pts": 11.011,
+        "last_actual_pts": 13.881,
+        "count": 87
+      },
+      "approved_mp4_render_details": [
+        {
+          "text": "수많은 이들이 고통 속에",
+          "draw_xy": [
+            144,
+            241
+          ]
+        },
+        {
+          "text": "그림 같은 최후를 맞을 거다!",
+          "draw_xy": [
+            117,
+            281
+          ]
+        }
+      ],
+      "final_korean_wording_approved": true,
+      "reviewed_timing_and_presentation_approved": true
+    },
+    {
+      "card_id": "NCINTRO-M-004",
+      "source_cue_id": "NCINTRO-M-004",
+      "group_number": 4,
+      "korean_text": "멍하니 서 있지 말고 연기를 시작해!",
+      "lines": [
+        "멍하니 서 있지 말고",
+        "연기를 시작해!"
+      ],
+      "media_pts_interval": {
+        "start_seconds": 14.506009070294786,
+        "end_seconds": 17.0,
+        "duration_seconds": 2.4939909297052143,
+        "characters_per_second_including_spaces": 8.019275355730331,
+        "nonspace_characters_per_second": 6.014456516797748
+      },
+      "actual_frame_range": {
+        "card_id": "NCINTRO-M-004",
+        "first_index": 435,
+        "last_index": 509,
+        "first_actual_pts": 14.515,
+        "last_actual_pts": 16.984,
+        "count": 75
+      },
+      "approved_mp4_render_details": [
+        {
+          "text": "멍하니 서 있지 말고",
+          "draw_xy": [
+            175,
+            241
+          ],
+          "pillow_text_bbox": [
+            -2,
+            5,
+            291,
+            40
+          ],
+          "actual_rgba_bounds": [
+            176,
+            246,
+            464,
+            281
+          ]
+        },
+        {
+          "text": "연기를 시작해!",
+          "draw_xy": [
+            213,
+            281
+          ],
+          "pillow_text_bbox": [
+            -2,
+            5,
+            215,
+            40
+          ],
+          "actual_rgba_bounds": [
+            213,
+            286,
+            425,
+            321
+          ]
+        }
+      ],
+      "final_korean_wording_approved": true,
+      "reviewed_timing_and_presentation_approved": true
+    },
+    {
+      "card_id": "NCINTRO-M-005",
+      "source_cue_id": "NCINTRO-M-005",
+      "group_number": 5,
+      "korean_text": "라이트!",
+      "lines": [
+        "라이트!"
+      ],
+      "media_pts_interval": {
+        "start_seconds": 17.06612244897959,
+        "end_seconds": 17.76766439909297,
+        "duration_seconds": 0.701541950113377,
+        "characters_per_second_including_spaces": 5.701726032710596,
+        "nonspace_characters_per_second": 5.701726032710596
+      },
+      "actual_frame_range": {
+        "card_id": "NCINTRO-M-005",
+        "first_index": 512,
+        "last_index": 532,
+        "first_actual_pts": 17.084,
+        "last_actual_pts": 17.751,
+        "count": 21
+      },
+      "approved_mp4_render_details": [
+        {
+          "text": "라이트!",
+          "draw_xy": [
+            267,
+            281
+          ],
+          "pillow_text_bbox": [
+            -2,
+            5,
+            108,
+            40
+          ],
+          "actual_rgba_bounds": [
+            268,
+            286,
+            372,
+            321
+          ]
+        }
+      ],
+      "final_korean_wording_approved": true,
+      "reviewed_timing_and_presentation_approved": true
+    },
+    {
+      "card_id": "NCINTRO-M-006",
+      "source_cue_id": "NCINTRO-M-006",
+      "group_number": 6,
+      "korean_text": "카메라!",
+      "lines": [
+        "카메라!"
+      ],
+      "media_pts_interval": {
+        "start_seconds": 17.807664399092967,
+        "end_seconds": 19.3,
+        "duration_seconds": 1.4923356009070332,
+        "characters_per_second_including_spaces": 2.6803622439676587,
+        "nonspace_characters_per_second": 2.6803622439676587
+      },
+      "actual_frame_range": {
+        "card_id": "NCINTRO-M-006",
+        "first_index": 534,
+        "last_index": 578,
+        "first_actual_pts": 17.818,
+        "last_actual_pts": 19.286,
+        "count": 45
+      },
+      "approved_mp4_render_details": [
+        {
+          "text": "카메라!",
+          "draw_xy": [
+            267,
+            281
+          ],
+          "pillow_text_bbox": [
+            -2,
+            5,
+            108,
+            40
+          ],
+          "actual_rgba_bounds": [
+            266,
+            286,
+            372,
+            321
+          ]
+        }
+      ],
+      "final_korean_wording_approved": true,
+      "reviewed_timing_and_presentation_approved": true
+    },
+    {
+      "card_id": "NCINTRO-M-007",
+      "source_cue_id": "NCINTRO-M-007",
+      "group_number": 7,
+      "korean_text": "아니, 아니, 아니, 아니!",
+      "lines": [
+        "아니, 아니, 아니, 아니!"
+      ],
+      "media_pts_interval": {
+        "start_seconds": 19.4637641723356,
+        "end_seconds": 20.8,
+        "duration_seconds": 1.3362358276643995,
+        "characters_per_second_including_spaces": 11.225563399402658,
+        "nonspace_characters_per_second": 8.980450719522127
+      },
+      "actual_frame_range": {
+        "card_id": "NCINTRO-M-007",
+        "first_index": 584,
+        "last_index": 623,
+        "first_actual_pts": 19.486,
+        "last_actual_pts": 20.787,
+        "count": 40
+      },
+      "approved_mp4_render_details": [
+        {
+          "text": "아니, 아니, 아니, 아니!",
+          "draw_xy": [
+            158,
+            280
+          ],
+          "pillow_text_bbox": [
+            -2,
+            6,
+            325,
+            41
+          ],
+          "actual_rgba_bounds": [
+            158,
+            286,
+            480,
+            321
+          ]
+        }
+      ],
+      "final_korean_wording_approved": true,
+      "reviewed_timing_and_presentation_approved": true
+    },
+    {
+      "card_id": "NCINTRO-M-008",
+      "source_cue_id": "NCINTRO-M-008",
+      "group_number": 8,
+      "korean_text": "불을 켜라는 말이야, 멍청아!",
+      "lines": [
+        "불을 켜라는 말이야, 멍청아!"
+      ],
+      "media_pts_interval": {
+        "start_seconds": 20.846,
+        "end_seconds": 22.846,
+        "duration_seconds": 2.0
+      },
+      "actual_frame_range": {
+        "card_id": "NCINTRO-M-008",
+        "first_index": 625,
+        "last_index": 684,
+        "first_actual_pts": 20.854,
+        "last_actual_pts": 22.823,
+        "count": 60
+      },
+      "approved_mp4_render_details": [
+        {
+          "text": "불을 켜라는 말이야, 멍청아!",
+          "draw_xy": [
+            118,
+            280
+          ],
+          "actual_rgba_bounds": [
+            118,
+            285,
+            520,
+            321
+          ]
+        }
+      ],
+      "final_korean_wording_approved": true,
+      "reviewed_timing_and_presentation_approved": true
+    }
+  ],
+  "semantic_decisions": {
+    "group2": "Film-production declaration is the user-supported intended meaning.",
+    "group3": "Latest tentative clan judgment is rendered 닌자 일족; full Korean wording now approved, but English reading remains independently unverified.",
+    "group8": "User supports lights-on meaning.",
+    "english_verbatim_independently_verified": false,
+    "source_uncertainties_preserved": true,
+    "prior_source_and_semantic_evidence": {
+      "path": "work/nc_intro_complete_review_draft_002/complete_eight_group_draft.json",
+      "bytes": 61526,
+      "sha256": "f4dce6d7c980773626d20139cd4008516b6c94483ef2f901b96506c9da182263"
+    }
+  },
+  "development_test_selection": {
+    "selected": true,
+    "policy": "development/PoC only",
+    "payload": {
+      "path": "work/nc_intro_complete_wmv_diagnostic_002/nine_card_q2.wmv",
+      "bytes": 12248429,
+      "sha256": "0f33ed6c4d44a794e13cf6d83c3f217c6b950ee5fd85b3aec91dfbfaed400b39"
+    },
+    "purpose": "Safe isolated ISO insertion development test, expressly directed by parent after user approval; no ISO operation performed by this worker.",
+    "selection_authority": "Parent task direction; user quote approves rendering, not independently a blanket deployment permission.",
+    "non_distribution_marker_required": true,
+    "runtime_status": "NOT_RUN",
+    "native_codec_quality_user_reviewed": false,
+    "target_playback_user_reviewed": false,
+    "release_candidate": false,
+    "distribution_eligible": false,
+    "in_place_reinsertion_allowed": false,
+    "original_allocation_bytes": 5449728,
+    "allocation_overflow_bytes": 6798701,
+    "builder_gate": "Verify these exact hashes, preserve original ISO, and use separately authorized isolated relocation/rebuild. Payload exceeds original allocation; no in-place overwrite."
+  },
+  "native_relation": {
+    "independent_audit": {
+      "path": "work/nc_intro_complete_independent_verify_001/media_independent_audit.json",
+      "bytes": 841887,
+      "sha256": "c7f9d971e397491a12714bd5b541b533bc5e6d174ec650377ffb29b3d8e4c3d6"
+    },
+    "exact_nine_texts_lines_and_frame_indices_match": true,
+    "frame_count": 693,
+    "fps": "30000/1001",
+    "mp4": "H.264 picture / lossy AAC audio, external40px review header",
+    "native_wmv": "WMV2 lossy picture / copied original WMA, no40px header",
+    "time_difference": "ASF timestamps rounded to1ms; same card frame grid, not container or pixel identity.",
+    "source_wma_packets_pcm_and_audio_pts_exact_per_audit": true,
+    "no_claim_of_native_user_quality_review": true,
+    "audit_comparisons": {
+      "wmv_packets_exact": true,
+      "wmv_pcm_exact": true,
+      "wmv_audio_frame_pts_exact": true,
+      "mp4_aac_prior_packets_exact": true,
+      "mp4_aac_prior_pcm_exact": true,
+      "wmv_audio_parameters_exact": true,
+      "mp4_grid_exact": true,
+      "wmv_grid_millisecond_rounding": true
+    },
+    "audit_warnings": [
+      "[wmv2 @ 000002b427d142c0] warning, clipping 1 dct coefficients to -255..255",
+      "[wmv2 @ 000002b427d142c0] warning, clipping 1 dct coefficients to -255..255"
+    ],
+    "audited_limitations": [
+      "FFmpeg/PyAV decode is file-level evidence, not native Xbox decoder, buffer or runtime compatibility.",
+      "Video is lossy re-encoding; source visual content mapping is supported by 546 source pictures and 147 held-black frames, not pixel identity.",
+      "MP4 AAC is lossy; equality is to prior review AAC, not original WMA or source PCM.",
+      "ASF max bitrate is a declared header field, not measured peak throughput.",
+      "Original allocation 5449728 bytes; candidate overflows by6798701 bytes, so no in-place reinsertion approval.",
+      "Two original encoder DCT clipping warnings retained as producer evidence.",
+      "Source English, new timing proposals, font preference, final wording, build selection and distribution remain unverified/unapproved.",
+      "Independent WMV decode exits0 but logs wmav2 nb_frames is0 bits left23776; same warning is checked against source and is not silently called warning-free."
+    ],
+    "historical_audit_limit_note": "Audit predates final user approval. Its historical wording/timing-approval false statements remain immutable; this record now supplies scoped human approval only, not source verification/runtime/release."
+  },
+  "historical_records_policy": "All prior drafts, previews, audit files and historical false flags remain unchanged. This new authoritative record overlays only the explicit scoped approval and development selection.",
+  "runtime_status": "NOT_RUN",
+  "release_candidate": false,
+  "distribution_eligible": false
+}

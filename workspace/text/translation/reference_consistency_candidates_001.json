@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "draft_id": "reference-consistency-candidates-001",
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "entries": [
+    {
+      "id": "global_en:LOCK_GAME_CHAMPIONSHIP",
+      "draft_text": "‘최악의 근접 조우’에서 별 3개를 획득하면 해제"
+    },
+    {
+      "id": "global_en:IDS_POWER_UP_TITLE",
+      "draft_text": "조롱으로 파워업"
+    },
+    {
+      "id": "global_en:IDS_NC_TRAIN_2_TITLE",
+      "draft_text": "<0.9>수련의 길:\\n지독한\\n조롱"
+    },
+    {
+      "id": "global_en:TIT_NC_TRAIN_2_TITLE",
+      "draft_text": "수련의 길: 지독한 조롱"
+    }
+  ],
+  "context_package": "workspace/text/reports/reference_consistency_001/context.json",
+  "state": "individually_authored_alternatives_pending_review",
+  "human_approval": false,
+  "independent_review": "pending",
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "runtime_verified": false,
+  "unique_primary_id_delta": 0
+}

@@ -1,0 +1,9 @@
+# Additional static save-scope evidence
+
+Existing docs/level_save_alias_context_001.md and work/analysis/level_save_alias_context_001.json establish that the actual saved-name constructor indexes table 0x35de88 by 3 * state+0x3c + state+0x40. In that table, index 7 / level 2 / mode 1 / address 0x35dea4 is null (00000000), while adjacent entries 6 and 8 are IDS_ADVENTURE_MF_SAVE and IDS_ADVENTURE_DS_SAVE. The table has seven populated groups, each MF / null / DS. Thus the target coordinates [2,1] have no ordinary saved-name alias in this audited path. This corroborates, but is not an exhaustive proof of, the lack of a normal target Final Cut route. It does not exclude hidden/alternate code paths or claim current save absence.
+
+Existing docs/level_save_alias_compatibility_001.md joins selection to the actual enumerated directory and replay.dat: 0x15c713 → 0x19ec90 → 0x185050, with a checked 0xcc-byte header read into replay object+0x10 at 0x1850b9..0x1850c3. This is not a full replay-content interpretation. It does not determine whether an outro event or selected voice ID is serialized, whether commentary is freshly selected at playback, or whether repeated playback alternates the two target lines. All three remain unresolved.
+
+Existing docs/finalcut_consumers_001.md also notes an immediate View Final Cut from Battle results, with LEVEL_TO_LAST and finalcutoptions.fes; directly confirmed in battleresults.fes. This is a last-battle viewing route, not a discovered story-stage outro viewer.
+
+No actual save, HDD, runtime, UI or game content was touched. Further invasive investigation is not warranted merely to recommend an unverified viewer option. The supported answer remains: saved Battle Final Cuts and commentary exist; the requested Tomb Robber grade-4 outro is not a confirmed accessible item through them, and original-versus-regenerated commentary is unknown.

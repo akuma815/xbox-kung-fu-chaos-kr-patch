@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "draft_id": "ui-settings-draft-001",
+  "purpose": "bounded_settings_navigation_and_control_labels",
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "state": "in_progress_unapproved",
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "human_approval": "not_received",
+  "independent_review": "pending",
+  "context_package": "workspace/text/reports/ui_settings_001/context.json",
+  "context_screens": ["gameoptions.fes", "soundoptions.fes", "controlleroptions.fes", "gameglobaloptions.fes"],
+  "authored_count": 28,
+  "reused_wording": [
+    {"id": "global_en:IDS_BUTTON_SELECT", "wording_id": "ui-title-menu-draft-001:global_en:IDS_BUTTON_SELECT", "source_draft": "workspace/text/translation/ui_title_menu_draft_001.json"},
+    {"id": "global_en:IDS_BUTTON_BACK", "wording_id": "ui-battle-flow-draft-001:global_en:IDS_BUTTON_BACK", "source_draft": "workspace/text/translation/ui_battle_flow_draft_001.json"}
+  ],
+  "candidate_decisions": [
+    {"decision_id": "candidate.setting.controller.001", "source_referent": "Xbox controller hardware", "candidate": "컨트롤러", "state": "unapproved_candidate", "scope": "Settings labels and help"},
+    {"decision_id": "candidate.setting.auto_block.001", "source_referent": "Pad*AutoBlockOn", "candidate": "자동 방어", "state": "unapproved_candidate", "scope": "Controller Auto Block toggle and help"},
+    {"decision_id": "candidate.setting.cool_cam.001", "source_referent": "Ninja Challenge Cool Cam / CoolCamera", "candidate": "닌자 챌린지 쿨 캠", "state": "unapproved_candidate", "scope": "Global camera setting", "question": "기능명을 음역한 임시 후보다. 실제 카메라 연출·빈도 의미를 확인하기 전 새 기능 설명을 넣지 않는다."}
+  ],
+  "entries": [
+    {"id": "global_en:IDS_OPTIONS_TITLE", "draft_text": "게임 설정", "related_wording": "ui-title-menu-draft-001:global_en:IDS_MAIN_MENU_BUTTON_OPTIONS"},
+    {"id": "global_en:IDS_OPTIONS_BUTTON_SOUND", "draft_text": "음향"},
+    {"id": "global_en:IDS_OPTIONS_SUBTITLE_SOUND", "draft_text": "내 귀에 더 잘 맞는 소리로!", "questions": ["반복되는 Sound의 익살을 직역하지 않고 청취 취향을 살린 후보다. 반복 어감 보존 여부는 별도 판단한다."]},
+    {"id": "global_en:IDS_OPTIONS_BUTTON_CONTROL", "draft_text": "컨트롤러", "decision_ids": ["candidate.setting.controller.001"]},
+    {"id": "global_en:IDS_OPTIONS_SUBTITLE_CONTROL", "draft_text": "컨트롤러의 주도권을 잡아라!", "questions": ["Control/Controller 반복을 주도권/컨트롤러로 옮긴 말장난 후보다."]},
+    {"id": "global_en:IDS_OPTIONS_BUTTON_GAMEPLAY", "draft_text": "게임 방식"},
+    {"id": "global_en:IDS_OPTIONS_SUBTITLE_GAMEPLAY", "draft_text": "내 방식대로 즐겨라!"},
+    {"id": "global_en:IDS_SOUND_TITLE", "draft_text": "음향 설정"},
+    {"id": "global_en:IDS_BUTTON_SAVE", "draft_text": "저장"},
+    {"id": "global_en:IDS_BUTTON_CANCEL", "draft_text": "취소"},
+    {"id": "global_en:IDS_SOUND_VOLUME_MUSIC", "draft_text": "음악 음량"},
+    {"id": "global_en:IDS_SOUND_VOLUME_EFFECTS", "draft_text": "효과음 음량"},
+    {"id": "global_en:IDS_SOUND_VOLUME_CHAR", "draft_text": "캐릭터 목소리 음량"},
+    {"id": "global_en:IDS_SOUND_SUBTITLE_CHAR", "draft_text": "우렁찬 목소리? 가냘픈 목소리?"},
+    {"id": "global_en:IDS_SOUND_SUBTITLE_DIRECTOR", "draft_text": "감독의 속삭임? 아니면 고함?"},
+    {"id": "global_en:IDS_SOUND_OPTION_SOUNDTRACK", "draft_text": "사운드트랙"},
+    {"id": "global_en:IDS_SOUND_SUBTITLE_SOUNDTRACK", "draft_text": "배경에 깔고 싶은 음악을 골라라!"},
+    {"id": "global_en:IDS_CONTROLLER_TITLE", "draft_text": "컨트롤러 설정", "decision_ids": ["candidate.setting.controller.001"]},
+    {"id": "global_en:CONTROLLER_CONFIG_TITLE", "draft_text": "버튼 배치"},
+    {"id": "global_en:CONTROLLER_SUB_CONFIG", "draft_text": "다른 버튼 배치가 더 마음에 드나?"},
+    {"id": "global_en:CONTROLLER_VIBRATION_TITLE", "draft_text": "진동"},
+    {"id": "global_en:CONTROLLER_SUB_VIB", "draft_text": "컨트롤러가 진동하길 바라잖아! 인정해!"},
+    {"id": "global_en:CONTROLLER_AUTOBLOCK_TITLE", "draft_text": "자동 방어", "decision_ids": ["candidate.setting.auto_block.001"]},
+    {"id": "global_en:CONTROLLER_SUB_BLOCK", "draft_text": "귀찮다고 컨트롤러에 방어를 맡길 셈인가?", "decision_ids": ["candidate.setting.auto_block.001"], "questions": ["원문의 Lazy가 가진 놀리는 말투를 남긴 후보다. 입력 방식이나 방어 성공률은 추가하지 않았다."]},
+    {"id": "global_en:IDS_GLOBAL_TITLE", "draft_text": "공통 설정"},
+    {"id": "global_en:IDS_ZOOM_CAMERA_TITLE", "draft_text": "카메라 확대"},
+    {"id": "global_en:FILM_EFFECT_TITLE", "draft_text": "쿵푸 영화 효과"},
+    {"id": "global_en:COOL_CAMERA_TITLE", "draft_text": "닌자 챌린지 쿨 캠", "decision_ids": ["candidate.setting.cool_cam.001"], "related_decision": "candidate.mode.ninja_challenge.001"}
+  ],
+  "deferred": [
+    {"id": "global_en:IDS_SOUND_SUBTITLE_MUSIC", "reason": "Music Loudly Good Or Bad의 Good Or Bad 의미와 의도된 어눌한 말투는 확정하지 않고 원문을 유지한다."},
+    {"id": "global_en:IDS_SOUND_SUBTITLE_EFFECTS", "reason": "Sound Effects Loudly Good Or Bad는 음악 설명과 함께 말투·의미 검토가 필요하다."},
+    {"id": "global_en:IDS_SOUND_VOLUME_DIRECTOR", "reason": "Shao Ting 고유명 표기를 캐릭터 전체 용어와 함께 검토한다."},
+    {"id": "global_en:IDS_ANG_WU_DIRECT_TITLE", "reason": "Shao Ting 고유명과 Direction이 게임 내 감독 지시를 가리키는 범위를 함께 확인한다."},
+    {"id": "global_en:LOCK_OPTION_FILM_FILTERS", "reason": "Enter The Dino 레벨 이름과 별 4개 잠금 조건을 관련 원문 맥락과 함께 다룬다."}
+  ],
+  "limits": ["No raw source, control token, production ledger or game asset is changed.", "No runtime, presentation or layout approval is implied.", "Unresolved source interpretation is deferred at entry level, not filled by a guess."]
+}

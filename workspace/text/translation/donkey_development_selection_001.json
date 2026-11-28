@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-08T06:40:38.155106+00:00",
+  "asset": "hud_donkey",
+  "source_exact": "DONKEY!",
+  "draft_exact": "바보!",
+  "wording_authority": {
+    "path": "workspace/text/translation/hud_feedback_authored_001.json",
+    "sha256": "29927b6f266e0a562a67913e33bdd3becf3ceac2d9f9f7286cda9a93a08ea931",
+    "entry_id": "hud-feedback-wording-001:hud_donkey"
+  },
+  "review_preserved": {
+    "path": "work/hud_feedback_wording_review_001/REPORT.md",
+    "sha256": "e310f90a682c4acfb96ad1d611801a152363d72063ab27cb0b7b6432301dddd6"
+  },
+  "parent_direction_quote": "DONKEY!는 현 문맥에서 자연스러운 ‘바보!’를 우선 초안으로 사용하세요. 원문과 비유 차이는 검토 기록에 남기고, 추가 맥락이 밝혀지면 수정하세요. 사용자의 확인을 기다리며 작업을 멈추지 마세요.",
+  "development_decision": "Proceed with this exact provisional adaptation for a reviewable development image; do not call it human-approved or close the remaining contextual uncertainty. No new translation wording is generated.",
+  "meaning_basis": "Generic taunting HUD feedback supported by the lexical sense, negative neighboring evaluations and verified life-processing enum5 path. No added cause, game-over claim, last-life-only claim, named speaker or addressee.",
+  "known_loss": "Animal metaphor is replaced by generic foolishness. A recurring donkey-themed visual/audio joke could require revision. Such a link has not been excluded.",
+  "presentation_basis": "Original red-toned256x32 whole-expression image; current011 source native identity and protected pixels must be checked by builder.",
+  "states": {
+    "selected_for_development_render": true,
+    "human_approved": false,
+    "source_context_complete": false,
+    "native_candidate_verified": false,
+    "selected_for_cumulative_build": false,
+    "distribution_eligible": false,
+    "runtime": "NOT_RUN"
+  },
+  "reopen_if": "Actual scene, linked audio, or user feedback establishes materially different meaning, tone, target or recurring animal motif."
+}

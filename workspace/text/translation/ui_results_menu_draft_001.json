@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "draft_id": "ui-results-menu-draft-001",
+  "purpose": "result_choices_and_championship_mode_with_exact_FES_destinations",
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "context_package": "workspace/text/reports/ui_results_menu_001/context.json",
+  "state": "in_progress_unapproved",
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "human_approval": "not_received",
+  "independent_review": "pending",
+  "candidate_decisions": [
+    {
+      "decision_id": "candidate.results.labels.001",
+      "candidate": "결과 / 마치기 / 라운드 선택 / 다음 라운드 / 계속",
+      "scope": "This batch only; source action distinctions retained",
+      "state": "unapproved_candidate"
+    },
+    {
+      "decision_id": "candidate.results.tone.001",
+      "candidate": "어서 계속해! / 이제 나가 봐!",
+      "scope": "Results menu prompt subtitles, not an asserted named speaker",
+      "state": "unapproved_candidate"
+    }
+  ],
+  "entries": [
+    {
+      "id": "global_en:IDS_STORY_RES_TITLE",
+      "draft_text": "결과"
+    },
+    {
+      "id": "global_en:IDS_STORY_RES_BUTTON_AGAIN",
+      "draft_text": "다시 도전"
+    },
+    {
+      "id": "global_en:IDS_STORY_RES_SUBTITLE_AGAIN",
+      "draft_text": "한 번 더 해 봐!"
+    },
+    {
+      "id": "global_en:IDS_STORY_RES_BUTTON_CONTINUE",
+      "draft_text": "라운드 선택",
+      "questions": [
+        "Choose Round는 storydetails.fes로 연결된다. 다음 라운드 자동 시작이 아니라 선택으로 구별했다."
+      ]
+    },
+    {
+      "id": "global_en:IDS_STORY_RES_SUBTITLE_CONTINUE",
+      "draft_text": "어서 계속해!"
+    },
+    {
+      "id": "global_en:IDS_STORY_RES_BUTTON_QUIT",
+      "draft_text": "<0.7>메인 메뉴로 나가기"
+    },
+    {
+      "id": "global_en:IDS_STORY_RES_SUBTITLE_QUIT",
+      "draft_text": "이제 나가 봐!"
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_TITLE",
+      "draft_text": "결과"
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_BUTTON_CONTINUE",
+      "draft_text": "다음 라운드"
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_SUBTITLE_CONTINUE",
+      "draft_text": "어서 계속해!"
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_BUTTON_FINISH",
+      "draft_text": "마치기",
+      "questions": [
+        "INITIALISE_PAYOFF와 battleslydeath.fes로 연결되므로 앱 종료나 메인 메뉴로 즉시 이동한다고 번역하지 않는다."
+      ]
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_SUBTITLE_FINISH",
+      "draft_text": "이제 끝이다!"
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_BUTTON_VIEW_FC",
+      "draft_text": "파이널 컷 보기"
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_SUBTITLE_VIEW_FC",
+      "draft_text": "지난 대전의 영광스러운 장면을 다시 보며 만끽해라!",
+      "questions": [
+        "원문의 과장된 Glorious와 즐기는 의미를 유지한 후보. 길이와 조롱하는 어조는 화면 및 사람 검토가 필요하다."
+      ]
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_BUTTON_QUIT",
+      "draft_text": "<0.7>메인 메뉴로 나가기"
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_SUBTITLE_QUIT",
+      "draft_text": "이제 나가 봐!"
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_BUTTON_DEL_FC",
+      "draft_text": "<0.8>파이널 컷 삭제",
+      "questions": [
+        "저장된 파이널 컷 삭제 메뉴로 이동한다. 현재 재생 종료나 전체 일괄 삭제와 혼동하지 않는다."
+      ]
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_SUBTITLE_DEL_FC",
+      "draft_text": "네 영화 중 가장 형편없는 걸 지워라!",
+      "questions": [
+        "Most의 최상급과 Rubbish의 놀리는 표현을 유지했다. 이 메뉴를 여는 것 자체가 삭제 완료라는 뜻은 아니다."
+      ]
+    },
+    {
+      "id": "global_en:IDS_A_RESULTS_TITLE",
+      "draft_text": "훈련 결과",
+      "questions": [
+        "원문 Training과 메뉴 이름 Rehearsal을 각각 훈련과 리허설로 구분한 후보. 용어 승인은 아직 받지 않았다."
+      ]
+    },
+    {
+      "id": "global_en:IDS_A_RESULTS_NEXT",
+      "draft_text": "<0.8>다음 리허설"
+    },
+    {
+      "id": "global_en:IDS_A_RESULTS_NEXT_SUB",
+      "draft_text": "잘했다, 이제 이것도 해 봐!"
+    },
+    {
+      "id": "global_en:IDS_A_RESULTS_AGAIN",
+      "draft_text": "다시 도전"
+    },
+    {
+      "id": "global_en:IDS_A_RESULTS_AGAIN_SUB",
+      "draft_text": "실패했지만 포기하지 마!",
+      "questions": [
+        "실패 사실과 계속 시도하라는 격려를 모두 유지했다."
+      ]
+    },
+    {
+      "id": "global_en:IDS_A_RESULTS_CHOOSE",
+      "draft_text": "<0.8>리허설 메뉴"
+    },
+    {
+      "id": "global_en:IDS_A_RESULTS_CHOOSE_SUB",
+      "draft_text": "다른 동작도 해 봐!"
+    },
+    {
+      "id": "global_en:IDS_A_RESULTS_BUTTON_QUIT",
+      "draft_text": "메인 메뉴"
+    },
+    {
+      "id": "global_en:IDS_A_RESULTS_SUBTITLE_QUIT",
+      "draft_text": "이제 나가 봐!"
+    },
+    {
+      "id": "global_en:IDS_CHAMP_MODE_TITLE",
+      "draft_text": "챔피언십 경기"
+    },
+    {
+      "id": "global_en:IDS_CHAMP_MODE_BUTTON_FREE",
+      "draft_text": "개인전"
+    },
+    {
+      "id": "global_en:IDS_CHAMP_MODE_SUBTITLE_FREE",
+      "draft_text": "오직 자신을 위해 싸워라!"
+    },
+    {
+      "id": "global_en:IDS_CHAMP_MODE_BUTTON_TEAM",
+      "draft_text": "팀전"
+    },
+    {
+      "id": "global_en:IDS_CHAMP_MODE_SUBTITLE_TEAM",
+      "draft_text": "조금은 마음에 드는 사람들을 위해 싸워라!",
+      "questions": [
+        "조금 좋아한다는 A Little과 대전 모드의 Maybe Like를 합치지 않았다."
+      ]
+    },
+    {
+      "id": "global_en:IDS_CHAMP_TITLE",
+      "draft_text": "챔피언십 세부 설정"
+    },
+    {
+      "id": "global_en:IDS_C_RESULTS_TITLE",
+      "draft_text": "결과"
+    },
+    {
+      "id": "global_en:IDS_C_RESULTS_BUTTON_CONTINUE",
+      "draft_text": "다음 라운드"
+    },
+    {
+      "id": "global_en:IDS_C_RESULTS_SUBTITLE_CONTINUE",
+      "draft_text": "어서 계속해!"
+    },
+    {
+      "id": "global_en:IDS_C_RESULTS_BUTTON_FINISH",
+      "draft_text": "마치기",
+      "questions": [
+        "INITIALISE_PAYOFF와 champslydeath.fes로 연결된다. 게임 앱을 종료하는 선택이 아니다."
+      ]
+    },
+    {
+      "id": "global_en:IDS_C_RESULTS_SUBTITLE_FINISH",
+      "draft_text": "이제 끝이다!"
+    },
+    {
+      "id": "global_en:IDS_C_RESULTS_BUTTON_QUIT",
+      "draft_text": "<0.7>메인 메뉴로 나가기"
+    },
+    {
+      "id": "global_en:IDS_C_RESULTS_SUBTITLE_QUIT",
+      "draft_text": "이제 나가 봐!"
+    },
+    {
+      "id": "global_en:IDS_C_RESULTS_BUTTON_CON_RES",
+      "draft_text": "계속",
+      "questions": [
+        "원문 Continue와 Next Round를 구별했다. 전체 콜백의 실제 실행은 아직 확인하지 않았다."
+      ]
+    },
+    {
+      "id": "global_en:IDS_VARIETY_TITLE",
+      "draft_text": "미니시리즈 결과"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_BUTTON_CONT_WIN",
+      "draft_text": "라운드 선택",
+      "questions": [
+        "varietylevel.fes의 라운드 선택으로 이동한다. 승리 직후의 자동 진행이라는 뜻으로 바꾸지 않았다."
+      ]
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SUBTITLE_CONTI_WIN",
+      "draft_text": "다른 에피소드에도 도전해라!"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_BUTTON_CONT_FAIL",
+      "draft_text": "다시 도전"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SUBTITLE_CONT_FAIL",
+      "draft_text": "한 번 더 도전해 봐!"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_BUTTON_QUIT",
+      "draft_text": "<0.7>메인 메뉴로 나가기"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SUBTITLE_QUIT",
+      "draft_text": "이제 나가 봐!"
+    }
+  ]
+}

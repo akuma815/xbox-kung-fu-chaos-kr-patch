@@ -1,0 +1,3 @@
+exec((__import__('pathlib').Path('work/character_name_image_scope_001/trace.py')).read_text().split('rows=[]')[0])
+s='\n'.join(f'{i.address:08x} {i.mnemonic} {i.op_str}' for i in md.disasm(b[off(0x5c000):off(0x5e000)],0x5c000));(O/'consumer_disasm.txt').write_text(s)
+print(s[s.find('0005c770'):s.find('0005c980')]);print('\n'.join(l for l in s.splitlines() if '0x340' in l or '0x448' in l or '0x44c' in l));print([(hex(x),b[off(x):off(x)+64].split(b'\0')[0]) for x in range(0x306cd0,0x306d40,4)]);print('table',[(hex(u(off(0x36cb38)+i*4)),b[off(u(off(0x36cb38)+i*4)):][:20].split(b'\0')[0]) for i in range(9)])

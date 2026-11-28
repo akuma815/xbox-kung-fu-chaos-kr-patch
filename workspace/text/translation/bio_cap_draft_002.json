@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "draft_id": "bio-cap-draft-002",
+  "purpose": "complete_profile_prose_proposals_with_original_physical_row_links_not_reinsertion_input",
+  "source_baseline": "workspace/text/source/frontend_en_longtext_001.json",
+  "source_baseline_sha256": "d69e1fe98619208069358ccc2ac28f4526df8332c21780d7bade09e70d77478f",
+  "source_asset": "specialcasttextcap.inf",
+  "source_asset_sha256": "cb4da48543d2f082346ad5512acd3e1fece55f0bb4e566b0da6cd97d4157d9bb",
+  "source_context": "work/analysis/character_bio_context_002.json",
+  "source_context_sha256": "645c035605f17126ba6ae0b4b4fffae8f1638724db33b84b94c353d6d267f06f",
+  "name_draft": "workspace/text/translation/character_names_draft_002.json",
+  "name_draft_sha256": "086a0d2027358fb0ff2b1b69e1fdb5f47db2e73059d01a4375574352f0489764",
+  "entries": [
+    {
+      "context_unit_id": "cap_bio_context_002/display_name",
+      "wording_id": "bio-cap-draft-002:display_name",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcap.inf@000000d2"
+      ],
+      "source_raw_sha256": "09e109a2d8a66c515dd5fc4ec2f6efdf76a4b236772273a50057b895abb3a0ac",
+      "draft_prose": "캡틴 원톤",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-cap-draft-001:display_name"
+    },
+    {
+      "context_unit_id": "cap_bio_context_002/age_label",
+      "wording_id": "bio-cap-draft-002:age_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcap.inf@00000100"
+      ],
+      "source_raw_sha256": "53a1fe8c4fcc694ef788cb65cb979da2ddb1126e3cb2307d8c36a87a79c0fbf1",
+      "draft_prose": "나이:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-cap-draft-001:age_label"
+    },
+    {
+      "context_unit_id": "cap_bio_context_002/age_value",
+      "wording_id": "bio-cap-draft-002:age_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcap.inf@00000114"
+      ],
+      "source_raw_sha256": "d8da2bcd1419ebc9c5f05fa03105b1bd79705e1852836600ed15a496ce9e3983",
+      "draft_prose": "35세.",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-cap-draft-001:age_value"
+    },
+    {
+      "context_unit_id": "cap_bio_context_002/born_label",
+      "wording_id": "bio-cap-draft-002:born_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcap.inf@0000012a"
+      ],
+      "source_raw_sha256": "0b7d7eeee74580766311d9a3f826037085d958da34394d03899d678a0414147f",
+      "draft_prose": "출생:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-cap-draft-001:born_label"
+    },
+    {
+      "context_unit_id": "cap_bio_context_002/born_value",
+      "wording_id": "bio-cap-draft-002:born_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcap.inf@00000140"
+      ],
+      "source_raw_sha256": "50716ba9c355167b625b0706e8a14ae2bad2b449baff17da4f2f43a494eca740",
+      "draft_prose": "소띠.",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-cap-draft-001:born_value"
+    },
+    {
+      "context_unit_id": "cap_bio_context_002/sign_label",
+      "wording_id": "bio-cap-draft-002:sign_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcap.inf@0000016e"
+      ],
+      "source_raw_sha256": "ca553a3d63a780fdd9526596cc50c2591574c06a0ab4fa8254e7304b3df1c874",
+      "draft_prose": "별자리:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-cap-draft-001:sign_label"
+    },
+    {
+      "context_unit_id": "cap_bio_context_002/sign_value",
+      "wording_id": "bio-cap-draft-002:sign_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcap.inf@00000184"
+      ],
+      "source_raw_sha256": "c050aafe2623d42dc1b02f6eb3469840ae4ee3712a3aa09f5ed421b0d4926e63",
+      "draft_prose": "게자리.",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-cap-draft-001:sign_value"
+    },
+    {
+      "context_unit_id": "cap_bio_context_002/hobbies_label",
+      "wording_id": "bio-cap-draft-002:hobbies_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcap.inf@000001a2"
+      ],
+      "source_raw_sha256": "315a0388506eeeb5d4993f7042e8f63db4dc39aeba382d384dfead28019a4b5d",
+      "draft_prose": "취미:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-cap-draft-001:hobbies_label"
+    },
+    {
+      "context_unit_id": "cap_bio_context_002/hobbies_value",
+      "wording_id": "bio-cap-draft-002:hobbies_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcap.inf@000001be",
+        "front_end_en/specialcasttextcap.inf@0000020c"
+      ],
+      "source_raw_sha256": "cb057f4e828d7aad27f39dab8e10c1a2fdff3e743921693ec739816843a2595c",
+      "draft_prose": "먹기, 아이 돌보기, TV 보기, 레슬링.",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-cap-draft-001:hobbies_value"
+    },
+    {
+      "context_unit_id": "cap_bio_context_002/possession_label",
+      "wording_id": "bio-cap-draft-002:possession_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcap.inf@00000228"
+      ],
+      "source_raw_sha256": "e801f7707dad968953b3ab60d543bea14168978a0fb4aa18dd3ff1cc17c6e746",
+      "draft_prose": "세상에서 가장 소중한 소유물:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-cap-draft-001:possession_label"
+    },
+    {
+      "context_unit_id": "cap_bio_context_002/possession_value",
+      "wording_id": "bio-cap-draft-002:possession_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcap.inf@00000276"
+      ],
+      "source_raw_sha256": "46b9f6a1db401678661edc8b35805c2627f195d07fb1c2ff8cf8c61854d23c40",
+      "draft_prose": "망토.",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-cap-draft-001:possession_value"
+    },
+    {
+      "context_unit_id": "cap_bio_context_002/film_history_label",
+      "wording_id": "bio-cap-draft-002:film_history_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcap.inf@00000290"
+      ],
+      "source_raw_sha256": "644d075b0461fe843d57515ead7a4cb6ffe95956dc81cda7474b9480c9c451e2",
+      "draft_prose": "영화 경력:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-cap-draft-001:film_history_label"
+    },
+    {
+      "context_unit_id": "cap_bio_context_002/film_history_value",
+      "wording_id": "bio-cap-draft-002:film_history_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcap.inf@000002b6",
+        "front_end_en/specialcasttextcap.inf@000002fe",
+        "front_end_en/specialcasttextcap.inf@00000340",
+        "front_end_en/specialcasttextcap.inf@00000386",
+        "front_end_en/specialcasttextcap.inf@000003ca",
+        "front_end_en/specialcasttextcap.inf@00000412",
+        "front_end_en/specialcasttextcap.inf@00000452",
+        "front_end_en/specialcasttextcap.inf@0000049c",
+        "front_end_en/specialcasttextcap.inf@000004e8",
+        "front_end_en/specialcasttextcap.inf@00000532",
+        "front_end_en/specialcasttextcap.inf@00000574",
+        "front_end_en/specialcasttextcap.inf@000005b4",
+        "front_end_en/specialcasttextcap.inf@000005f4",
+        "front_end_en/specialcasttextcap.inf@00000636",
+        "front_end_en/specialcasttextcap.inf@0000066e",
+        "front_end_en/specialcasttextcap.inf@000006b4",
+        "front_end_en/specialcasttextcap.inf@000006e6",
+        "front_end_en/specialcasttextcap.inf@00000720"
+      ],
+      "source_raw_sha256": "c41f00bb3155d5b9bb7a076ea860eb68855681b4c36985c7f938a5335f4a19f8",
+      "draft_prose": "캡틴 원톤이 지금까지 출연한 유일한 장편영화는 스페인의 눈 덮인 산에서 촬영한 액션 영화 \"캡틴 원톤 대 랑고스타 옴브레\"다. 그는 본인 역으로 주연을 맡았다. 영화 속 원톤은 경쟁자를 무찌르지 못하면 영원토록 가차 없이 꼬집혀야 한다. TV에서는 \"유포리아 엠포리엄 밤비노 아워\"에 특별 손님으로, 인기 실화 범죄 프로그램 \"모티포\"에 \"시체\" 역으로 출연했다. 캡틴 원톤은 TV 광고에서도 자주 보이는 인기 얼굴이다. \"때에도 정의의 심판을!\"이라는 문구의 모스타 코스타 울트라 세제 광고에서 대표 홍보 모델로도 활동한다.",
+      "questions": [
+        "상대 이름 Langosta-Hombre와 TV·제품명은 미승인 음역이다. 꼬집기 농담의 상대 정체를 집게 괴물 등으로 단정하지 않았다.",
+        "대표 홍보 모델은 광고 맥락의 spokesman 후보다. 회사의 법적 대변인이나 소유자로 해석하지 않는다.",
+        "때에도 정의의 심판을!은 광고 말장난의 의역 후보다. 제목·제품명·문체는 여전히 사람 검토가 필요하다."
+      ],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED",
+      "supersedes_wording_id": "bio-cap-draft-001:film_history_value"
+    }
+  ],
+  "logical_units": 13,
+  "source_physical_rows": 47,
+  "physical_rows_selected_for_product_build": 0,
+  "source_reflow_performed": false,
+  "source_controls_preserved_in_context": true,
+  "prose_contains_runtime_controls": false,
+  "consumer_followup": "work/analysis/character_bio_consumer_001.json",
+  "independent_review": "pending_for_revision_002",
+  "human_approval": false,
+  "distribution_eligible": false,
+  "runtime_verified": false,
+  "selected_for_build": false,
+  "known_gates": [
+    "Original bytes, source row IDs, control declarations, blank rows and CRLF remain untouched.",
+    "Logical prose is not a runtime row or insertion input; explicit renderer-aware layout is separate.",
+    "Names of roles and fictional films, wordplay, cultural adaptation and narrator register are unapproved.",
+    "No canonical translation, INF, JAM, font or ISO is changed."
+  ],
+  "previous_draft": "workspace/text/translation/bio_cap_draft_001.json",
+  "previous_draft_sha256": "d8c37260f8e3c530b51773474fe25a368458c8151230ec729cb1421d1f15bd8a",
+  "previous_authored_input": {
+    "authored_input": "workspace/text/translation/bio_luc_cap_authored_001.json",
+    "authored_input_sha256": "5a46bfa46423951dd010097c55437179a5e3191142cf9580cd3cd3e6f6dc8c30"
+  },
+  "revision_source": "workspace/scripts/revise_cap_chi_biographies_002.py",
+  "revision_source_sha256": "358b26df3d312305d15221b180db7a967c4a435c430e306ad7af34026ef9fbfc",
+  "revision_rationale": "독립 검토의 as himself를 본인 역으로 명확히 했고, rival에 없던 숙적의 오랜 원한 뉘앙스를 제거했다. spokesman의 대표 홍보 역할을 보완했다."
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-11-08T05:42:42.816319+00:00",
+  "author": "Parent localization worker; one individually authored wording shared by two visually confirmed equivalent source representations, not corpus transformation",
+  "scope": "One disc-error wording, two physical representations; actual consumer paths remain to be traced before design/selection",
+  "entries": [
+    {
+      "id": "loader_en.group:loader_en.txd:load_error",
+      "source_png": "work/graphics_text_population_002/decoded/080_001_load_error.png",
+      "source_png_sha256": "69057bea9755e2abd1366b86bfc45f340487e6b3f4a76c557c563c0ff6424da0",
+      "rgba_sha256": "72c08f6c121237af4914b71eb99f97b34f1e6fc6e5581e3894306fb5a1d3e570",
+      "dimensions": [
+        512,
+        256
+      ],
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "source_text_transcription": "There is a problem with the disc you are using.\nIt may be dirty or damaged.",
+      "draft_text": "사용 중인 디스크에 문제가 있습니다.\n디스크가 더럽거나 손상되었을 수 있습니다.",
+      "visual_review": "Parent individually opened original-derived full-size PNG and confirmed both source sentences.",
+      "state": "individually_authored_unreviewed_development_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "loadfail/load_error_en.png",
+      "source_png": "work/disc_error_context_001/source_load_error_en.png",
+      "source_png_sha256": "b70b291fbdb51448501c9e3b440bb24e867df96b932b286089f6aec9c3cd2f45",
+      "rgba_sha256": "e7b820d1844d309578e1fda7b3bb4dc2063d2389b511eb120347ce9bc055b933",
+      "dimensions": [
+        512,
+        256
+      ],
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "source_text_transcription": "There is a problem with the disc you are using.\nIt may be dirty or damaged.",
+      "draft_text": "사용 중인 디스크에 문제가 있습니다.\n디스크가 더럽거나 손상되었을 수 있습니다.",
+      "visual_review": "Parent individually opened original-derived full-size PNG and confirmed both source sentences.",
+      "state": "individually_authored_unreviewed_development_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    }
+  ],
+  "semantic_rationale": "Preserves present problem and may-be dirty/damaged uncertainty. Does not claim certain damage, ask user to delete saves, or invent troubleshooting instructions. Formal neutral system-message register is a development proposal. Newline reproduces sentence boundary only, not established final layout.",
+  "source_identity": "work/disc_error_context_001/source_identity.json",
+  "native_identity": "work/remaining_translation_inventory_001/graphics_physical_inventory_1737.json asset80 ordinal1",
+  "runtime_status": "NOT_RUN; do not induce I/O errors or corrupt a game to test",
+  "limits": [
+    "This is not a patch or font/layout selection.",
+    "Raw PNG and BC3 native decoder equivalence/consumer scope must be checked separately.",
+    "Do not overwrite original loading logo, container siblings, frozen inventory or source."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "profile_id": "kung-fu-chaos-local-survey-001",
+  "status": "survey_only",
+  "game": {
+    "title": "Kung Fu Chaos",
+    "platform": "Xbox",
+    "basis": "user_statement"
+  },
+  "source": {
+    "size_bytes": 3478323200,
+    "sha256": "3056e92c978abe7a3473b1f4d2833f00437c689690c853487583d74f1c8680f2"
+  },
+  "revision": null,
+  "region": null,
+  "languages": null,
+  "product_build_supported": false,
+  "notes": "Survey-only source identity with observed XDVDFS/XBE metadata. Product revision support, full language scope and rebuilt runtime behavior remain unverified.",
+  "observed_metadata": {
+    "disc_representation": "XDVDFS base 0; ISO9660 primary descriptor also present",
+    "sector_size": 2048,
+    "root_sector": 264,
+    "root_directory_bytes": 10308,
+    "xbe_title": "Kung Fu Chaos",
+    "title_id": "4D530031",
+    "certificate_version": 5,
+    "region_mask": 3,
+    "main_xbe_sha256": "ebdd732d77ee72058cbf69fbcc2b9426286e4a1f3a7c50a9fb19a1b5b8b95635",
+    "observed_language_assets": [
+      "en",
+      "fr",
+      "de"
+    ],
+    "evidence": "work/analysis/disc_inventory.json"
+  }
+}

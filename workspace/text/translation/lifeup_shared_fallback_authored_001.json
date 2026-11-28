@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-08T06:37:46.115092+00:00",
+  "asset": "hud_lifeup",
+  "source_exact": "LIFE UP!",
+  "target_exact": "생명 증가",
+  "author": "Project localization worker, exact user-proposed common wording",
+  "user_evidence": {
+    "message_id": "Sentinel_0b06e8df94a48191af29e2ff192e1601",
+    "quote": "구분 안되면 생명 증가로 통일하면 될 듯",
+    "scope": "Conditional fallback if safe differentiation cannot be established."
+  },
+  "decision": "Use the authorized shared label because the optional code-based two-cell distinction has not met the full machine-code validation gate. Preserve that experimental work, but do not select it. This is not a claim of an observed game defect in that code.",
+  "semantic_scope": {
+    "zero_rule_branch": "Original stock+1 effect, unchanged",
+    "nonzero_rule_branch": "Original energy increase/clamp effect, unchanged",
+    "common_label": "User intentionally accepts broader shared wording for both contexts; do not globally rename unrelated stock/energy terminology."
+  },
+  "punctuation": "Exact user-supplied phrase without added exclamation mark. Original source remains preserved above.",
+  "presentation": {
+    "width": 128,
+    "height": 32,
+    "original_descriptor": true,
+    "original_uvs": true,
+    "one_native_replacement": true,
+    "new_xbe_code": false,
+    "reference_style": "Existing Galmuri11 Bold source-informed white/purple gradient, outline/shadow; render/fit and decoded art still to review."
+  },
+  "states": {
+    "wording_authorized_conditional_fallback": true,
+    "fallback_condition_decision_recorded": true,
+    "art_human_approved": false,
+    "selected_for_build": false,
+    "runtime": "NOT_RUN",
+    "distribution_eligible": false
+  },
+  "evidence_paths": [
+    "work/lifeup_rule_scope_001",
+    "work/lifeup_inplace_review_002/REPORT.md",
+    "work/dsound_reference_classification_001/REPORT.md",
+    "work/lifeup_code_candidate_001/REPORT.md"
+  ],
+  "supersedes_for_new_development_selection_only": "Two-cell128x64 atlas is not selected; originalfiles and priorproposals preserved."
+}

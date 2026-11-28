@@ -1,0 +1,137 @@
+"""File-only preparation. Import/default CLI are inert. No live CLI is provided.
+Future run_once requires trusted in-process scope/preparation verifier supplied
+by the operator after final review; files alone cannot authorize execution.
+"""
+from pathlib import Path
+import json
+ROOT = Path(__file__).resolve().parent
+
+def dry_run():
+    return json.loads((ROOT / 'READINESS.json').read_text(encoding='utf-8-sig'))
+
+def validate_files_before_launch():
+    """File-only real input checks. Does not probe processes, endpoints or UI."""
+    import hashlib, struct, tomllib
+    ready=dry_run(); instance=Path(ready['paths']['root'])
+    identities=set()
+    for item in json.loads((ROOT/'PREPARED_ASSETS.json').read_text()):
+        p=Path(item['destination'])
+        if instance not in p.parents:raise RuntimeError('Non-private input')
+        for a in (p,*p.parents):
+            if a.lstat().st_file_attributes & 0x400:raise RuntimeError('Reparse alias')
+        st=p.stat()
+        if st.st_nlink!=1 or (st.st_dev,st.st_ino) in identities:raise RuntimeError('File alias')
+        identities.add((st.st_dev,st.st_ino))
+        with p.open('rb') as f:actual=hashlib.file_digest(f,'sha256').hexdigest()
+        if actual!=item['sha256'] or st.st_size!=item['size']:raise RuntimeError('Prepared input changed: '+str(p))
+    with (instance/'hdd.qcow2').open('rb') as f:h=f.read(104)
+    if h[:4]!=b'QFI\xfb' or struct.unpack_from('>Q',h,8)[0] or struct.unpack_from('>I',h,16)[0] or struct.unpack_from('>I',h,60)[0]:
+        raise RuntimeError('HDD backing/snapshot/format gate')
+    cfg=tomllib.loads((instance/'xemu.toml').read_text())
+    for key,name in [('bootrom_path','bootrom'),('flashrom_path','bios'),('hdd_path','hdd'),('eeprom_path','eeprom'),('dvd_path','iso')]:
+        if cfg['sys']['files'][key]!=ready['paths'][name]:raise RuntimeError('Config path mismatch')
+    for name in ['xemu.log','stdout.log','stderr.log','shader_cache_list']:
+        if (instance/name).exists():raise RuntimeError('Instance already used/output path exists')
+    return True
+
+def run_once(verify_current_scope_and_preparation):
+    # Future only. Callback checks current actual conversation scope and final
+    # independent file/path/storage review. It must not merely accept booleans.
+    import sys, time, uuid, subprocess, hashlib, traceback
+    from dataclasses import asdict
+    readiness = dry_run()
+    if readiness['blockers']:
+        raise RuntimeError('Preparation blockers remain; no launch: ' + repr(readiness['blockers']))
+    validate_files_before_launch()
+    approval = verify_current_scope_and_preparation(None, None)
+    required = {'message_id','transcript_sha256','approval_record','storage_record','preparation_record'}
+    if not required <= approval.keys() or not all(approval[k] for k in required):
+        raise RuntimeError('Current scoped authorization and actual preparation references required')
+    adapter = ROOT.parent / 'ending_rsp_discovery_adapter_001'
+    if hashlib.sha256((adapter/'PACKAGE_FREEZE.json').read_bytes()).hexdigest() != '95874cfb7ef9770d3d5269b092c7702fa0caff4b8880829161624207313be368':
+        raise RuntimeError('Adapter freeze changed')
+    for name, expected in json.loads((adapter/'PACKAGE_FREEZE.json').read_text())['files'].items():
+        if hashlib.sha256((adapter/name).read_bytes()).hexdigest()!=expected:
+            raise RuntimeError('Adapter component changed: '+name)
+    # Never reuse a cached module, even one claiming this same file path.
+    names=('discovery_adapter','windows_owned_transport')
+    if any(name in sys.modules for name in names):
+        raise RuntimeError('Discovery module already loaded; use a fresh controller interpreter')
+    import types
+    frozen=json.loads((adapter/'PACKAGE_FREEZE.json').read_text())['files']
+    for name in names:
+        filename=name+'.py'; source=(adapter/filename).read_bytes()
+        if hashlib.sha256(source).hexdigest()!=frozen[filename]:
+            raise RuntimeError('Pinned module changed before load')
+        module=types.ModuleType(name); module.__file__=str(adapter/filename)
+        sys.modules[name]=module
+        # Execute only the exact bytes just hashed, not an import search result.
+        exec(compile(source,str(adapter/filename),'exec'),module.__dict__)
+    from discovery_adapter import DedicatedPaths,OwnedInstance,ScopeEvidence,DISCOVERY_SCOPE,DiscoveryAttempt,EXE_SHA256
+    from windows_owned_transport import WindowsOwnedBroker,PreparationProof,_WindowsAPI
+    paths=DedicatedPaths(**readiness['paths']);port=readiness['port']
+    launch_id=uuid.uuid4().hex
+    argv=[paths.executable,'-config_path',paths.config,'-gdb',f'tcp:127.0.0.1:{port}']
+    record={'launch_id':launch_id,'argv':argv,'started_ns':time.time_ns(),'events':[],'cleanup':'not_started'}
+    record_path=ROOT/('runtime_'+launch_id+'.json')
+    def save():
+        # Evidence persistence must never prevent owned-process cleanup. If the
+        # disk is unavailable, the caller still receives these failures in memory.
+        try:
+            record_path.write_text(json.dumps(record,indent=2,default=lambda v: {'hex':v.hex()} if isinstance(v,bytes) else str(v)),encoding='utf-8')
+            return True
+        except BaseException as error:
+            record.setdefault('record_write_failures',[]).append({
+                'error':repr(error),'cleanup_at_failure':record.get('cleanup'),
+                'time_ns':time.time_ns()})
+            return False
+    p=None;identity=None;attempt=None;api=None
+    try:
+        with open(Path(paths.root)/'stdout.log','xb') as out,open(Path(paths.root)/'stderr.log','xb') as err:
+            # No shell, hidden-window claim, desktop reassignment or user process adoption.
+            record['events'].append('launch_attempted');save()
+            p=subprocess.Popen(argv,cwd=paths.root,stdin=subprocess.DEVNULL,stdout=out,stderr=err,close_fds=True)
+            api=_WindowsAPI()
+            identity=api.process_identity(p)
+            if identity[0]!=p.pid or identity[2].casefold()!=paths.executable.casefold() or api.executable_sha256(identity[2])!=EXE_SHA256:
+                raise RuntimeError('Fresh retained launch identity mismatch')
+            record['identity']=list(identity);save()
+            instance=OwnedInstance(launch_id,p.pid,identity[1],EXE_SHA256,'127.0.0.1',port,paths)
+            # A bounded startup grace is not a socket/port search or retry.
+            time.sleep(1)
+            current=verify_current_scope_and_preparation(p,instance)
+            if current!=approval:raise RuntimeError('Scope or preparation changed')
+            now=time.time_ns()
+            ticket=ScopeEvidence(approval['message_id'],approval['transcript_sha256'],now,now+60_000_000_000,instance,DISCOVERY_SCOPE)
+            record['ticket']=asdict(ticket);save()
+            def verify(process,evidence,digest):
+                if process is not p or evidence is not ticket or verify_current_scope_and_preparation(p,instance)!=approval:
+                    raise RuntimeError('Scope/preparation/retained launch mismatch')
+                return PreparationProof(instance,digest,approval['approval_record'],str(record_path),approval['storage_record'],time.time_ns(),'runtime',True,False,True)
+            attempt=DiscoveryAttempt(WindowsOwnedBroker(p,verify),ticket)
+            record['result']=attempt.run()
+    except BaseException as error:
+        if p is None and 'launch_attempted' in record['events']:record['cleanup']='launch_creation_outcome_uncertain_no_retained_handle'
+        record['error']=repr(error);record['exception_chain']=traceback.format_exc()
+    finally:
+        if attempt is not None:record['discovery_events']=attempt.events
+        if p is not None:
+            try:
+                # terminate() uses this original Popen's retained handle, not PID lookup.
+                if p.poll() is None:
+                    actual=api.process_identity(p) if api is not None else None
+                    if identity is None or actual!=identity:raise RuntimeError('Cleanup identity uncertain; no termination issued')
+                    record['cleanup']='termination_attempted_on_verified_original_handle';save()
+                    p.terminate();p.wait(timeout=5)
+                record['exit_code']=p.returncode;record['cleanup']='owned_process_exit_observed'
+                p._handle.Close()
+                record['handle_closed']=True
+            except BaseException as error:
+                record['cleanup']='uncertain';record['cleanup_error']=repr(error)
+        record['completed_ns']=time.time_ns();save()
+    return record
+
+if __name__=='__main__':
+    import sys
+    if len(sys.argv)!=1:raise SystemExit('No live CLI. All arguments rejected.')
+    print(json.dumps(dry_run(),indent=2))

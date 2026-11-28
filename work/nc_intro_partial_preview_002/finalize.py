@@ -1,0 +1,17 @@
+import pathlib,json,hashlib,sys
+P=pathlib.Path(r'G:\Downloads\Korean Traslate Project\Games\Kung Fu Chaos');O=pathlib.Path(__file__).parent;B=P/'work/nc_intro_partial_preview_001';sys.path.insert(0,str(P/'work/local_asr_tooling_001/venv/Lib/site-packages'))
+import av
+sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+frozen=json.loads((B/'artifact_manifest.json').read_text('utf-8'))
+for name,m in frozen.items():assert sha(B/name)==m['sha256'],name
+v=json.loads((O/'verification.json').read_text('utf-8'));old=json.loads((B/'verification.json').read_text('utf-8'))
+for cue in old['cues']:assert cue==next(c for c in v['cues'] if c['cue_id']==cue['cue_id'])
+def a_packets(path):
+ c=av.open(str(path));data=[(p.pts,p.dts,p.duration,str(p.time_base),hashlib.sha256(bytes(p)).hexdigest()) for p in c.demux(audio=0) if p.size];c.close();return data
+assert a_packets(B/'nc_intro_partial_review.mp4')==a_packets(O/'nc_intro_partial_review.mp4')
+v['previous_preview_all_manifest_files_unchanged']=True;v['existing_five_cue_frame_masks_identical']=True;v['aac_packets_and_timing_identical_to_preview001']=True
+v['visual_review']={'method':'Actual decoded MP4 individual screenshots at 5.005s, 21.521s and 10.010s plus entire actual contact sheet inspected','seven_cues_seen':True,'held_group3_blank_seen':True,'new_glyphs_complete_and_no_clipping_seen':True,'normal_speed_playback_or_listening':False}
+(O/'verification.json').write_text(json.dumps(v,ensure_ascii=False,indent=2),'utf-8')
+files={p.name:{'bytes':p.stat().st_size,'sha256':sha(p)} for p in O.iterdir() if p.is_file() and p.name!='artifact_manifest.json'}
+(O/'artifact_manifest.json').write_text(json.dumps(files,ensure_ascii=False,indent=2),'utf-8')
+for name in ['nc_intro_partial_review.mp4','검토안내.txt','actual_preview_contact_sheet.jpg']:print(name,files[name])

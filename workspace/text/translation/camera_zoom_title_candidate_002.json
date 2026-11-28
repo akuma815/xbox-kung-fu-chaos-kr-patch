@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "draft_id": "camera-zoom-title-candidate-002",
+  "purpose": "Single contextual correction of an unapproved existing camera option title, not a bulk prose transformation.",
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "context_package": "work/settings_control_context_001/context.json",
+  "context_package_sha256": "704ac3683691987f846d68d4c3db7edc18be1ef4e2f092fba122469e47789b11",
+  "entries": [
+    {
+      "id": "global_en:IDS_ZOOM_CAMERA_TITLE",
+      "draft_text": "카메라 줌",
+      "supersedes_unapproved_wording_id": "ui-settings-draft-001:global_en:IDS_ZOOM_CAMERA_TITLE",
+      "questions": [
+        "The source title is Zoom Camera. Its AllowCameraZoom boolean and identical YES/NO subtitle explicitly allow the camera to go in and out. The previous 카메라 확대 title names only enlargement. 카메라 줌 preserves the two-direction scope without inventing a manual zoom control or slider.",
+        "This is a single whole-record author revision in response to independent review. Current catalog014, previous draft files and fixed667 ISO004 remain unchanged. That trial still contains the narrower old title; its static artifact pass is not a semantic release pass.",
+        "Wording selection, Korean loanword preference, presentation and runtime remain unapproved. This candidate adds no unique source ID and is not selected into a product build."
+      ]
+    }
+  ],
+  "state": "in_progress_unapproved",
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "human_approval": "not_received",
+  "independent_review": "pending",
+  "explicit_supersession_for_future_draft_catalog": [
+    {
+      "id": "global_en:IDS_ZOOM_CAMERA_TITLE",
+      "prior_wording_id": "ui-settings-draft-001:global_en:IDS_ZOOM_CAMERA_TITLE",
+      "new_wording_id": "camera-zoom-title-candidate-002:global_en:IDS_ZOOM_CAMERA_TITLE",
+      "prior_draft_path": "workspace/text/translation/ui_settings_draft_001.json",
+      "prior_draft_sha256": "8fc43be0376999e912981dee9a8dcd95e9f0193ab1d0ff53be537b7af7868798"
+    }
+  ]
+}

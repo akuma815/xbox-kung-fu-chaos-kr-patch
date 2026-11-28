@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "draft_id": "level-titanic-dino-instructions-draft-001",
+  "purpose": "serialize_exact_authored_level_instructions",
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "context_package": "workspace/text/reports/level_titanic_dino_instructions_001/context.json",
+  "authored_path": "workspace/text/translation/level_titanic_dino_instructions_authored_001.json",
+  "authored_sha256": "4793e3966411dcf3cc180c139cd9bc2a3dd8cae1bc01b2e3c4bce487757a1e38",
+  "entries": [
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_TITANIC_MF",
+      "draft_text": "가라앉는 여객선의 갑판을 올라가며 싸워라!\\n미끄러져 오는 물건을 피하고 물에 빠지지 마라!\\n적에게 물건을 던져라! 마지막 구명보트에서 싸워라!"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_TITANIC_DS",
+      "draft_text": "미끄러운 빙산에서 동료 배우들을 밀어 떨어뜨려라!\\n잘못 들이받으면 너도 빙산에서 미끄러져 떨어진다!\\n공격 \\a를 누르면 더 세게 들이받을 수 있다!"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_TITANIC_CS",
+      "draft_text": "물에 빠진 배우들을 구해라!\\n구명튜브를 던져 줘라!\\n장난꾸러기 물개를 피해라!\\n\\n\\g를 눌러 물에 빠진 배우들에게 구명튜브를 던져라!\\n\\n물에 빠진 배우 35명을 구하면 별 3개!\\n물에 빠진 배우 50명을 구하면 별 5개!"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_DINO_MF",
+      "draft_text": "폭주하는 뗏목 위에서 싸우며 물에 빠지지 마라!\\n강은 위험하다! 피라냐가 네 살을 뜯어 먹는다!\\n분노한 특별 출연자 티라노사우루스 렉스를 조심해라!"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_DINO_DS",
+      "draft_text": "가라앉는 수련 잎 위에서 싸우며 물에 빠지지 마라!\\n작은 식인 물고기는 순식간에 네 살을 뜯어 먹는다!\\n큰 식인 물고기는 너를 통째로 삼킨다!"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_DINO_CS",
+      "draft_text": "기어오르는 거대 물고기에게 잡아먹히지 마라!\\n거북이를 던져 물고기의 머리를 맞혀라!\\n\\n\\g를 눌러 거북이를 집어라!\\n\\g를 다시 눌러 거북이를 던져라!\\n\\j를 눌러 덤벼드는 거북이를 뛰어넘어라!\\n\\n거북이로 물고기를 7번 맞히면 별 3개!\\n거북이로 물고기를 14번 맞히면 별 5개!"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_TITANIC_MF",
+      "draft_text": "가라앉는 여객선의 갑판을 올라가며 싸워라!\\n미끄러져 오는 물건을 피하고 물에 빠지지 마라!\\n적에게 물건을 던져라! 마지막 구명보트에서 싸워라!\\n\\n이 스테이지의 통과 조건:\\n별 3개 이상을 받고 촙 & 스틱스를 물리쳐라!\\n\\n힌트: 보스가 점점 강해질수록\\n필살기를 아껴 뒀다가 보스를 상대해라!"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_TITANIC_DS",
+      "draft_text": "미끄러운 빙산에서 닌자들을 밀어 떨어뜨려라!\\n잘못 들이받으면 너도 빙산에서 미끄러져 떨어진다!\\n공격 \\a를 누르면 더 세게 들이받을 수 있다!\\n\\n별 3개 이상을 받아야 이 스테이지를 통과한다!\\n\\n힌트: \\a로 적을 피해\\n빙산 위에 계속 버틸 수도 있다!"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_DINO_MF",
+      "draft_text": "폭주하는 뗏목 위에서 싸우며 물에 빠지지 마라!\\n강은 위험하다! 피라냐가 네 살을 뜯어 먹는다!\\n분노한 특별 출연자 티라노사우루스 렉스를 조심해라!\\n\\n이 스테이지의 통과 조건:\\n별 3개 이상을 받고 손오공을 물리쳐라!\\n\\n힌트: 강에 빠지면 최대한 빨리\\n뗏목 위로 다시 뛰어올라라!\\n"
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_DINO_DS",
+      "draft_text": "가라앉는 수련 잎 위에서 싸우며 물에 빠지지 마라!\\n작은 식인 물고기는 순식간에 네 살을 뜯어 먹는다!\\n큰 식인 물고기는 너를 통째로 삼킨다!\\n\\n별 3개 이상을 받아야 이 스테이지를 통과한다!!\\n\\n힌트: 물에 빠지면 모든 버튼을 마구 누르고\\n왼쪽 스틱을 최대한 빨리 흔들어라!"
+    }
+  ],
+  "state": "in_progress_unapproved",
+  "human_approval": "not_received",
+  "independent_review": "pending",
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "runtime_verified": false
+}

@@ -1,0 +1,11 @@
+# Diagnostic trial002 integration: PREPARED_NOT_RUN
+
+Copied only source, tests and dependency manifests from consumed trial001. No001 instance, HDD, EEPROM, portable configuration, runtime output or authorization was copied or edited. The entry protocol, discovery adapter and Windows owned transport remain byte-identical to001. The controller lease identifies trial002.
+
+The diagnostic probe is the exact independently accepted en_step_diagnostic_001 probe, SHA256 d949be25cab3a38403b57574bec0c84d37d4bf1310518fefc30667cdec7d554b, bound to candidate freeze7af282ff5e28a6e6935f918bb35c4653785e8c47356ef91766da2fa449a74cfe. It retains already-received bounded control replies and the same seven registers already fetched. No commands, reads, retry, recovery, step behavior, breakpoints or timing budgets were added. stop_validated means stop-frame shape and vCPU token validated, not expected PC or successful instruction stepping.
+
+The new owner detaches a deep copy of the entry protocol result immediately after the owned entry attempt. It normalizes that runtime record without altering the protocol result handed to arm_en. Actual owned entry success is recorded as ENTRY_IDENTITY_REMOVAL_OBSERVED, while pure EntryProbe remains synthetic. The nested byte validator is observed_unattested and runtime_provenance_attested remains false. Entry cleanup_required follows actual retained-process cleanup even on prehandoff failure. No previous raw results were rewritten.
+
+69 synthetic tests passed in INTEGRATION_TEST_RESULTS.txt: entry9, protocol22, diagnostic5, launch budget8, owned broker9, same-channel chain6, owner orchestration8, provenance2. Orchestration fakes cover prehandoff failure, initial/transient/later evidence-write failure, identity API failure, final clock failure and retained cleanup.117 flat dependency path-to-hash pins were verified.
+
+No emulator, socket, native API, UI, input, audio, guest execution or activation was performed. No current authorization or trial markers were created. Fresh-instance preparation, final package freeze and independent binding remain parent-owned. A later actual trial requires a new concrete authorization; this code does not reuse trial001 permission. The launch-to-cleanup bound remains90 seconds, with the existing10-second cleanup reserve and no retry/reconnect.

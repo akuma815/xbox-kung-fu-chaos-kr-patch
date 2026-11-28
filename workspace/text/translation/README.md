@@ -1,0 +1,1 @@
+ko_strings.json이 주 영어 문자열 표 1,115개의 번역 원장입니다. 현재 모두 untranslated이며 번역문은 비어 있습니다. 원문은 ../source/global_en_strings.json에만 보존하고 stable ID와 기준선 해시로 연결합니다. 사용자 편집을 덮어쓰지 않으며, 게임 소비자·제어 토큰·폰트 검증 전에는 제품 빌드에 넣지 않습니다.

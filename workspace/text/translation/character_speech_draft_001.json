@@ -1,0 +1,2722 @@
+{
+ "schema_version": 1,
+ "draft_id": "character-speech-draft-001",
+ "created": "2026-11-15",
+ "scope": "Character / monk voice lines (everything except ang_*, end_*, grunts) confirmed in the 2026-11-15 character listening review (488 confirmed + 2 hold = 490)",
+ "english_source": {
+  "export": "work/character_speech_listen_review_001/exports/character_speech_review_20261115_2220.json",
+  "exported_at": "2026-11-15T13:20:30.453Z",
+  "items_sha256": "e5d17f6bfe3bb650e89d136d4f61d8ee88959c85275aa13b89e39597e9a29214",
+  "transcripts_sha256": "f53090c115f8a2cc4b99c171a479630221e4f71e213c18e878fe4803e7ee26f8",
+  "basis": "user listening review; en below = confirmed_english (ste_bat_statst_05 shortened, see en_note)"
+ },
+ "state": "draft_for_runtime_check",
+ "human_approval": "not_received",
+ "voice": {
+  "rule": "어눌한 한국어 흉내 없음. 원문의 엉터리 영어는 뜻이 통하는 범위에서 살리고, 의미가 무너지는 곳은 check에 적었다.",
+  "cap": "캡틴 원톤: 유쾌한 반말, 아미고/무차초/알았지? 유지",
+  "chi": "손오공: 거창한 고어체(~노라, ~로다)",
+  "cho": "촙: 짧고 딱딱한 무사 말투(~다!)",
+  "lam": "마스터 쇼-유: 노인 하게체(~라네, ~하네, 자네)",
+  "luc": "루시 캐논: 시원시원한 반말, baby=자기, sucka=얼간이, punk=애송이",
+  "mon": "스님: 훈련 자막과 같은 해라체(~하라!), 게임 용어(방어/조롱/넘어뜨리기/강한 공격/빠른 공격/달리기 공격/스핀 어택/필살기/반격)",
+  "nin": "닌자: 거만하고 장황한 말투(~이다, ~느냐)",
+  "spa": "캔디: 배우 티 내는 발랄한 반말",
+  "ste": "샤오 팅: 감독 대사와 같은 자기 과시형 반말",
+  "xui": "쉬탄: 복수심 가득한 거친 반말(~겠다!)"
+ },
+ "terminology_notes": {
+  "Captain Wonton/Juan Tan": "캡틴 원톤",
+  "Master Shou Yu": "마스터 쇼-유",
+  "Monkey": "손오공(원숭이로 부를 때는 원숭이)",
+  "Candy": "캔디",
+  "Sweet and Sour": "새콤달콤 (쉬탄)",
+  "Shao/Xiao Ting": "샤오 팅",
+  "El Capitano": "엘 카피타노",
+  "balls of power": "힘의 구슬"
+ },
+ "lines": [
+  {
+   "id": "cap_bat_statsc_01",
+   "en": "Now that is one heck of a something!",
+   "ko": "이야, 이거야말로 엄청난 뭔가야!"
+  },
+  {
+   "id": "cap_bat_statsc_02",
+   "en": "I'M ALMOST SORRY, AMIGO! HAHAHAHAHA!",
+   "ko": "미안할 뻔했잖아, 아미고! 하하하!",
+   "ko_draft1": "미안할 지경이야, 아미고! 하하하하하!",
+   "review2": "기존 스크립트 윤문"
+  },
+  {
+   "id": "cap_bat_statsc_03",
+   "en": "Oh la la, you're full of fire, aren't you?",
+   "ko": "오 랄라, 너 아주 불타오르는구나?"
+  },
+  {
+   "id": "cap_bat_statsc_04",
+   "en": "Heartburn is a tougher fight, muchacho.",
+   "ko": "속쓰림이 더 힘든 상대야, 무차초."
+  },
+  {
+   "id": "cap_bat_statsc_05",
+   "en": "I may have underwear on the outside, but I'm not stupid.",
+   "ko": "팬티를 겉에 입었어도 바보는 아니라고."
+  },
+  {
+   "id": "cap_bat_statsc_06",
+   "en": "I'm not fat, so I fight for two people!",
+   "ko": "난 뚱뚱한 게 아니야. 2인분으로 싸우는 거지!"
+  },
+  {
+   "id": "cap_bat_statsc_07",
+   "en": "Remember kids, always eat in school.",
+   "ko": "얘들아, 기억해. 학교에선 언제나 잘 먹어야 해.",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 패러디: 'stay in school(학교 꼭 다녀라)'를 비튼 말. 직역함"
+  },
+  {
+   "id": "cap_bat_statsc_08",
+   "en": "I feed this sandwich of knuckles to unjusticed mouths.",
+   "ko": "악당들 입에 주먹 샌드위치를 먹여 주지!",
+   "ko_draft1": "정의롭지 못한 입들에게 이 주먹 샌드위치를 먹여 주지.",
+   "review2": "말장난 후보"
+  },
+  {
+   "id": "cap_bat_statsc_09",
+   "en": "Holy moly, this spandex is a jiffy!",
+   "ko": "세상에, 이 쫄쫄이 때문에 살이 다 쓸리네!",
+   "ko_draft1": "세상에, 이 쫄쫄이 정말 끝내주는걸!",
+   "review2": "원문 재확인 필요 · 조건부 번역",
+   "decision": "의미 기준 확정(2026-11-28): chefe/jiffy -> chafe(살이 쓸리다)로 판단"
+  },
+  {
+   "id": "cap_bat_statsc_10",
+   "en": "I tell you, I'm super something!",
+   "ko": "정말이야, 난 슈퍼 뭔가야!"
+  },
+  {
+   "id": "cap_bat_statsc_11",
+   "en": "I don't have laser vision, so I glare at evildoers sternly.",
+   "ko": "레이저 눈빛이 없으니 악당들을 엄하게 노려보지."
+  },
+  {
+   "id": "cap_bat_statst_01",
+   "en": "We don't need no x-ray vision to see this coming!",
+   "ko": "이렇게 될 줄은 투시 능력 없이도 알았지!"
+  },
+  {
+   "id": "cap_bat_statst_02",
+   "en": "Without you and me, there is no us, eh amigos?",
+   "ko": "너랑 나 없이는 우리도 없어, 그렇지, 아미고들?"
+  },
+  {
+   "id": "cap_bat_statst_03",
+   "en": "Now let us sing some Kumbaya and hold hands, okay?",
+   "ko": "이제 다 같이 손잡고 쿰바야를 부르자, 알았지?",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 문화: 쿰바야(캠프 합창곡)를 그대로 둠"
+  },
+  {
+   "id": "cap_bat_statst_04",
+   "en": "You there would make some good sidekicks, no?",
+   "ko": "너희, 꽤 쓸 만한 조수가 되겠는데, 안 그래?"
+  },
+  {
+   "id": "cap_bat_statst_05",
+   "en": "EVIL DOORS BE DONE WITH, OKAY?",
+   "ko": "악당들은 끝장났어, 알았지?",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 원문 'EVIL DOORS'를 evildoers(악당)로 해석"
+  },
+  {
+   "id": "cap_bat_statst_06",
+   "en": "The truth hurts, but this hurts more.",
+   "ko": "진실은 아프지만, 이건 더 아프지."
+  },
+  {
+   "id": "cap_bat_statst_07",
+   "en": "Let us hold my chins up high, amigos! We won!",
+   "ko": "다들 내 턱들을 높이 들자고, 아미고들! 우리가 이겼어!"
+  },
+  {
+   "id": "cap_bat_statst_08",
+   "en": "We justice like we meant it, and we do.",
+   "ko": "우린 진심인 것처럼 정의를 실천했어. 진짜 진심이고."
+  },
+  {
+   "id": "cap_bat_statst_09",
+   "en": "Maybe now we can all wear matching outfits, eh amigos, eh?",
+   "ko": "이제 다 같이 단체복 맞춰 입을까, 응, 아미고들, 응?"
+  },
+  {
+   "id": "cap_bat_statst_10",
+   "en": "Now that's what I call brawning their brains!",
+   "ko": "이게 바로 머리통을 박살 낸다는 거지!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 원문 불확실: brawning 뜻 불명. '박살'로 의역"
+  },
+  {
+   "id": "cap_cha_statsc_01",
+   "en": "Dun-dun-dun-dun! Okay?",
+   "ko": "빠밤 빠밤! 알았지?"
+  },
+  {
+   "id": "cap_cha_statsc_02",
+   "en": "It's a wall, no a truck! No, it's a Captain Wonton!",
+   "ko": "벽이다! 아니, 트럭이다! 아니라니까, 캡틴 원톤이다!",
+   "ko_draft1": "벽이다! 아니, 트럭이다! 아니, 캡틴 원톤이다!",
+   "review2": "기존 스크립트 윤문"
+  },
+  {
+   "id": "cap_cha_statsc_03",
+   "en": "Able to leapfrog fire hydrants in two bounds! It's a me!",
+   "ko": "소화전쯤이야 두 번만 뛰면 넘지! 그게 바로 나다!",
+   "ko_draft1": "소화전을 두 번 만에 뛰어넘는다! 바로 나야!",
+   "review2": "말장난 번역 후보"
+  },
+  {
+   "id": "cap_cha_statsc_04",
+   "en": "When I want done, look for trouble! What you going to do?",
+   "ko": "이 원톤 님이 시비를 걸면, 넌 어쩔 건데?",
+   "ko_draft1": "내가 끝장내고 싶을 땐 문제를 찾아다니지! 어쩔 건데?",
+   "review2": "사용자 직접 수정 (character_translation_check_20261116_2227.json)"
+  },
+  {
+   "id": "cap_cha_statsc_05",
+   "en": "I am the captain of championship!",
+   "ko": "내가 바로 챔피언십의 캡틴이다!"
+  },
+  {
+   "id": "cap_cha_statst_01",
+   "en": "The adventures of El Capitano and his amigos!",
+   "ko": "엘 카피타노와 아미고들의 모험!"
+  },
+  {
+   "id": "cap_cha_statst_02",
+   "en": "We are the Pathmakers of justice, paved with dignity.",
+   "ko": "우리는 존엄으로 포장된 정의의 길잡이다."
+  },
+  {
+   "id": "cap_cha_statst_03",
+   "en": "And remember kids, any team is always more than one person.",
+   "ko": "그리고 기억해라, 얘들아. 팀은 언제나 한 명보다 많은 법이야."
+  },
+  {
+   "id": "cap_cha_statst_04",
+   "en": "Stand tall my team, and if you're short, stand on tippy toes.",
+   "ko": "당당히 서라, 내 팀이여. 키가 작으면 까치발이라도 들고."
+  },
+  {
+   "id": "cap_cha_statst_05",
+   "en": "That's right, kids! Always put the cry in crime!",
+   "ko": "잘 봐, 얘들아! 범죄자를 울보로 만드는 거야!",
+   "ko_draft1": "그렇지, 얘들아! 범죄자는 언제나 울려 줘야 해!",
+   "review2": "말장난 후보"
+  },
+  {
+   "id": "cap_longtaunt_02",
+   "en": "You're gonna have your hands full, beholding my glory!",
+   "ko": "내 영광을 바라보느라 정신없을 거다!"
+  },
+  {
+   "id": "cap_longtaunt_06",
+   "en": "Prepare to kiss the underwear of justice!",
+   "ko": "정의의 팬티에 입 맞출 준비나 해라!"
+  },
+  {
+   "id": "cap_longtaunt_07",
+   "en": "What goes up is a coming down.",
+   "ko": "올라간 건 내려오기 마련이지!"
+  },
+  {
+   "id": "cap_longtaunt_08",
+   "en": "ZIGGLING FOR JUSTICE!",
+   "ko": "정의를 위해 출렁출렁!",
+   "review2": "번역 유지 권장"
+  },
+  {
+   "id": "cap_shorttaunt_01",
+   "en": "Captain of Wonton!",
+   "ko": "캡틴 원톤이다!",
+   "review2": "이름 표기 검토"
+  },
+  {
+   "id": "cap_shorttaunt_02",
+   "en": "Glory for you!",
+   "ko": "너에게 영광을!"
+  },
+  {
+   "id": "cap_shorttaunt_03",
+   "en": "Super something!",
+   "ko": "슈퍼 뭔가!"
+  },
+  {
+   "id": "cap_shorttaunt_04",
+   "en": "It's just justice!",
+   "ko": "이건 그냥 정의야!"
+  },
+  {
+   "id": "cap_shorttaunt_05",
+   "en": "underwear of justice!",
+   "ko": "정의의 팬티!"
+  },
+  {
+   "id": "cap_shorttaunt_06",
+   "en": "HERE I GO!",
+   "ko": "간다!"
+  },
+  {
+   "id": "cap_shorttaunt_07",
+   "en": "Take this!",
+   "ko": "이거나 받아라!"
+  },
+  {
+   "id": "cap_shorttaunt_08",
+   "en": "This gonna hurt!",
+   "ko": "이거 아플걸!"
+  },
+  {
+   "id": "cap_sto_statsc_hard",
+   "en": "Okay! Bubbles on their way, brought to you by Beans, the hot tub fruit.",
+   "ko": "좋아, 거품 올라온다! 오늘의 협찬은 온탕의 과일, 콩!",
+   "ko_draft1": "좋아! 거품 올라간다. 협찬은 욕조의 과일, 콩!",
+   "review2": "원문 재확인 필요 · 광고 패러디",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 검토 후보 2차 반영(조건부): 뒤는 medium.en의 hot tub fruit를 따른 조건부 번역이다. 콩을 먹고 나온 거품을 욕조 거품 광고처럼 발표하는 농담으로 읽힌다. large-v3의 heart of fruit와 갈려 끝부분은 재청취가 필요하다."
+  },
+  {
+   "id": "cap_ui_bio",
+   "en": "Wrestler by day, justice avenger by rest of the day. Able to leap puddles in less than three steps. Faster than indigestion, stronger than weightlifting cattle. They call me Captain Juan Tan, okay?",
+   "ko": "낮에는 레슬러, 나머지 시간엔 정의의 복수자. 물웅덩이를 세 걸음도 안 돼 뛰어넘고, 소화불량보다 빠르며, 역도하는 소보다 강하지. 다들 날 캡틴 원톤이라 불러, 알았지?"
+  },
+  {
+   "id": "cap_var_statsc_01",
+   "en": "Okay, I guess bubbles you want bubbles you getting but it wasn't me",
+   "ko": "좋아, 거품을 원하면 거품을 줘야지. 근데 내가 그런 거 아니다?"
+  },
+  {
+   "id": "chi_bat_statsc_01",
+   "en": "Like the ill wind that blows from ill bowels, no one stands next to me!",
+   "ko": "탈 난 창자에서 부는 고약한 바람처럼, 아무도 내 곁에 서지 못하노라!"
+  },
+  {
+   "id": "chi_bat_statsc_02",
+   "en": "Hop hop hop like frothing savage rabbits, we will do unto all!",
+   "ko": "깡충깡충깡충, 거품 문 사나운 토끼처럼 모두에게 갚아 주리라!"
+  },
+  {
+   "id": "chi_bat_statsc_03",
+   "en": "A horse expends more energy lying down than standing up.",
+   "ko": "말은 서 있을 때보다 누워 있을 때 힘을 더 쓰는 법이로다."
+  },
+  {
+   "id": "chi_bat_statsc_04",
+   "en": "Monkey fall from heaven and crash onto unsuspecting noggins!",
+   "ko": "원숭이가 하늘에서 떨어져 방심한 머리통에 꽂히노라!"
+  },
+  {
+   "id": "chi_bat_statsc_05",
+   "en": "Chasing my tail is a challenge more contested!",
+   "ko": "차라리 내 꼬리 쫓기가 더 치열한 승부로다!"
+  },
+  {
+   "id": "chi_bat_statsc_06",
+   "en": "No one is braver, not even a tiger's dentist!",
+   "ko": "나보다 용감한 자는 없노라. 호랑이 치과 의사조차도!"
+  },
+  {
+   "id": "chi_bat_statsc_07",
+   "en": "Time flies like birds having fun. Fruit flies like bananas. Mmm.",
+   "ko": "시간은 신난 새처럼 날아가느니라. 바나나엔 초파리가 날아들지. 음!",
+   "ko_draft1": "시간은 신난 새처럼 날아가고, 초파리는 바나나를 좋아하노라. 음.",
+   "review2": "말장난 후보"
+  },
+  {
+   "id": "chi_bat_statsc_08",
+   "en": "I'm crazy! Crazy like a bee! Watch me buzz!",
+   "ko": "나 미쳤노라! 벌처럼 미쳤노라! 어디 한번 윙윙대 볼까?",
+   "ko_draft1": "나는 미쳤노라! 벌처럼 미쳤노라! 윙윙대는 걸 보아라!",
+   "review2": "말장난 번역 후보"
+  },
+  {
+   "id": "chi_bat_statsc_09",
+   "en": "Blessed is thee who sets on a bee, for thee will soon rise again!",
+   "ko": "벌 위에 앉는 자에게 복이 있나니, 곧 다시 일어설 것이니라!"
+  },
+  {
+   "id": "chi_bat_statsc_10",
+   "en": "I will bask in my own eminence, and like it!",
+   "ko": "나는 나의 위엄을 만끽하리라. 그것도 아주 즐겁게!"
+  },
+  {
+   "id": "chi_bat_statst_01",
+   "en": "We are more graceful and strong than surly pigeons!",
+   "ko": "우리는 성질 사나운 비둘기보다 우아하고 강하노라!"
+  },
+  {
+   "id": "chi_bat_statst_02",
+   "en": "There was room on my cloud for many!",
+   "ko": "내 구름에는 여럿이 탈 자리가 있었노라!"
+  },
+  {
+   "id": "chi_bat_statst_03",
+   "en": "We make you suck like anteaters with vacuums and black holes!",
+   "ko": "청소기와 블랙홀을 든 개미핥기처럼 너희를 빨아들여 형편없게 만들었노라!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 말장난: suck(빨아들이다/형편없다). 둘 다 넣어 길어짐"
+  },
+  {
+   "id": "chi_bat_statst_04",
+   "en": "Like arms of horny octopus, we cannot be controlled!",
+   "ko": "발정 난 문어 다리처럼 우리는 걷잡을 수 없노라!"
+  },
+  {
+   "id": "chi_bat_statst_05",
+   "en": "We are stronger than odor of sloth armpits!",
+   "ko": "우리는 나무늘보 겨드랑이 냄새보다 강하노라!"
+  },
+  {
+   "id": "chi_bat_statst_06",
+   "en": "Trouble is afoot kicking many an ass!",
+   "ko": "말썽이 발을 들여 수많은 엉덩이를 걷어차고 있노라!"
+  },
+  {
+   "id": "chi_bat_statst_07",
+   "en": "Victory is ours to take, as a hawk takes unfortunate cock-roll from cock-house!",
+   "ko": "매가 닭장에서 불운한 수탉을 낚아채듯, 승리도 우리가 낚아채노라!",
+   "ko_draft1": "매가 닭장에서 불운한 수탉을 채 가듯, 승리는 우리가 가져가노라!",
+   "review2": "기존 스크립트 윤문"
+  },
+  {
+   "id": "chi_bat_statst_08",
+   "en": "Bones of glass and fists of stone, haha!",
+   "ko": "뼈는 유리, 주먹은 돌! 으하하!",
+   "ko_draft1": "뼈는 유리요 주먹은 돌이로다, 하하!",
+   "review2": "기존 스크립트 윤문"
+  },
+  {
+   "id": "chi_bat_statst_09",
+   "en": "OUR SUPERIOR STRENGTHS ARE THOSE OF ATHLETIC DRAGONS IN TANKTOPS!",
+   "ko": "우리의 월등한 힘은 민소매 입은 운동선수 용의 힘이로다!"
+  },
+  {
+   "id": "chi_bat_statst_10",
+   "en": "We are on fire! Do you smell the burning hair? Whee!",
+   "ko": "우리는 불타고 있노라! 털 타는 냄새가 나느냐? 이야호!"
+  },
+  {
+   "id": "chi_cha_statsc_01",
+   "en": "Who is it that will unbeneath me? Perhaps only that of impossible no one.",
+   "ko": "누가 감히 나를 넘어서겠느냐? 그런 불가능한 자는 아무도 없노라!",
+   "ko_draft1": "누가 감히 나를 넘어서겠느냐? 아마 불가능한 아무도 없으리라.",
+   "decision": "의미 기준 확정(2026-11-28): 나를 넘어설 자는 없다는 자랑으로 판단"
+  },
+  {
+   "id": "chi_cha_statsc_02",
+   "en": "I flick humans off back like fleas!",
+   "ko": "나는 인간들을 등에 붙은 벼룩처럼 튕겨 내노라!"
+  },
+  {
+   "id": "chi_cha_statsc_03",
+   "en": "This victory grows my heart like singsong! Ooh, hee-haw, hee!",
+   "ko": "이 승리에 내 마음이 노래처럼 부풀어 오르노라! 우, 히호, 히!"
+  },
+  {
+   "id": "chi_cha_statsc_04",
+   "en": "I wait long time for this one, 3 hours, 10 minutes, and 7 centuries!",
+   "ko": "이 순간만 기다렸노라. 세 시간 십 분 하고도... 칠백 년을!",
+   "ko_draft1": "이 순간을 오래도 기다렸노라. 3시간 10분 하고도 7세기를!",
+   "review2": "번역 다듬기"
+  },
+  {
+   "id": "chi_cha_statsc_05",
+   "en": "The most upper branches of the tree find me swingin'!",
+   "ko": "나무 꼭대기 가지에서 내가 그네를 타노라!"
+  },
+  {
+   "id": "chi_cha_statst_01",
+   "en": "They are cannonless balls! Get em'!",
+   "ko": "저놈들은 대포도 없는 포탄이다! 잡아라!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 말장난: cannonball/balls(배짱). 살리지 못함"
+  },
+  {
+   "id": "chi_cha_statst_02",
+   "en": "If strength is apparent, then we are not bastards!",
+   "ko": "힘에 부모가 있다면, 우리는 근본 없는 놈들이 아니로다!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 말장난: apparent(명백한)/a parent(부모) → bastards. '부모' 쪽으로 의역"
+  },
+  {
+   "id": "chi_cha_statst_03",
+   "en": "Life is full of many surprises, this is not one!",
+   "ko": "인생은 놀라움으로 가득하나, 이건 그중 하나가 아니로다!"
+  },
+  {
+   "id": "chi_cha_statst_04",
+   "en": "We have saddled the high horse!",
+   "ko": "우리가 콧대 높은 말에 안장을 얹었노라!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 관용구: high horse(거만). 직역에 가까움"
+  },
+  {
+   "id": "chi_cha_statst_05",
+   "en": "We did it! Who wants a wet kiss?",
+   "ko": "해냈노라! 축축한 뽀뽀 받을 자 누구냐?"
+  },
+  {
+   "id": "chi_longtaunt_03",
+   "en": "You think you're wiser than Monkey? Ha!",
+   "ko": "네가 이 원숭이보다 현명하다 생각하느냐? 하!"
+  },
+  {
+   "id": "chi_longtaunt_06",
+   "en": "You have forsaken your sapiens!",
+   "ko": "너는 호모 사피엔스이기를 저버렸노라!"
+  },
+  {
+   "id": "chi_longtaunt_07",
+   "en": "Just as my poo, you will be flung!",
+   "ko": "내 똥처럼 너도 내던져지리라!"
+  },
+  {
+   "id": "chi_shorttaunt_01",
+   "en": "TASTE YOUR TEARS!",
+   "ko": "네 눈물 맛을 보아라!"
+  },
+  {
+   "id": "chi_shorttaunt_02",
+   "en": "PRESENT FOR YOU!",
+   "ko": "네 선물이다!",
+   "ko_draft1": "선물이다!",
+   "review2": "원문 재확인 필요",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 검토 후보 2차 반영(조건부): 두 모델이 대상을 다르게 잡았다. 원음 확인 전에는 피자 농담을 새로 넣지 않는다."
+  },
+  {
+   "id": "chi_shorttaunt_03",
+   "en": "Monkey see you!",
+   "ko": "원숭이가 널 보고 있다!"
+  },
+  {
+   "id": "chi_shorttaunt_05",
+   "en": "MAKE A MONKEY OUT OF YOU!",
+   "ko": "널 원숭이 꼴로 만들어 주마!"
+  },
+  {
+   "id": "chi_shorttaunt_06",
+   "en": "YOU'RE SO STUPID!",
+   "ko": "너는 참으로 멍청하구나!"
+  },
+  {
+   "id": "chi_shorttaunt_08",
+   "en": "HOO LA LA!",
+   "ko": "우랄랄라!"
+  },
+  {
+   "id": "chi_shorttaunt_09",
+   "en": "CHAMPION!",
+   "ko": "챔피언!"
+  },
+  {
+   "id": "chi_shorttaunt_10",
+   "en": "PAIN FOR YOU!",
+   "ko": "고통을 받아라!"
+  },
+  {
+   "id": "chi_ui_bio01",
+   "en": "Many years ago, in much simpler times, the Earth gave birth to the evolution of mankind. Me!",
+   "ko": "아주 먼 옛날, 훨씬 단순했던 시절에 대지는 인류 진화의 시작을 낳았노라. 바로 나!"
+  },
+  {
+   "id": "cho_bat_statsc_01",
+   "en": "The setting of scores is now rested and tired.",
+   "ko": "원한은 다 갚았다. 이제 쉬고, 지쳤다.",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 원문 불확실: setting of scores(=settling scores?)로 해석"
+  },
+  {
+   "id": "cho_bat_statsc_02",
+   "en": "Samurai!",
+   "ko": "사무라이!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 사용자 보류: 뒷부분이 안 들림. 앞부분만 번역"
+  },
+  {
+   "id": "cho_bat_statsc_03",
+   "en": "I AM STRONGER THAN SMELLS, A SAMURAI BOOTIS!",
+   "ko": "나는 악취보다 강한 사무라이다!",
+   "ko_draft1": "나는 냄새보다 강하다, 사무라이 부티스!",
+   "decision": "의미 기준 확정(2026-11-28): BOOTIS는 뜻 불명이라 빼고 핵심 의미만"
+  },
+  {
+   "id": "cho_bat_statsc_04",
+   "en": "It seems we have a moment here, a moment of happiness!",
+   "ko": "지금 이 순간, 행복한 순간인 것 같다!"
+  },
+  {
+   "id": "cho_bat_statsc_05",
+   "en": "I am the sender of fear, bring on our fates, and carry on our baby.",
+   "ko": "공포를 몰고 오는 자! 운명을 몰고 오는 자! 그리고 아기는 업고 오는 자다!",
+   "ko_draft1": "나는 공포를 보내는 자, 운명을 불러오는 자, 그리고 아기를 업고 다니는 자다.",
+   "review2": "말장난 번역 후보"
+  },
+  {
+   "id": "cho_bat_statsc_06",
+   "en": "I move like speed of light, soft drink!",
+   "ko": "나는 빛의 속도로 움직인다!",
+   "ko_draft1": "빛의 속도로 움직인다, 탄산음료!",
+   "decision": "의미 기준 확정(2026-11-28): soft drink는 뜻 불명이라 빼고 핵심 의미만"
+  },
+  {
+   "id": "cho_bat_statsc_07",
+   "en": "I am deadly surgeon who never heals!",
+   "ko": "나는 절대 치료하지 않는 죽음의 외과의다!"
+  },
+  {
+   "id": "cho_bat_statsc_08",
+   "en": "Happy now, so too-",
+   "ko": "나도 기쁘다. 칼도 기쁘다!",
+   "ko_draft1": "이제 기쁘다. 그러니...",
+   "decision": "의미 기준 확정(2026-11-28): medium.en의 Me happy now, sword too로 판단"
+  },
+  {
+   "id": "cho_bat_statsc_09",
+   "en": "I am the prover that skin always loses against metal.",
+   "ko": "살은 언제나 쇠에 진다는 걸 증명하는 자, 바로 나다."
+  },
+  {
+   "id": "cho_bat_statsc_10",
+   "en": "I smell bravery! It smells like me!",
+   "ko": "용기의 냄새가 난다! 내 냄새다!"
+  },
+  {
+   "id": "cho_bat_statsc_11",
+   "en": "Chop. Never. Loose face. Literally.",
+   "ko": "촙은. 절대. 얼굴 안 구긴다. 말 그대로.",
+   "ko_draft1": "촙은. 절대. 체면을 잃지 않는다. 말 그대로.",
+   "review2": "말장난 후보"
+  },
+  {
+   "id": "cho_bat_statst_01",
+   "en": "UNISON!",
+   "ko": "한마음!"
+  },
+  {
+   "id": "cho_bat_statst_02",
+   "en": "GROUP OF ULTIMATE!",
+   "ko": "궁극의 무리!"
+  },
+  {
+   "id": "cho_bat_statst_03",
+   "en": "I am Oliver Stallone!",
+   "ko": "나 하나가 곧 우리 모두다!",
+   "ko_draft1": "나는 올리버 스탤론이다!",
+   "decision": "의미 기준 확정(2026-11-28): 팀 승리 대사라 medium.en의 I am all of us alone으로 판단"
+  },
+  {
+   "id": "cho_bat_statst_04",
+   "en": "SPLIT US NOT!",
+   "ko": "우리를 갈라놓지 마라!"
+  },
+  {
+   "id": "cho_bat_statst_05",
+   "en": "Many bees, one bird, hi!",
+   "ko": "벌은 많아도 벌집은 하나다!",
+   "ko_draft1": "벌은 많고, 새는 하나, 하이!",
+   "decision": "의미 기준 확정(2026-11-28): many bees, one hive(팀 단결 속담풍)로 판단"
+  },
+  {
+   "id": "cho_bat_statst_06",
+   "en": "We rule roasts!",
+   "ko": "구이판은 우리가 접수했다!",
+   "ko_draft1": "우리가 구이를 지배한다!",
+   "review2": "원문 재확인 필요",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 검토 후보 2차 반영(조건부): roosts라면 “rule the roost”(판을 쥐고 흔들다)를 비튼 자랑이다. 구이 쪽은 roasts가 실제로 들릴 때의 대안이다. 일본판 이름에 음식과 젓가락 이미지가 있다는 사실만으로 roasts를 확정할 수는 없다."
+  },
+  {
+   "id": "cho_bat_statst_07",
+   "en": "Cloudless skies will never rain!",
+   "ko": "구름 없는 하늘에선 비가 오지 않는다!"
+  },
+  {
+   "id": "cho_bat_statst_08",
+   "en": "You un-mighty have fallen!",
+   "ko": "힘없는 자들이여, 쓰러졌구나!"
+  },
+  {
+   "id": "cho_bat_statst_09",
+   "en": "Never. Twice.",
+   "ko": "절대. 두 번은."
+  },
+  {
+   "id": "cho_bat_statst_10",
+   "en": "Glory is ours to share with me alone!",
+   "ko": "영광은 우리 것이다. 나 혼자 나눠 갖겠다!"
+  },
+  {
+   "id": "cho_cha_statsc_01",
+   "en": "It is what is to be expected!",
+   "ko": "예상했던 대로다!"
+  },
+  {
+   "id": "cho_cha_statsc_02",
+   "en": "For you, son! For you! Now smile!",
+   "ko": "너를 위해서다, 아들아! 너를 위해! 이제 웃어라!"
+  },
+  {
+   "id": "cho_cha_statsc_03",
+   "en": "I am deadly while living!",
+   "ko": "나는 살아 있는 동안 치명적이다!"
+  },
+  {
+   "id": "cho_cha_statsc_04",
+   "en": "thoughts of satisfy into my brain.",
+   "ko": "만족스러운 생각이 머릿속에 가득하다.",
+   "ko_draft1": "만족의 생각이 머릿속에 들어온다.",
+   "decision": "의미 기준 확정(2026-11-28): 앞부분이 잘린 문장. 뜻 위주로 다듬음"
+  },
+  {
+   "id": "cho_cha_statsc_05",
+   "en": "My sword, the pen for your will!",
+   "ko": "내 칼은 네 유언장을 쓰는 펜이다!"
+  },
+  {
+   "id": "cho_cha_statst_01",
+   "en": "We are strong like foreign cheese.",
+   "ko": "우리는 외국 치즈처럼 강하다."
+  },
+  {
+   "id": "cho_cha_statst_02",
+   "en": "Together we will never be alone!",
+   "ko": "함께라면 절대 혼자가 아니다!"
+  },
+  {
+   "id": "cho_cha_statst_03",
+   "en": "Now, we group hug. No grope!",
+   "ko": "이제 단체 포옹이다. 더듬기는 금지!"
+  },
+  {
+   "id": "cho_cha_statst_04",
+   "en": "We shamelessness them!",
+   "ko": "우리가 저들에게 망신을 줬다!",
+   "ko_draft1": "우리가 저들을 부끄럽게 했다!",
+   "decision": "의미 기준 확정(2026-11-28): We shamed them으로 판단"
+  },
+  {
+   "id": "cho_cha_statst_05",
+   "en": "They had no honor! Now they have no limbs!",
+   "ko": "저들은 명예가 없었다! 이제는 팔다리도 없다!"
+  },
+  {
+   "id": "cho_longtaunt_01",
+   "en": "Once I decapitate you, I'll be ahead!",
+   "ko": "네 목을 베면 내가 한 머리 앞선다!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 말장난: ahead/a head(머리 하나). '한 머리'로 살림"
+  },
+  {
+   "id": "cho_longtaunt_02",
+   "en": "I bring you dismemberment!",
+   "ko": "사지 절단을 선사하마!"
+  },
+  {
+   "id": "cho_longtaunt_03",
+   "en": "You will soon lose face!",
+   "ko": "곧 체면을 잃게 될 거다!"
+  },
+  {
+   "id": "cho_longtaunt_04",
+   "en": "I make your soul holy!",
+   "ko": "네 영혼을 거룩하게 해 주마!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 말장난 추정: holy/holey(구멍투성이). 살리지 못함"
+  },
+  {
+   "id": "cho_shorttaunt_01",
+   "en": "It's Pickle Bull!",
+   "ko": "비열한 놈!",
+   "ko_draft1": "피클 불이다!",
+   "decision": "의미 기준 확정(2026-11-28): Despicable로 판단(촙의 Gloryless/Dishonor 계열 도발)"
+  },
+  {
+   "id": "cho_shorttaunt_02",
+   "en": "GLORYLESS!",
+   "ko": "영광도 없는 놈!"
+  },
+  {
+   "id": "cho_shorttaunt_03",
+   "en": "SABER!",
+   "ko": "검이다!"
+  },
+  {
+   "id": "cho_shorttaunt_04",
+   "en": "Impale!",
+   "ko": "꿰뚫어 주마!"
+  },
+  {
+   "id": "cho_shorttaunt_05",
+   "en": "Slice you!",
+   "ko": "베어 주마!"
+  },
+  {
+   "id": "cho_shorttaunt_06",
+   "en": "Decapitate!",
+   "ko": "참수다!"
+  },
+  {
+   "id": "cho_shorttaunt_07",
+   "en": "trouble!",
+   "ko": "흐음... 골칫거리로군!",
+   "ko_draft1": "골치 아프다!",
+   "decision": "의미 기준 확정(2026-11-28): 앞은 신음, 뒤는 trouble로 판단"
+  },
+  {
+   "id": "cho_shorttaunt_08",
+   "en": "Dishonor!",
+   "ko": "불명예다!"
+  },
+  {
+   "id": "cho_sto_statsc_5star_01",
+   "en": "Your pants smell like circus bathroom floor!",
+   "ko": "네 바지에서 서커스 화장실 바닥 냄새가 난다!"
+  },
+  {
+   "id": "cho_ui_bio",
+   "en": "I am Chop. I like parties, mountains, bunnies, and bleeding enemies. I dislike changing diapers. They owe chicken, negative people, and dishonorable boy bands who make mockery of real men!",
+   "ko": "나는 촙. 파티, 산, 토끼, 피 흘리는 적을 좋아한다. 기저귀 갈기, 하루 지난 치킨, 부정적인 사람, 진짜 남자를 조롱하는 불명예스러운 보이 밴드는 싫어한다!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 원문 'They owe chicken'을 large-v3의 day-old chicken(하루 지난 치킨)으로 해석"
+  },
+  {
+   "id": "cho_var_statsc_01",
+   "en": "Your pants smell like circus bathroom floor!",
+   "ko": "네 바지에서 서커스 화장실 바닥 냄새가 난다!"
+  },
+  {
+   "id": "lam_bat_statsc_01",
+   "en": "My fury rival that of many moths at Lantern Festival.",
+   "ko": "내 분노는 등불 축제에 몰려든 나방 떼에 견줄 만하다네."
+  },
+  {
+   "id": "lam_bat_statsc_02",
+   "en": "I will remember not to forget my ample doses of destruction.",
+   "ko": "넉넉한 파괴를 잊지 않도록 기억해 두겠네."
+  },
+  {
+   "id": "lam_bat_statsc_03",
+   "en": "A dented wok can only cook broken food cooked for broken teeth.",
+   "ko": "찌그러진 웍으로는 부러진 이를 위한 부서진 음식만 만들 수 있다네."
+  },
+  {
+   "id": "lam_bat_statsc_04",
+   "en": "When one has one, another has none.",
+   "ko": "하나가 하나를 가지면, 다른 이는 하나도 없다네."
+  },
+  {
+   "id": "lam_bat_statsc_05",
+   "en": "My mind is more superior than mother superior.",
+   "ko": "내 정신은 수녀원장보다도 상급이라네.",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 말장난: mother superior(수녀원장)/superior. 살리지 못함"
+  },
+  {
+   "id": "lam_bat_statsc_06",
+   "en": "I possess the strength of an ox and the mind of an intellectual ox.",
+   "ko": "나는 황소의 힘과 지적인 황소의 머리를 지녔다네."
+  },
+  {
+   "id": "lam_bat_statsc_07",
+   "en": "This wind make me happier than many drunk hyenas!",
+   "ko": "이 승리는 술 취한 하이에나 떼보다 나를 더 즐겁게 하네!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 원문 'wind'를 win(승리)의 발음으로 해석"
+  },
+  {
+   "id": "lam_bat_statsc_08",
+   "en": "What can't I do is a question not worth answering.",
+   "ko": "내가 못 하는 게 뭐냐는 질문은 대답할 가치도 없다네."
+  },
+  {
+   "id": "lam_bat_statsc_09",
+   "en": "I could topple all combatants, even tired and armless.",
+   "ko": "지치고 팔이 없어도 모든 적을 쓰러뜨릴 수 있다네."
+  },
+  {
+   "id": "lam_bat_statsc_10",
+   "en": "My meals will forever be chewed by a toothy smile.",
+   "ko": "내 식사는 영원히 이를 드러낸 미소로 씹힐 거라네."
+  },
+  {
+   "id": "lam_bat_statst_01",
+   "en": "Thank you for the large amount of honor placed upon our levels of confidence.",
+   "ko": "우리 자신감에 크나큰 영광을 얹어 주어 고맙네."
+  },
+  {
+   "id": "lam_bat_statst_02",
+   "en": "A Flug of Lemmings are only as strong as their leader.",
+   "ko": "레밍 무리는 우두머리만큼만 강하다네."
+  },
+  {
+   "id": "lam_bat_statst_03",
+   "en": "We have unamazingly succeeded. We are Unamazement Specialists!",
+   "ko": "우리는 놀랍지 않게 성공했네. 우리는 안 놀라움 전문가라네!"
+  },
+  {
+   "id": "lam_bat_statst_04",
+   "en": "We have more heart than hearty boys.",
+   "ko": "우리는 씩씩한 사내들보다 배짱이 두둑하다네.",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 원문 불확실: medium.en은 'more hot than hotty boys'"
+  },
+  {
+   "id": "lam_bat_statst_05",
+   "en": "We are IJAVINGA, in a ruling fist!",
+   "ko": "우리는 지배하는 주먹에 쥐어진 창이라네!",
+   "ko_draft1": "우리는 이자빙가, 지배하는 주먹이라네!",
+   "decision": "의미 기준 확정(2026-11-28): IJAVINGA -> a javelin in a ruling fist로 판단"
+  },
+  {
+   "id": "lam_bat_statst_06",
+   "en": "Congratulations, we have won the game of winning magnificently!",
+   "ko": "축하하네. 우리는 이기는 게임에서 멋지게 이겼다네!"
+  },
+  {
+   "id": "lam_bat_statst_07",
+   "en": "Laughing too hard at your demise will be the only pain we've felt.",
+   "ko": "자네들의 몰락에 너무 웃은 게 우리가 느낀 유일한 고통이라네."
+  },
+  {
+   "id": "lam_bat_statst_08",
+   "en": "The spirit of miracles snickers at your chances.",
+   "ko": "기적의 신령도 자네들의 가능성을 비웃는다네."
+  },
+  {
+   "id": "lam_bat_statst_09",
+   "en": "Many clouds form a storm, but many storms make it rain.",
+   "ko": "많은 구름이 폭풍을 이루지만, 많은 폭풍은 비를 내린다네."
+  },
+  {
+   "id": "lam_bat_statst_10",
+   "en": "This victory is just a drop in the bucket of a thousand golden buckets of supremacy!",
+   "ko": "이 승리는 패권의 황금 양동이 천 개 중 한 양동이에 떨어진 한 방울일 뿐이라네!"
+  },
+  {
+   "id": "lam_cha_statsc_01",
+   "en": "My mind overmatted me victorious right now!",
+   "ko": "내 정신이 방금 나를 승리로 이끌었다네!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 원문 비문/불확실: overmatted 뜻 불명"
+  },
+  {
+   "id": "lam_cha_statsc_02",
+   "en": "I can't a word chant to give endless meaning to this moment.",
+   "ko": "이 순간에 끝없는 의미를 줄 주문 한 마디가 떠오르지 않네.",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 원문 불확실: medium.en은 'I cut the word chant'"
+  },
+  {
+   "id": "lam_cha_statsc_03",
+   "en": "I am victorious, and my pants have not wettened!",
+   "ko": "나는 승리했고, 바지도 젖지 않았다네!"
+  },
+  {
+   "id": "lam_cha_statsc_04",
+   "en": "I am forever immortal, until the day I die.",
+   "ko": "나는 영원히 불멸이라네. 죽는 날까지는."
+  },
+  {
+   "id": "lam_cha_statsc_05",
+   "en": "I bring gravity to the ground, I am invisible nothing, and I won.",
+   "ko": "나는 땅에 중력을 내리는 자, 보이지 않는 허무, 그리고 승자라네."
+  },
+  {
+   "id": "lam_cha_statst_01",
+   "en": "We are all that is everything in small comparison to nothing!",
+   "ko": "우리는 무에 비하면 작디작은, 모든 것의 전부라네!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 원문 자체가 의도적 비문. 뜻이 잘 전달되는지 확인"
+  },
+  {
+   "id": "lam_cha_statst_02",
+   "en": "The chickens have crossed roads and been run over by wagons.",
+   "ko": "닭들이 길을 건너다 수레에 깔렸다네."
+  },
+  {
+   "id": "lam_cha_statst_03",
+   "en": "A blind house flag foresees our dominance.",
+   "ko": "눈먼 파리조차 우리의 승리를 내다본다네.",
+   "ko_draft1": "눈먼 집 깃발도 우리의 지배를 내다본다네.",
+   "decision": "의미 기준 확정(2026-11-28): blind house flag -> blind housefly(눈먼 자도 안다)로 판단"
+  },
+  {
+   "id": "lam_cha_statst_04",
+   "en": "Yes, Fortune Cookie was right. We are good fortuned.",
+   "ko": "그래, 포춘 쿠키 말이 맞았네. 우리는 운이 좋다네."
+  },
+  {
+   "id": "lam_cha_statst_05",
+   "en": "We are the champions of this ball-less sport. Hip, hip, hello!",
+   "ko": "우리가 이 공 없는 스포츠의 챔피언이라네. 힙, 힙, 헬로!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 말장난: ball-less(공 없는/배짱 없는). 직역"
+  },
+  {
+   "id": "lam_longtaunt_03",
+   "en": "Let us prey on you!",
+   "ko": "자네를 사냥해 주지!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 말장난: prey(사냥)/pray(기도). 살리지 못함"
+  },
+  {
+   "id": "lam_longtaunt_04",
+   "en": "You have an aura of idiocy!",
+   "ko": "자네에게선 바보의 기운이 느껴지네!"
+  },
+  {
+   "id": "lam_longtaunt_06",
+   "en": "YA STUPID MIND WILL SOON SMART!",
+   "ko": "자네 그 멍청한 머리, 곧 따끔하게 깨우쳐 주겠네!",
+   "ko_draft1": "자네의 멍청한 머리도 곧 따끔해질 걸세!",
+   "review2": "말장난 후보"
+  },
+  {
+   "id": "lam_longtaunt_09",
+   "en": "The scent of stupidity is strong with you!",
+   "ko": "자네에게서 어리석음의 냄새가 진동하네!"
+  },
+  {
+   "id": "lam_shorttaunt_01",
+   "en": "Mwahahaha!",
+   "ko": "음하하하!"
+  },
+  {
+   "id": "lam_shorttaunt_03",
+   "en": "I curse you!",
+   "ko": "자네를 저주하네!"
+  },
+  {
+   "id": "lam_shorttaunt_04",
+   "en": "Death wants you!",
+   "ko": "죽음이 자네를 원하네!"
+  },
+  {
+   "id": "lam_shorttaunt_05",
+   "en": "I laugh at you with bad breath.",
+   "ko": "입 냄새 풍기며 자네를 비웃어 주지."
+  },
+  {
+   "id": "lam_shorttaunt_06",
+   "en": "I make you in bed often!",
+   "ko": "자네가 이불에 지도를 그리게 해 주지!",
+   "ko_draft1": "자네를 자주 침대에 눕혀 주지!",
+   "decision": "의미 기준 확정(2026-11-28): I make you wet the bed often(겁줘서 오줌 싸게)으로 판단"
+  },
+  {
+   "id": "lam_shorttaunt_07",
+   "en": "You resemble a pig in heat.",
+   "ko": "자네는 발정 난 돼지 같군."
+  },
+  {
+   "id": "lam_shorttaunt_08",
+   "en": "May darkness fall on you!",
+   "ko": "자네에게 어둠이 내리길!"
+  },
+  {
+   "id": "lam_shorttaunt_09",
+   "en": "You are stupid.",
+   "ko": "자네는 멍청하군."
+  },
+  {
+   "id": "lam_sto_statsc_5star",
+   "en": "Hehehe, the belly is the brain and the brain is the belly, you stupid AND fat!",
+   "ko": "헤헤헤, 배가 머리고 머리가 배라니, 자네는 멍청하고 뚱뚱하군!"
+  },
+  {
+   "id": "lam_ui_bio_01",
+   "en": "I am Master Shou Yu. I bring gravity to the ground. I am invisible nothing. How more do you fear me today?",
+   "ko": "나는 마스터 쇼-유. 땅에 중력을 내리는 자, 보이지 않는 허무라네. 오늘은 나를 얼마나 더 두려워하겠나?"
+  },
+  {
+   "id": "luc_bat_statsc_01",
+   "en": "Well, bang my gong, baby, get your celebrate on.",
+   "ko": "자, 내 징을 울려, 자기야. 축하 파티 시작이야.",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 관용구: bang my gong(신나게 하자). 직역에 가까움"
+  },
+  {
+   "id": "luc_bat_statsc_02",
+   "en": "Well, somebody's whistle just got wetter.",
+   "ko": "누구 목 좀 축였나 보네.",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 관용구: wet one's whistle(한잔하다). 승리 대사로 어울리는지 확인"
+  },
+  {
+   "id": "luc_bat_statsc_03",
+   "en": "I think you can call that turning trouble into rubble.",
+   "ko": "이걸 골칫거리를 잿더미로 만들었다고 하지."
+  },
+  {
+   "id": "luc_bat_statsc_04",
+   "en": "When the move starts groovin', the bruise starts bruisin'!",
+   "ko": "몸이 들썩들썩, 멍이 울긋불긋!",
+   "ko_draft1": "몸이 들썩이기 시작하면, 멍도 들기 시작하지!",
+   "review2": "말장난 번역 후보"
+  },
+  {
+   "id": "luc_bat_statsc_05",
+   "en": "Class is now in session for some schooling by Hard Knocks, honey.",
+   "ko": "자, 수업 시작이야. 오늘은 쓴맛 학교 특강이란다, 자기.",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 관용구: school of hard knocks(인생 쓴맛 학교). 의역"
+  },
+  {
+   "id": "luc_bat_statsc_06",
+   "en": "When the boots start kickin', the blood starts drippin'.",
+   "ko": "부츠는 퍽퍽, 피는 뚝뚝!",
+   "ko_draft1": "부츠가 차기 시작하면, 피가 흐르기 시작하지.",
+   "review2": "말장난 번역 후보"
+  },
+  {
+   "id": "luc_bat_statsc_07",
+   "en": "You left it to Chance and Chance just left town, baby.",
+   "ko": "운에 맡겼다고? 운은 방금 마을을 떴어, 자기."
+  },
+  {
+   "id": "luc_bat_statsc_08",
+   "en": "This Dutch is a dude who can just kick some ass royally.",
+   "ko": "이 공작부인은 엉덩이를 아주 왕족답게 걷어찰 줄 알지.",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 원문 불확실: Dutch is a dude를 duchess(공작부인)로 해석"
+  },
+  {
+   "id": "luc_bat_statsc_09",
+   "en": "Never say never till now!",
+   "ko": "'절대'란 말은 지금까지 아껴 뒀지!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 원문 뜻이 모호. 의역"
+  },
+  {
+   "id": "luc_bat_statsc_10",
+   "en": "Sometimes I'm kickin', most times an ass.",
+   "ko": "가끔은 그냥 차고, 대부분은 엉덩이를 차지.",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 원문 말장난/생략. 의역"
+  },
+  {
+   "id": "luc_bat_statst_01",
+   "en": "That's what we like to call knockin' some blocks off!",
+   "ko": "이런 걸 대가리를 날려 버린다고 하지!"
+  },
+  {
+   "id": "luc_bat_statst_02",
+   "en": "I hoped we upped your pleasure, babies!",
+   "ko": "즐거움 좀 올려 드렸길 바라, 자기들!"
+  },
+  {
+   "id": "luc_bat_statst_03",
+   "en": "Yeah boy, we ain't seen nothin' yet!",
+   "ko": "그래, 본게임은 아직 시작도 안 했어!"
+  },
+  {
+   "id": "luc_bat_statst_04",
+   "en": "Now might be a good time to say, yeah baby!",
+   "ko": "지금이 딱 '예, 베이비!'라고 할 때야!"
+  },
+  {
+   "id": "luc_bat_statst_05",
+   "en": "Today's special, humble pie, all you could eat suckers.",
+   "ko": "오늘의 특선, 굴욕 파이! 무한 리필이다, 얼간이들아!",
+   "ko_draft1": "오늘의 특선은 굴욕 파이, 무한 리필이야, 얼간이들아.",
+   "review2": "말장난 다듬기"
+  },
+  {
+   "id": "luc_bat_statst_06",
+   "en": "Looks like we gave him some eye shadow the HARD way!",
+   "ko": "저 녀석한테 아이섀도를 아주 세게 발라 줬나 보네!"
+  },
+  {
+   "id": "luc_bat_statst_07",
+   "en": "We might talk, but we all walked.",
+   "ko": "말만 하는 줄 알았지? 우린 행동으로 보여 줬어.",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 관용구 'talk the talk, walk the walk' 의역"
+  },
+  {
+   "id": "luc_bat_statst_08",
+   "en": "We ain't that good. Nah, we that great.",
+   "ko": "우리가 그렇게 잘하냐고? 아니, 우린 그냥 끝내주지."
+  },
+  {
+   "id": "luc_bat_statst_09",
+   "en": "We'll tickle us pink till we're blue in the face, we bad.",
+   "ko": "얼굴이 파래질 때까지 신나게 놀 거야. 우린 끝내주거든.",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 관용구 중첩(tickle pink/blue in the face). 의역"
+  },
+  {
+   "id": "luc_bat_statst_10",
+   "en": "We be the wrongers of righteousness, babies!",
+   "ko": "우리가 바로 정의를 망치는 자들이야, 자기들!"
+  },
+  {
+   "id": "luc_cha_statsc_01",
+   "en": "Oh sugar, winning is sweet.",
+   "ko": "아, 자기야, 승리는 달콤하네."
+  },
+  {
+   "id": "luc_cha_statsc_02",
+   "en": "Iron is always part of a healthy diet.",
+   "ko": "쇠는 언제나 건강한 식단의 일부지.",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 철분/쇠(주먹) 말장난. 감독 대사 ang_ui_statsc_luc_06 '쇠'와 맞춤"
+  },
+  {
+   "id": "luc_cha_statsc_03",
+   "en": "Ooh, somebody crown this queen.",
+   "ko": "오, 누가 이 여왕님께 왕관 좀 씌워 줘."
+  },
+  {
+   "id": "luc_cha_statsc_04",
+   "en": "But the queen of kick-ass gives a royal lesson in loser-ass pain.",
+   "ko": "끝내주는 여왕님이 패배자들에게 고통의 왕실 수업을 해 주셨지."
+  },
+  {
+   "id": "luc_cha_statsc_05",
+   "en": "Damn straight!",
+   "ko": "당연하지!"
+  },
+  {
+   "id": "luc_cha_statsc_06",
+   "en": "Fight the power, then apologize for pulling the power's hair.",
+   "ko": "권력에 맞서 싸우고, 그다음엔 권력의 머리채 잡은 걸 사과하는 거야."
+  },
+  {
+   "id": "luc_cha_statst_01",
+   "en": "The evolution of the revolution keeps on moving on and on and on.",
+   "ko": "혁명의 진화는 계속, 계속, 계속 나아가지."
+  },
+  {
+   "id": "luc_cha_statst_02",
+   "en": "I believe we're the higher power!",
+   "ko": "우리가 바로 더 높은 권능이라고 믿어!"
+  },
+  {
+   "id": "luc_cha_statst_03",
+   "en": "Mama always said, shoot for the stars.",
+   "ko": "엄마가 늘 그랬지. 별을 향해 쏘라고."
+  },
+  {
+   "id": "luc_cha_statst_04",
+   "en": "Feelin' modified, cuz we be winnin' all the time",
+   "ko": "기분 끝내주네. 우린 맨날 이기거든!",
+   "ko_draft1": "기분이 완전 업그레이드됐어. 우린 맨날 이기거든.",
+   "decision": "의미 기준 확정(2026-11-28): mighty fine(fine/time 운)으로 판단"
+  },
+  {
+   "id": "luc_cha_statst_05",
+   "en": "The power just won, baby, and look good doing it.",
+   "ko": "권력이 방금 이겼어, 자기. 그것도 멋지게."
+  },
+  {
+   "id": "luc_longtaunt_04",
+   "en": "Where's the love, punk?",
+   "ko": "사랑은 어디 갔니, 애송이?"
+  },
+  {
+   "id": "luc_longtaunt_05",
+   "en": "These booze got a sweet tooth for your candy ass.",
+   "ko": "이 부츠가 네 말랑한 엉덩이에 군침을 흘리고 있어.",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 원문 booze를 boots(부츠)로 해석. candy ass(겁쟁이) 말장난"
+  },
+  {
+   "id": "luc_longtaunt_06",
+   "en": "Tell your ass I be kickin' it.",
+   "ko": "네 엉덩이한테 전해. 내가 걷어차 줄 거라고."
+  },
+  {
+   "id": "luc_longtaunt_08",
+   "en": "Get ready to pick yourself up, fool!",
+   "ko": "바닥에서 일어날 준비나 해, 바보야!"
+  },
+  {
+   "id": "luc_shorttaunt_01",
+   "en": "Ba-ba-ba-boom!",
+   "ko": "바-바-바-붐!"
+  },
+  {
+   "id": "luc_shorttaunt_03",
+   "en": "Have a blast, suckers!",
+   "ko": "신나게 터져 봐, 얼간이들아!",
+   "ko_draft1": "한 방 즐겨라, 얼간이들아!",
+   "review2": "말장난 후보"
+  },
+  {
+   "id": "luc_shorttaunt_04",
+   "en": "PUNK",
+   "ko": "애송이!"
+  },
+  {
+   "id": "luc_shorttaunt_05",
+   "en": "The party starts here!",
+   "ko": "파티는 여기서부터야!"
+  },
+  {
+   "id": "luc_shorttaunt_06",
+   "en": "Somebody's grave needs filling!",
+   "ko": "누군가의 무덤이 비어 있네!"
+  },
+  {
+   "id": "luc_shorttaunt_07",
+   "en": "Sip on this punch, sucka!",
+   "ko": "주먹 칵테일 한 잔 받아라, 얼간아!",
+   "ko_draft1": "이 펀치나 한 모금 마셔라, 얼간아!",
+   "review2": "말장난 번역 후보"
+  },
+  {
+   "id": "luc_shorttaunt_08",
+   "en": "Have a blast, suckas!",
+   "ko": "한 방 즐겨라, 얼간이들아!"
+  },
+  {
+   "id": "luc_shorttaunt_09",
+   "en": "Candy ass.",
+   "ko": "겁쟁이."
+  },
+  {
+   "id": "luc_sto_statsc_3star_02",
+   "en": "Why, you little punk ass!",
+   "ko": "이런, 이 애송이 녀석이!"
+  },
+  {
+   "id": "luc_sto_statsc_4star_02",
+   "en": "Get that quick, punk!",
+   "ko": "빨리 뒈져, 애송이!",
+   "ko_draft1": "빨리 받아, 애송이!",
+   "decision": "의미 기준 확정(2026-11-28): Get dead quick으로 판단"
+  },
+  {
+   "id": "luc_sto_statsc_5star_01",
+   "en": "When my foot hits your mouth and mouth is fizzed to face Five stars is all you're seeing and blood is all you'll taste",
+   "ko": "내 발이 네 입에, 내 주먹이 네 얼굴에 꽂히면, 눈앞엔 별 다섯 개, 입안엔 피 맛뿐이지!",
+   "ko_draft1": "내 발이 네 입을 치고 내 주먹이 네 얼굴을 치면, 넌 별 다섯 개만 보고 피 맛만 보게 될 거야.",
+   "review2": "조건부 번역",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 검토 후보 2차 반영(조건부): 해당 구절은 large-v3에서만 명확하다. 별점과 얻어맞아 별이 보인다는 뜻을 함께 남겼다."
+  },
+  {
+   "id": "luc_sto_statsc_5star_02",
+   "en": "Keep your eyes on this, baby!",
+   "ko": "이거 잘 봐 둬, 자기!"
+  },
+  {
+   "id": "luc_ui_bio",
+   "en": "Whatever the fight is, I'll fight it. Wherever there's a trigger, I'll make it happy. And wherever the trash is, I'll be takin' it out and makin' it by me dinner, baby.",
+   "ko": "어떤 싸움이든 받아 주지. 방아쇠만 보이면 신나게 당겨 주고. 쓰레기 같은 놈은 데리고 나가서 저녁값까지 내게 하지, 자기.",
+   "ko_draft1": "무슨 싸움이든 싸워 주지. 방아쇠가 있는 곳이면 신나게 당겨 주고, 쓰레기가 있는 곳이면 내다 버리고 저녁도 얻어먹을 거야, 자기.",
+   "review2": "동음어·말장난 후보"
+  },
+  {
+   "id": "luc_var_statsc_01",
+   "en": "Whatever the fight, I'll be fighting it and riding it Whatever the butt, I'll be kicking it and loving it",
+   "ko": "무슨 싸움이든 싸우고 즐기지. 무슨 엉덩이든 걷어차고 즐기지."
+  },
+  {
+   "id": "luc_var_statsc_02",
+   "en": "Dead man don't dream, sucka!",
+   "ko": "죽으면 꿈도 못 꿔, 이 멍청아!",
+   "ko_draft1": "죽은 놈은 꿈도 못 꿔, 얼간아!",
+   "review2": "기존 스크립트 윤문"
+  },
+  {
+   "id": "mon_demo_adv_combo_01",
+   "en": "Expand your mind and let these new combos wash over you",
+   "ko": "마음을 넓혀 이 새로운 콤보들이 너를 휩쓸게 하라."
+  },
+  {
+   "id": "mon_demo_bas_combo_01",
+   "en": "Now learn the power of one attack flowing into another!",
+   "ko": "이제 한 공격이 다음 공격으로 이어지는 힘을 배워라!"
+  },
+  {
+   "id": "mon_demo_block_01",
+   "en": "Enemy will attack! Block to give him pause!",
+   "ko": "적이 공격할 것이다! 방어로 적을 멈칫하게 하라!"
+  },
+  {
+   "id": "mon_demo_fast_01",
+   "en": "This will push the attacker back, but can be blocked!",
+   "ko": "이것은 상대를 밀어내지만, 방어당할 수 있다!"
+  },
+  {
+   "id": "mon_demo_fast_01_alt",
+   "en": "Quick, like the snake, counter your foe's attack!",
+   "ko": "뱀처럼 재빠르게 적의 공격에 반격하라!"
+  },
+  {
+   "id": "mon_demo_fight_01",
+   "en": "Now let's see what you are made of! Fight to the death!",
+   "ko": "이제 네 실력을 보자! 죽을 때까지 싸워라!"
+  },
+  {
+   "id": "mon_demo_fla_combo_01",
+   "en": "Perform the sequence in the sky!",
+   "ko": "하늘에 나온 순서대로 해 보아라!"
+  },
+  {
+   "id": "mon_demo_fla_combo_02",
+   "en": "In the sky, to your left, see what you have pressed!",
+   "ko": "하늘 왼쪽에서 네가 누른 것을 확인하라!"
+  },
+  {
+   "id": "mon_demo_hcounter_01",
+   "en": "When your enemy glows red, attack and attack fast!",
+   "ko": "적이 붉게 빛나면 공격하라, 재빨리 공격하라!"
+  },
+  {
+   "id": "mon_demo_heavy_01",
+   "en": "This is a fine-looking attack, and unblockable!",
+   "ko": "보기에도 훌륭한 공격이며, 방어할 수도 없다!"
+  },
+  {
+   "id": "mon_demo_run_01",
+   "en": "The Pack Attack! Begin from afar and conclude up close!",
+   "ko": "달리기 공격이다! 멀리서 시작해 가까이서 끝내라!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 용어: Pack Attack을 게임 용어 '달리기 공격'으로 바꿈"
+  },
+  {
+   "id": "mon_demo_scounter_01",
+   "en": "Block your enemy, then attack back just when he finishes.",
+   "ko": "적의 공격을 방어한 뒤, 공격이 끝나는 순간 반격하라."
+  },
+  {
+   "id": "mon_demo_taunt_01",
+   "en": "Fight with words! Taunt to destroy your enemy's spirit!",
+   "ko": "말로 싸워라! 조롱으로 적의 기세를 꺾어라!"
+  },
+  {
+   "id": "mon_demo_trip_01",
+   "en": "The body throw has the force to break through the block!",
+   "ko": "넘어뜨리기에는 방어를 뚫는 힘이 있다!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 용어: body throw를 게임 용어 '넘어뜨리기'로 바꿈"
+  },
+  {
+   "id": "mon_demo_wide_01",
+   "en": "Clear out the attackers so you have room to work!",
+   "ko": "공격자들을 쓸어 내 움직일 공간을 만들어라!"
+  },
+  {
+   "id": "mon_outro_flashback_01",
+   "en": "There are many more combinations to learn.",
+   "ko": "배울 콤보가 아직 많이 남았다."
+  },
+  {
+   "id": "mon_outro_flashback_02",
+   "en": "Never forget that humiliation is a most precious gift!",
+   "ko": "굴욕이야말로 가장 귀한 선물임을 잊지 마라!"
+  },
+  {
+   "id": "mon_outro_flashback_03",
+   "en": "Do not forget the lesson of the Striking Snake!",
+   "ko": "공격하는 뱀의 가르침을 잊지 마라!"
+  },
+  {
+   "id": "mon_outro_flashback_04",
+   "en": "There is always more to learn! Go forth!",
+   "ko": "배울 것은 언제나 더 있다! 나아가라!"
+  },
+  {
+   "id": "mon_training_360attack_01",
+   "en": "Spread attackers like rice in the wind!",
+   "ko": "바람에 날리는 쌀알처럼 공격자들을 흩어 버려라!"
+  },
+  {
+   "id": "mon_training_360attack_02",
+   "en": "It may take practice!",
+   "ko": "연습이 필요할 것이다!"
+  },
+  {
+   "id": "mon_training_360attack_03",
+   "en": "Two-Finger Technique must be conquered!",
+   "ko": "두 손가락 기술을 정복해야 한다!"
+  },
+  {
+   "id": "mon_training_block_01",
+   "en": "Use the block to fend off most attacks!",
+   "ko": "방어로 대부분의 공격을 막아 내라!"
+  },
+  {
+   "id": "mon_training_block_02",
+   "en": "Do not flee in fear! Stand firm and block!",
+   "ko": "겁먹고 도망치지 마라! 굳건히 서서 방어하라!"
+  },
+  {
+   "id": "mon_training_block_03",
+   "en": "The light of conviction shines from those who block.",
+   "ko": "방어하는 자에게서 신념의 빛이 난다."
+  },
+  {
+   "id": "mon_training_block_05",
+   "en": "Blocking is simple, but you must still make an effort!",
+   "ko": "방어는 간단하지만, 그래도 노력해야 한다!"
+  },
+  {
+   "id": "mon_training_combo_01",
+   "en": "Repetition is the key, again!",
+   "ko": "반복이 핵심이다. 다시!"
+  },
+  {
+   "id": "mon_training_combo_02",
+   "en": "Mark your opponent and use the moves in their sequence.",
+   "ko": "상대를 노리고 기술을 순서대로 써라."
+  },
+  {
+   "id": "mon_training_combo_03",
+   "en": "Body, mind, eyes, and fingers, all must be one!",
+   "ko": "몸, 마음, 눈, 손가락, 모두 하나가 되어야 한다!"
+  },
+  {
+   "id": "mon_training_combo_04",
+   "en": "You may be a fighter yet!",
+   "ko": "너도 투사가 될 수 있겠구나!"
+  },
+  {
+   "id": "mon_training_combo_05",
+   "en": "Small taste of success makes you crave spicier fare!",
+   "ko": "작은 성공을 맛보면 더 매운 요리가 당기는 법이다!"
+  },
+  {
+   "id": "mon_training_counter_03",
+   "en": "Timing is everything!",
+   "ko": "타이밍이 전부다!"
+  },
+  {
+   "id": "mon_training_counter_04",
+   "en": "No! Too fast!",
+   "ko": "아니다! 너무 빠르다!"
+  },
+  {
+   "id": "mon_training_counter_05",
+   "en": "Wait for him to finish attack!",
+   "ko": "상대의 공격이 끝날 때까지 기다려라!"
+  },
+  {
+   "id": "mon_training_counter_06",
+   "en": "Too late!",
+   "ko": "너무 늦었다!"
+  },
+  {
+   "id": "mon_training_fail_01",
+   "en": "You have saddened me! Try again!",
+   "ko": "실망스럽구나! 다시 해 보아라!"
+  },
+  {
+   "id": "mon_training_fail_02",
+   "en": "There is no steel without fire! You must work harder!",
+   "ko": "불 없이는 강철도 없다! 더 노력하라!"
+  },
+  {
+   "id": "mon_training_fail_03",
+   "en": "Failure is but a brick on the path to enlightenment!",
+   "ko": "실패는 깨달음으로 가는 길의 벽돌 한 장일 뿐이다!"
+  },
+  {
+   "id": "mon_training_fail_04",
+   "en": "To be a master, you must master this lesson next time!",
+   "ko": "고수가 되려면 다음에는 이 가르침을 완전히 익혀라!"
+  },
+  {
+   "id": "mon_training_fail_05",
+   "en": "You have failed! But there may still be hope! Try again!",
+   "ko": "실패했다! 하지만 아직 희망은 있다! 다시 해 보아라!"
+  },
+  {
+   "id": "mon_training_fattack_01",
+   "en": "The snake strikes! So must you!",
+   "ko": "뱀이 공격한다! 너도 그래야 한다!"
+  },
+  {
+   "id": "mon_training_fattack_02",
+   "en": "Hit the fast attack button and no other!",
+   "ko": "빠른 공격 버튼만 눌러라, 다른 건 안 된다!"
+  },
+  {
+   "id": "mon_training_fcounter_01",
+   "en": "First block, then attack!",
+   "ko": "먼저 방어하고, 그다음 공격하라!"
+  },
+  {
+   "id": "mon_training_fcounter_02",
+   "en": "Your attack must occur while in block!",
+   "ko": "방어하는 도중에 공격해야 한다!"
+  },
+  {
+   "id": "mon_training_fcounter_03",
+   "en": "Good counter!",
+   "ko": "좋은 반격이다!"
+  },
+  {
+   "id": "mon_training_fcounter_05",
+   "en": "Timing is everything here! Block, then make fast attack!",
+   "ko": "여기선 타이밍이 전부다! 방어한 뒤 빠른 공격을 하라!"
+  },
+  {
+   "id": "mon_training_hattack_01",
+   "en": "Ox is strong! You must be too!",
+   "ko": "황소는 강하다! 너도 그래야 한다!"
+  },
+  {
+   "id": "mon_training_hattack_02",
+   "en": "Hit the heavy attack button and no other!",
+   "ko": "강한 공격 버튼만 눌러라, 다른 건 안 된다!"
+  },
+  {
+   "id": "mon_training_hcounter_01",
+   "en": "Timing is all! Counter when you see your enemy glow red with anger!",
+   "ko": "타이밍이 전부다! 적이 분노로 붉게 빛날 때 반격하라!"
+  },
+  {
+   "id": "mon_training_pass_01",
+   "en": "Your skills grow, not bad!",
+   "ko": "실력이 늘었구나. 나쁘지 않다!"
+  },
+  {
+   "id": "mon_training_pass_02",
+   "en": "You have learned my teaching! This is as it should be!",
+   "ko": "내 가르침을 익혔구나! 마땅히 그래야지!"
+  },
+  {
+   "id": "mon_training_pass_03",
+   "en": "You make an old sensei satisfied!",
+   "ko": "늙은 스승을 흡족하게 하는구나!"
+  },
+  {
+   "id": "mon_training_pass_04",
+   "en": "My belly is full and peaceful with your success!",
+   "ko": "네 성공에 내 배가 든든하고 평온하구나!"
+  },
+  {
+   "id": "mon_training_pass_05",
+   "en": "Keep learning and you shall be a passable fighter!",
+   "ko": "계속 배우면 그럭저럭 쓸 만한 투사가 될 것이다!"
+  },
+  {
+   "id": "mon_training_rattack_01",
+   "en": "Get a running start!",
+   "ko": "도움닫기로 시작하라!"
+  },
+  {
+   "id": "mon_training_rattack_02",
+   "en": "Your attack must occur while in motion!",
+   "ko": "달리는 도중에 공격해야 한다!"
+  },
+  {
+   "id": "mon_training_rattack_03",
+   "en": "Hit the running attack button and no other!",
+   "ko": "달리기 공격 버튼만 눌러라, 다른 건 안 된다!"
+  },
+  {
+   "id": "mon_training_sattack_01",
+   "en": "Abhor violence? Then be gone with you!",
+   "ko": "폭력이 싫으냐? 그럼 썩 꺼져라!"
+  },
+  {
+   "id": "mon_training_sattack_02",
+   "en": "Hit the attack button and no other!",
+   "ko": "공격 버튼만 눌러라, 다른 건 안 된다!"
+  },
+  {
+   "id": "mon_training_sig_01",
+   "en": "You have gained two balls of power! Obtain one more!",
+   "ko": "힘의 구슬을 두 개 모았다! 하나 더 얻어라!"
+  },
+  {
+   "id": "mon_training_sig_01_alt",
+   "en": "You have gained three balls of power! Pull both triggers for a devastating attack!",
+   "ko": "힘의 구슬을 세 개 모았다! 양쪽 트리거를 당겨 파괴적인 공격을 하라!"
+  },
+  {
+   "id": "mon_training_sig_02",
+   "en": "You must perform a knockout attack, trip, heavy, or combo!",
+   "ko": "적을 쓰러뜨리는 공격을 해야 한다. 넘어뜨리기, 강한 공격, 콤보!"
+  },
+  {
+   "id": "mon_training_sig_03",
+   "en": "Pull both triggers to activate your super power attack.",
+   "ko": "양쪽 트리거를 당겨 필살기를 발동하라."
+  },
+  {
+   "id": "mon_training_taunt_01",
+   "en": "The taunt will add fuel to your fire and salt to their wounds!",
+   "ko": "조롱은 네 불길에 기름을 붓고 상대의 상처에 소금을 뿌린다!"
+  },
+  {
+   "id": "mon_training_taunt_02",
+   "en": "No! Taunt just as you knock down your opponent!",
+   "ko": "아니다! 상대를 쓰러뜨리는 순간 조롱하라!"
+  },
+  {
+   "id": "mon_training_taunt_03",
+   "en": "Taunt as your opponent is brought down!",
+   "ko": "상대가 쓰러질 때 조롱하라!"
+  },
+  {
+   "id": "mon_training_taunt_04",
+   "en": "NOW, AGAIN!",
+   "ko": "지금, 다시!"
+  },
+  {
+   "id": "mon_training_taunt_07",
+   "en": "Almost, but you must begin your attack before taunting!",
+   "ko": "아깝다. 조롱하기 전에 공격을 시작해야 한다!"
+  },
+  {
+   "id": "mon_training_trip_01",
+   "en": "Trap!",
+   "ko": "넘어뜨려라!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 확정 원문은 'Trap!'이지만 넘어뜨리기 수련 순서(넘어뜨리기→들어 올리기→던지기)상 'Trip!'으로 해석"
+  },
+  {
+   "id": "mon_training_trip_02",
+   "en": "PICK ME UP!",
+   "ko": "나를 들어 올려라!"
+  },
+  {
+   "id": "mon_training_trip_03",
+   "en": "Ha! Now throw me!",
+   "ko": "하! 이제 나를 던져라!"
+  },
+  {
+   "id": "mon_training_trip_04",
+   "en": "No! No!",
+   "ko": "아니다! 아니야!"
+  },
+  {
+   "id": "mon_training_trip_05",
+   "en": "Come on, then!",
+   "ko": "자, 덤벼라!"
+  },
+  {
+   "id": "mon_training_wriggle_01",
+   "en": "Bash Buttons! Wriggle Stick!",
+   "ko": "버튼을 연타하라! 스틱을 흔들어라!"
+  },
+  {
+   "id": "mon_training_wriggle_02",
+   "en": "Make spasms your tool! Free yourself!",
+   "ko": "발버둥을 무기로 삼아라! 빠져나와라!"
+  },
+  {
+   "id": "mon_training_wriggle_03",
+   "en": "Fight your way free of the dizziness, get up!",
+   "ko": "어지러움을 떨쳐 내고 일어나라!"
+  },
+  {
+   "id": "mon_wisdom_adv_combo_01",
+   "en": "Learn a diversity of moves that bring tasty flavor to your rice!",
+   "ko": "네 밥에 감칠맛을 더해 줄 다양한 기술을 배워라!"
+  },
+  {
+   "id": "mon_wisdom_bas_combo_01",
+   "en": "Study the way of the cat! Each move must flow into the next!",
+   "ko": "고양이의 길을 배워라! 모든 동작이 다음 동작으로 이어져야 한다!"
+  },
+  {
+   "id": "mon_wisdom_fast_01",
+   "en": "With a swift strike, the snake interrupts the attack of the wild pig. This you will learn.",
+   "ko": "뱀은 재빠른 일격으로 멧돼지의 공격을 끊는다. 너는 이것을 배울 것이다."
+  },
+  {
+   "id": "mon_wisdom_taunt_01",
+   "en": "Learn to break down your adversary with well-placed taunts!",
+   "ko": "적절한 조롱으로 적을 무너뜨리는 법을 배워라!"
+  },
+  {
+   "id": "nin_bat_statsc_01",
+   "en": "People will call me Victor because I am thee.",
+   "ko": "사람들은 나를 빅터라 부르리라. 내가 바로 승자이니.",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 말장난: Victor(이름)/victor(승자). 둘 다 넣음"
+  },
+  {
+   "id": "nin_bat_statsc_02",
+   "en": "I am the dog that is top! Woof woof!",
+   "ko": "내가 이 바닥의 대장견이다! 멍멍!",
+   "ko_draft1": "내가 바로 꼭대기에 있는 개다! 멍멍!",
+   "review2": "말장난 후보"
+  },
+  {
+   "id": "nin_bat_statsc_03",
+   "en": "Shh! Listen to my silence.",
+   "ko": "쉿. 내 침묵에 귀 기울여라.",
+   "ko_draft1": "쉿! 나의 침묵을 들어라.",
+   "review2": "번역 다듬기"
+  },
+  {
+   "id": "nin_bat_statsc_04",
+   "en": "Apt, able, dexterous, bequeathed, undefinable.",
+   "ko": "능숙하고, 유능하고, 날렵하고, 물려받았고, 정의할 수 없다.",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 원문이 단어 나열. bequeathed가 맥락상 어색"
+  },
+  {
+   "id": "nin_bat_statsc_05",
+   "en": "So this is the feeling of ninjecstacy! Awwwww",
+   "ko": "이것이 바로 닌자 황홀경이로구나! 아아아!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 재청취 필요: 후보의 닌자경(忍者境)은 한자를 써서 자막 글꼴에 없음. 기존 닌자 황홀경 유지. 후보: 아아... 이것이 바로 닌자경... 아니, 황홀경인가."
+  },
+  {
+   "id": "nin_bat_statsc_06",
+   "en": "The ninja sun has risen to cast shadows upon all those ninja-fied!",
+   "ko": "닌자의 태양이 떠올라 닌자당한 모든 자에게 그림자를 드리운다!"
+  },
+  {
+   "id": "nin_bat_statsc_07",
+   "en": "My victory has been delivered by the ends of my extremities!",
+   "ko": "나의 승리는 내 사지 끝에서 배달되었다!"
+  },
+  {
+   "id": "nin_bat_statsc_08",
+   "en": "Ha! My dominance is destined because my presence is present!",
+   "ko": "하! 내 존재가 존재하니 나의 지배는 운명이다!"
+  },
+  {
+   "id": "nin_bat_statsc_09",
+   "en": "Is it my power, or asthma which leaves you breathless?",
+   "ko": "너를 숨 막히게 하는 것이 내 힘이냐, 천식이냐?"
+  },
+  {
+   "id": "nin_bat_statsc_10",
+   "en": "Well, colour me ninja!",
+   "ko": "이야, 역시 난 닌자라니까!",
+   "ko_draft1": "이런, 닌자 색으로 물들었군!",
+   "review2": "번역 다듬기"
+  },
+  {
+   "id": "nin_bat_statst_01",
+   "en": "We are the combination of more than one!",
+   "ko": "우리는 하나 이상의 결합이다!"
+  },
+  {
+   "id": "nin_bat_statst_02",
+   "en": "You are witness to fantastic fists of fury!",
+   "ko": "너희는 환상적인 분노의 주먹을 목격했다!"
+  },
+  {
+   "id": "nin_bat_statst_03",
+   "en": "Bigger we look from the ground up!",
+   "ko": "바닥에서 올려다보면 우리가 더 커 보이지!"
+  },
+  {
+   "id": "nin_bat_statst_04",
+   "en": "You cannot divide. What is one?",
+   "ko": "하나인 것은 나눌 수 없다.",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 확정 원문은 의문문이지만 large-v3의 'You cannot divide what is one'으로 해석"
+  },
+  {
+   "id": "nin_bat_statst_05",
+   "en": "First there is me, then there is us.",
+   "ko": "처음엔 내가 있고, 그다음에 우리가 있다."
+  },
+  {
+   "id": "nin_bat_statst_06",
+   "en": "When I say jump, people say why. I say SHUT UP!",
+   "ko": "내가 뛰라고 하면 사람들은 왜냐고 묻지. 그럼 난 말한다. 닥쳐!"
+  },
+  {
+   "id": "nin_bat_statst_07",
+   "en": "We have gifted them with wounds and given ourselves feelings of guiltlessness.",
+   "ko": "우리는 그들에게 상처를 선물하고, 우리 자신에겐 죄책감 없는 기분을 선물했다."
+  },
+  {
+   "id": "nin_bat_statst_08",
+   "en": "Hey, you there! Look inside us! We have guts!",
+   "ko": "어이, 거기! 우리 속을 봐라! 우린 배짱이 있다!"
+  },
+  {
+   "id": "nin_bat_statst_09",
+   "en": "I speak for us when I say nothing, nothing at all.",
+   "ko": "아무 말도 하지 않을 때 나는 우리를 대변한다. 아무 말도."
+  },
+  {
+   "id": "nin_bat_statst_10",
+   "en": "We will look back on this day as one of a day that has been part of past.",
+   "ko": "우리는 오늘을 과거의 일부였던 날들 중 하루로 돌아보게 되리라."
+  },
+  {
+   "id": "nin_cha_statsc_01",
+   "en": "I leave you now with two celebratory words. I am Ninja!",
+   "ko": "딱 두 단어로 말하지. 내가! 바로! 닌자다!",
+   "ko_draft1": "축하의 두 마디를 남기겠다. 나는 닌자다!",
+   "review2": "말장난 후보"
+  },
+  {
+   "id": "nin_cha_statsc_02",
+   "en": "You may now ask yourself, am I incredible much? Yes, much.",
+   "ko": "이제 스스로 물어보아라. 내가 엄청 대단한가? 그래, 엄청."
+  },
+  {
+   "id": "nin_cha_statsc_03",
+   "en": "Ah, a most fortuitous climax. My feeling is gladly and celebration-ly!",
+   "ko": "아, 참으로 행운의 절정이로다. 기쁘고 축하할 기분이다!"
+  },
+  {
+   "id": "nin_cha_statsc_04",
+   "en": "Behold all that is Ultimate Ninja! Now behold more!",
+   "ko": "궁극의 닌자 그 모든 것을 보라! 이제 더 보라!"
+  },
+  {
+   "id": "nin_cha_statsc_05",
+   "en": "A thousand crows descend upon us, and call my praises annoyingly. Call yah!",
+   "ko": "까마귀 천 마리가 내려와 내 칭송을 시끄럽게 외친다. 까악!"
+  },
+  {
+   "id": "nin_cha_statst_01",
+   "en": "Could you not expect the union of such impressiveness?",
+   "ko": "이토록 인상적인 결합을 예상하지 못했느냐?"
+  },
+  {
+   "id": "nin_cha_statst_02",
+   "en": "This brutal beating will forever please our retinas!",
+   "ko": "이 잔혹한 구타는 영원히 우리 망막을 즐겁게 하리라!"
+  },
+  {
+   "id": "nin_cha_statst_03",
+   "en": "Correct! We are the Angry Thunder Hooves of Stampeding Oxen!",
+   "ko": "맞다! 우리는 날뛰는 황소 떼의 성난 천둥 발굽이다!"
+  },
+  {
+   "id": "nin_cha_statst_04",
+   "en": "A num is nothing without his chuck. Hoi!",
+   "ko": "쌍절곤도 짝이 없으면 아무것도 아니다. 호이!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 말장난: nun/chuck(쌍절곤)을 둘로 나눔. 의역"
+  },
+  {
+   "id": "nin_cha_statst_05",
+   "en": "Behold our partnership of infamy, infamy and famousness!",
+   "ko": "보라, 악명과 악명과 유명함의 동맹을!"
+  },
+  {
+   "id": "nin_longtaunt_01",
+   "en": "Starlight Starfight!",
+   "ko": "별빛 번쩍, 별싸움 한판!",
+   "ko_draft1": "별빛 별싸움!",
+   "review2": "말장난 번역 후보"
+  },
+  {
+   "id": "nin_longtaunt_02",
+   "en": "Shooting Star!",
+   "ko": "별똥별이다!"
+  },
+  {
+   "id": "nin_longtaunt_03",
+   "en": "Star gaze at this",
+   "ko": "이 별이나 구경해라!"
+  },
+  {
+   "id": "nin_longtaunt_04",
+   "en": "Startling Stars of Ninja!",
+   "ko": "깜짝 놀랄 닌자의 별이다!"
+  },
+  {
+   "id": "nin_shorttaunt_01",
+   "en": "NINJARONIMO!",
+   "ko": "닌자로니모!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 말장난: 제로니모(Geronimo) 비틀기. 그대로 음역"
+  },
+  {
+   "id": "nin_shorttaunt_02",
+   "en": "Do you see my ninja-ness?",
+   "ko": "나의 닌자다움이 보이느냐?"
+  },
+  {
+   "id": "nin_shorttaunt_03",
+   "en": "But can you do this?",
+   "ko": "하지만 이건 할 수 있느냐?"
+  },
+  {
+   "id": "nin_shorttaunt_04",
+   "en": "You know kung fu!",
+   "ko": "쿵후 좀 하는구나!"
+  },
+  {
+   "id": "nin_shorttaunt_05",
+   "en": "Based by squeezing technique!",
+   "ko": "쥐어짜기 기술에 당했지!",
+   "ko_draft1": "쥐어짜기 기술 맛 좀 봐라!",
+   "decision": "의미 기준 확정(2026-11-28): Beaten by squeezing technique로 판단"
+  },
+  {
+   "id": "nin_shorttaunt_06",
+   "en": "I have Ninja Fury!",
+   "ko": "닌자의 분노다!"
+  },
+  {
+   "id": "nin_shorttaunt_07",
+   "en": "You make Angry Ninja.",
+   "ko": "닌자를 화나게 했구나."
+  },
+  {
+   "id": "nin_shorttaunt_08",
+   "en": "You mock me!",
+   "ko": "나를 조롱하느냐!"
+  },
+  {
+   "id": "nin_shorttaunt_09",
+   "en": "You challenge a ninja?",
+   "ko": "닌자에게 도전하느냐?"
+  },
+  {
+   "id": "nin_shorttaunt_10",
+   "en": "You want this?",
+   "ko": "이거 맛보고 싶으냐?"
+  },
+  {
+   "id": "nin_sto_statsc_hard",
+   "en": "Haha, thank you for my five stars. For that, I give you feminine side.",
+   "ko": "하하, 별 다섯 개를 줘서 고맙다. 그 보답으로 내 여성스러운 면을 보여 주마.",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 장면 맥락 확인 필요(무엇을 보여 주는지)"
+  },
+  {
+   "id": "nin_ui_bio",
+   "en": "A ninja says nothing, nothing, but unlike hands of a hummingbird, a whisper and a wash of wind, I am a shadow's shadow, and ninjas are cool.",
+   "ko": "닌자는 아무 말도 하지 않는다, 아무것도. 벌새의 날갯짓처럼 가볍게, 속삭임처럼, 한 줄기 바람처럼. 나는 그림자의 그림자다. 그리고 닌자는 멋지다.",
+   "ko_draft1": "닌자는 아무 말도 하지 않는다, 아무것도. 하지만 벌새의 손과 달리, 속삭임이자 한 줄기 바람인 나는 그림자의 그림자다. 그리고 닌자는 멋지다.",
+   "decision": "의미 기준 확정(2026-11-28): unlike hands of a hummingbird -> light like a hummingbird로 판단"
+  },
+  {
+   "id": "nin_var_statsc_01",
+   "en": "Haha, forget your face, I kick sand on your breasts!",
+   "ko": "하하, 얼굴은 됐고, 네 가슴에 모래를 차 주마!"
+  },
+  {
+   "id": "spa_bat_statsc_01",
+   "en": "Um, I think I roll. Yeah, I roll.",
+   "ko": "음, 나 좀 잘나가는 듯? 응, 역시 캔디 롤이지.",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 말장난: roll/rule + 캔디 롤 이름. 의역"
+  },
+  {
+   "id": "spa_bat_statsc_02",
+   "en": "My fist has a crush on your teeth!",
+   "ko": "내 주먹이 네 이빨한테 반했나 봐!"
+  },
+  {
+   "id": "spa_bat_statsc_03",
+   "en": "Proof I will not be in another made-for-TV movie!",
+   "ko": "이걸로 TV용 영화는 다시 안 찍어도 된다는 증거지!"
+  },
+  {
+   "id": "spa_bat_statsc_04",
+   "en": "My pants are so obviously kick-proof!",
+   "ko": "내 바지는 누가 봐도 발차기 방지용이거든!"
+  },
+  {
+   "id": "spa_bat_statsc_05",
+   "en": "FYI, I'm about to K-Y-A!",
+   "ko": "참고로, 이제 네 엉덩이를 걷어차 줄 거야!",
+   "ko_draft1": "참고로, 나 지금 키-야! 할 거야!",
+   "review2": "원문 해석 후보",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 검토 후보 2차 반영(조건부): 세 전사가 KYA에 일치한다. FYI와 짝을 이루므로 kick your ass의 머리글자 후보이나 약어 풀이는 추정."
+  },
+  {
+   "id": "spa_bat_statsc_06",
+   "en": "That hissy fitness finally paid off!",
+   "ko": "짜증 내며 몸부림친 보람이 있네!",
+   "ko_draft1": "그 짜증 피트니스가 드디어 효과를 봤어!",
+   "review2": "말장난 후보"
+  },
+  {
+   "id": "spa_bat_statsc_07",
+   "en": "I'm the star of this movie, get it?",
+   "ko": "이 영화 주인공은 나야, 알겠어?"
+  },
+  {
+   "id": "spa_bat_statsc_08",
+   "en": "In this corner, the reigning champion of the world, me!",
+   "ko": "이쪽 코너에는 현 세계 챔피언, 바로 나!"
+  },
+  {
+   "id": "spa_bat_statsc_09",
+   "en": "I think I just force-fed you some candy! Ha!",
+   "ko": "캔디 맛, 억지로라도 좀 봤지? 하!",
+   "ko_draft1": "방금 너한테 캔디를 억지로 먹인 것 같은데! 하!",
+   "review2": "말장난 번역 후보"
+  },
+  {
+   "id": "spa_bat_statsc_10",
+   "en": "And I look good doing it! Sweet!",
+   "ko": "게다가 하는 모습도 예쁘지! 달콤해!"
+  },
+  {
+   "id": "spa_bat_statst_01",
+   "en": "We rock like Gibraltar!",
+   "ko": "우린 지브롤터 바위처럼 끝내줘!"
+  },
+  {
+   "id": "spa_bat_statst_02",
+   "en": "The wannabes just got stung.",
+   "ko": "어설픈 따라쟁이들이 한 방 먹었네."
+  },
+  {
+   "id": "spa_bat_statst_03",
+   "en": "Look! A little pile of co-stars! Awwww!",
+   "ko": "어머, 같이 찍던 배우들이 한 무더기네!",
+   "ko_draft1": "봐! 조연들이 조그맣게 쌓여 있어! 아잉!",
+   "review2": "번역 다듬기"
+  },
+  {
+   "id": "spa_bat_statst_04",
+   "en": "Why, hello there! Nice to beat ya!",
+   "ko": "어머, 안녕! 때려서 반가워!"
+  },
+  {
+   "id": "spa_bat_statst_05",
+   "en": "Their adorable little chins are just so hittable!",
+   "ko": "쟤네 귀여운 턱은 정말 때리기 딱 좋다니까!"
+  },
+  {
+   "id": "spa_bat_statst_06",
+   "en": "That was easier than a stag party!",
+   "ko": "총각 파티보다 쉬웠어!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 농담의 뜻이 한국어로 잘 안 통함"
+  },
+  {
+   "id": "spa_bat_statst_07",
+   "en": "There's your motivation, groupies!",
+   "ko": "그게 너희 연기 동기야, 팬들아!"
+  },
+  {
+   "id": "spa_bat_statst_08",
+   "en": "will smother us in sequels, or trilogies, and whatever you call for movies.",
+   "ko": "속편에, 3부작에... 뭐였지, 영화 네 편짜리! 아주 우리를 영화로 파묻겠어.",
+   "ko_draft1": "속편이랑 3부작이랑, 영화 네 편짜리는 뭐라더라, 그걸로 우릴 파묻어 줄 거야.",
+   "review2": "원문 재확인 필요 · 조건부 번역",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 검토 후보 2차 반영(조건부): for/four가 갈리지만 3부작 다음의 숫자 및 말을 잊는 흐름으로 보면 four가 유력하다. 주어는 전사끼리 불일치하므로 단정하지 않았다."
+  },
+  {
+   "id": "spa_bat_statst_09",
+   "en": "Has anyone ever been so deadly and looked so good doing it?",
+   "ko": "이렇게 치명적이면서 이렇게 예뻤던 사람 있었어?"
+  },
+  {
+   "id": "spa_bat_statst_10",
+   "en": "Welcome to Winterville Population House.",
+   "ko": "승자 마을에 온 걸 환영해! 주민은 바로 우리!",
+   "ko_draft1": "윈터빌에 온 걸 환영해!",
+   "decision": "의미 기준 확정(2026-11-28): Welcome to Winnerville. Population: us로 판단"
+  },
+  {
+   "id": "spa_cha_statsc_01",
+   "en": "Yeah, that's right.",
+   "ko": "그래, 바로 그거야."
+  },
+  {
+   "id": "spa_cha_statsc_02",
+   "en": "TV Movie of the Week! Here I come!",
+   "ko": "이주의 TV 영화! 내가 간다!"
+  },
+  {
+   "id": "spa_cha_statsc_03",
+   "en": "Cheese ain't greater than me! Ha!",
+   "ko": "치즈도 나보다 대단하진 않아! 하!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 말장난 추정: grater(강판)/greater"
+  },
+  {
+   "id": "spa_cha_statsc_04",
+   "en": "Winning, so, rules!",
+   "ko": "이기는 거, 완전, 최고야!"
+  },
+  {
+   "id": "spa_cha_statsc_05",
+   "en": "I'd like to thank the Academy.",
+   "ko": "아카데미에 감사드려요."
+  },
+  {
+   "id": "spa_cha_statst_01",
+   "en": "Now we want to raise! And catering! And bathrooms!",
+   "ko": "이제 출연료 올려 줘! 케이터링도! 화장실도!"
+  },
+  {
+   "id": "spa_cha_statst_02",
+   "en": "We huffed and we puffed and we blew you all away. Woo!",
+   "ko": "후 불고 훅 불어서 너희 다 날려 버렸지. 우!"
+  },
+  {
+   "id": "spa_cha_statst_03",
+   "en": "You just can't stop the US bus, beep beep!",
+   "ko": "'우리' 버스는 못 멈춰, 빵빵!"
+  },
+  {
+   "id": "spa_cha_statst_04",
+   "en": "We are special! We really, really are!",
+   "ko": "우린 특별해! 진짜, 진짜로!"
+  },
+  {
+   "id": "spa_cha_statst_05",
+   "en": "I told you this was in the script!",
+   "ko": "이거 대본에 있다고 했잖아!"
+  },
+  {
+   "id": "spa_longtaunt_01",
+   "en": "Twisty Rooney!",
+   "ko": "빙글빙글 트위스트!",
+   "ko_draft1": "트위스티 루니!",
+   "decision": "의미 기준 확정(2026-11-28): 회전 기술 외침(Dizzy yo-yo, Tornado 계열)으로 판단"
+  },
+  {
+   "id": "spa_longtaunt_02",
+   "en": "Dizzy, dizzy, yo-yo!",
+   "ko": "빙글빙글 요요!"
+  },
+  {
+   "id": "spa_longtaunt_03",
+   "en": "Tornado!",
+   "ko": "토네이도!"
+  },
+  {
+   "id": "spa_longtaunt_04",
+   "en": "2, 4, 6, 8, who do I eliminate?",
+   "ko": "둘, 넷, 여섯, 여덟! 누굴 날려 버릴까?",
+   "ko_draft1": "둘, 넷, 여섯, 여덟, 누굴 탈락시킬까?",
+   "review2": "말장난 번역 후보"
+  },
+  {
+   "id": "spa_shorttaunt_01",
+   "en": "Say cheese!",
+   "ko": "자, 김치!"
+  },
+  {
+   "id": "spa_shorttaunt_02",
+   "en": "Pick her up!",
+   "ko": "들어 올려!"
+  },
+  {
+   "id": "spa_shorttaunt_03",
+   "en": "PUSSYAAA!",
+   "ko": "키야아아!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 원문 불확실: 기합 소리로 처리. 수위 확인 필요"
+  },
+  {
+   "id": "spa_shorttaunt_04",
+   "en": "Ew, you're sweaty!",
+   "ko": "으, 땀범벅이야!"
+  },
+  {
+   "id": "spa_shorttaunt_05",
+   "en": "Kiss my Kenny ass!",
+   "ko": "내 엉덩이에 뽀뽀나 해!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 원문 불확실: Kenny 뜻 불명(candy ass?)"
+  },
+  {
+   "id": "spa_shorttaunt_06",
+   "en": "You'll get spanked!",
+   "ko": "엉덩이 좀 맞아야겠네!",
+   "ko_draft1": "엉덩이 맞을 줄 알아!",
+   "review2": "기존 스크립트 윤문"
+  },
+  {
+   "id": "spa_shorttaunt_07",
+   "en": "Kiss my ass!",
+   "ko": "엉덩이에 뽀뽀나 하시지!"
+  },
+  {
+   "id": "spa_shorttaunt_08",
+   "en": "I got a surprise for ya!",
+   "ko": "깜짝 선물이 있거든!"
+  },
+  {
+   "id": "spa_ui_bio",
+   "en": "Hi, I'm Candy, I'm an Aquarius. I like quiet walks on the beach, good times, friendly people, cashmere, Virgin Chi-Chi's, music, sunshine, roller skating, and guys with big scars.",
+   "ko": "안녕, 난 캔디야. 물병자리고. 조용한 해변 산책, 즐거운 시간, 친절한 사람, 캐시미어, 무알코올 치치, 음악, 햇살, 롤러스케이트, 그리고 큰... 흉터 있는 남자를 좋아해.",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: Virgin Chi-Chi(무알코올 칵테일)와 'big... scars' 뜸 들이기 개그"
+  },
+  {
+   "id": "spa_var_statsc_01",
+   "en": "Eek! You dirty dunce! You said if I won, you wouldn't do this anymore!",
+   "ko": "꺅! 이 더러운 바보! 내가 이기면 더는 안 그런다고 했잖아!"
+  },
+  {
+   "id": "ste_bat_statsc_01",
+   "en": "I THINK I JUST PULLED SOMETHING! OOOOH!",
+   "ko": "어우, 나 어디 삔 거 아냐? 아이고오...",
+   "ko_draft1": "나 방금 어디 삐끗한 것 같아! 아이고!",
+   "review2": "기존 스크립트 윤문"
+  },
+  {
+   "id": "ste_bat_statsc_02",
+   "en": "I AM LETHAL COMBO OF DIRECTOR, SLASH ACTOR, SLASH PITA APA, SLASH CHICOLO!",
+   "ko": "나는 감독 겸 배우 겸 뭐시기 겸 거시기의 치명적인 조합이다!",
+   "ko_draft1": "나는 감독 겸 배우 겸 피타 아파 겸 치콜로의 치명적인 조합이다!",
+   "decision": "의미 기준 확정(2026-11-28): PITA APA/CHICOLO 뜻 불명. 아무 직함이나 갖다 붙이는 자랑으로 처리"
+  },
+  {
+   "id": "ste_bat_statsc_03",
+   "en": "Look at me! Look at me! Please?",
+   "ko": "나 좀 봐! 나 좀 봐! 응?"
+  },
+  {
+   "id": "ste_bat_statsc_04",
+   "en": "That is right! I'm the man guy! Ayy!",
+   "ko": "그렇지! 내가 바로 상남자다! 에이!"
+  },
+  {
+   "id": "ste_bat_statsc_05",
+   "en": "Now you actors will listen to me, right? Right?",
+   "ko": "이제 배우들이 내 말 듣겠지? 그렇지?"
+  },
+  {
+   "id": "ste_bat_statsc_06",
+   "en": "So strong, and so pretty! Two-for-one bargain hunters!",
+   "ko": "힘도 세고 얼굴도 예쁘고! 여러분, 이게 바로 1+1 특가야!",
+   "ko_draft1": "이렇게 강하고 이렇게 예쁘다니! 1+1 알뜰 쇼핑이야!",
+   "review2": "말장난 번역 후보"
+  },
+  {
+   "id": "ste_bat_statsc_07",
+   "en": "EITHER MY PANTS JUST RIPPED, OR MY SPINE DID! EHEHEH!",
+   "ko": "방금 바지가 찢어졌거나 척추가 나갔어! 에헤헤!"
+  },
+  {
+   "id": "ste_bat_statsc_08",
+   "en": "winning feels so good",
+   "ko": "이기니까 너무 좋다..."
+  },
+  {
+   "id": "ste_bat_statsc_09",
+   "en": "I'm famous now, right? And people like me now, right? Why not?",
+   "ko": "나 이제 유명하지? 사람들이 이제 나 좋아하지? 왜 안 돼?"
+  },
+  {
+   "id": "ste_bat_statsc_10",
+   "en": "Now you guys will be the ones waking up in soaking bed.",
+   "ko": "이제 너희가 젖은 이불에서 깨어날 차례야."
+  },
+  {
+   "id": "ste_bat_statst_01",
+   "en": "Lucky for my team, I myself!",
+   "ko": "우리 팀은 운도 좋지! 나 같은 내가 있으니!",
+   "ko_draft1": "우리 팀은 운이 좋아. 내가 있으니까!",
+   "review2": "기존 스크립트 윤문"
+  },
+  {
+   "id": "ste_bat_statst_02",
+   "en": "I directed this to happen and it did! Why now?!",
+   "ko": "내가 이렇게 되라고 연출했더니 진짜 됐어! 왜 이제야?!"
+  },
+  {
+   "id": "ste_bat_statst_03",
+   "en": "Hee hee hee! I never win anything before! We, uh, go team!",
+   "ko": "히히히! 난 뭘 이겨 본 적이 없거든! 우리, 어, 팀 파이팅!"
+  },
+  {
+   "id": "ste_bat_statst_04",
+   "en": "When I directed myself there, I said to myself something along the line of... ...something!",
+   "ko": "거기서 나 자신을 연출할 때, 나한테 이런 식으로 말했지... ...뭔가를!"
+  },
+  {
+   "id": "ste_bat_statst_05",
+   "en": "SO THIS IS WHAT IT FEELS LIKE TO LAUGH AT PEOPLE! HEHEHEHE...",
+   "en_note": "확정 원문은 large-v3 전사로, 뒤에 HE가 수백 번 반복됨(환각). 앞부분만 기록",
+   "ko": "그래, 사람들을 비웃는 기분이 이런 거구나! 헤헤헤헤헤!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 확정 원문 뒷부분이 반복 환각. medium.en은 끝에 'This for you!'가 있음. 다시 들어 볼 것"
+  },
+  {
+   "id": "ste_bat_statst_06",
+   "en": "Don't be jealous, teammates! Be groupies instead! Please?",
+   "ko": "질투하지 마, 팀원들! 대신 내 팬이 돼 줘! 응?"
+  },
+  {
+   "id": "ste_bat_statst_07",
+   "en": "Now that they are beaten up, can I kick them? Someone say yes.",
+   "ko": "쟤들 다 뻗었으니 나 걷어차도 돼? 누가 된다고 해 줘."
+  },
+  {
+   "id": "ste_bat_statst_08",
+   "en": "For this win, we'd like to thank Xiao Ting, the director.",
+   "ko": "이 승리를 샤오 팅 감독님께 바칩니다."
+  },
+  {
+   "id": "ste_bat_statst_09",
+   "en": "The humiliating defeat is just so dutiful!",
+   "ko": "저 굴욕적인 패배, 정말 아름답군!",
+   "ko_draft1": "굴욕적인 패배가 아주 그럴 만했어!",
+   "decision": "의미 기준 확정(2026-11-28): dutiful -> beautiful 오용으로 판단"
+  },
+  {
+   "id": "ste_bat_statst_10",
+   "en": "Yay! We won! Now quick, get Scissor and cut me out of this suit! AHHH!",
+   "ko": "야호! 이겼다! 이제 빨리 가위 가져와서 이 옷 좀 잘라 줘! 으아아!"
+  },
+  {
+   "id": "ste_cha_statsc_01",
+   "en": "NOW I WON'T BE ONLY MEMBER OF MY FAN CLUB ANYMORE! Whee!",
+   "ko": "이제 내 팬클럽 회원이 나 혼자는 아니겠지! 야호!"
+  },
+  {
+   "id": "ste_cha_statsc_02",
+   "en": "It's not surprising! Normal for me being always great! Someone please tell Candy...",
+   "ko": "놀랄 일도 아니지! 나야 늘 대단하니까! 누가 캔디한테 좀 전해 줘..."
+  },
+  {
+   "id": "ste_cha_statsc_03",
+   "en": "Did you stupid cameraman get that? Did you get my close-up? I was perfect!",
+   "ko": "이 멍청한 카메라맨아, 방금 찍었어? 내 얼굴 클로즈업 잡았냐고! 나 완벽했잖아!",
+   "ko_draft1": "멍청한 카메라맨, 방금 찍었어? 내 클로즈업 찍었냐고? 완벽했잖아!",
+   "review2": "기존 스크립트 윤문"
+  },
+  {
+   "id": "ste_cha_statsc_04",
+   "en": "ALMOST NOT FAIR BECAUSE I AM ACTOR-DIRECTOR, LIKE HAVING TWO BRAINS AND FOUR HANDS!",
+   "ko": "거의 반칙이지. 난 배우 겸 감독이니까. 뇌 두 개에 손 네 개인 셈이야!"
+  },
+  {
+   "id": "ste_cha_statsc_05",
+   "en": "I KNEW IF I DIDN'T WEAR UNDERWEAR I COULD KICK HIGHER! I SO SMART!",
+   "ko": "팬티를 안 입으면 발차기가 더 높이 올라갈 줄 알았지! 나 너무 똑똑해!"
+  },
+  {
+   "id": "ste_cha_statst_01",
+   "en": "Wow! That team is good! But who's so great? Shao Ting! Who's his director? Shao Ting! Unretrievable!",
+   "ko": "와! 저 팀 잘하네! 근데 누가 그렇게 대단해? 샤오 팅! 감독은 누구? 샤오 팅! 믿을 수 없어!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 원문 Unretrievable을 unbelievable 오용으로 해석"
+  },
+  {
+   "id": "ste_cha_statst_02",
+   "en": "ALL TOGETHER NOW, Y.M.C. Why you all look at me like that?",
+   "ko": "다 같이, Y.M.C... 왜 다들 날 그렇게 봐?",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: YMCA 노래 개그(혼자 율동). 한국어로 통하는지 확인"
+  },
+  {
+   "id": "ste_cha_statst_03",
+   "en": "Three cheers for winning! Three cheers for us! Three cheers for me!",
+   "ko": "승리를 위해 만세 삼창! 우리를 위해 만세 삼창! 나를 위해 만세 삼창!"
+  },
+  {
+   "id": "ste_cha_statst_04",
+   "en": "For once I not talk to myself and say we are the greatest!",
+   "ko": "이번만큼은 혼잣말 아니고, 우리가 최고라고 말할게!"
+  },
+  {
+   "id": "ste_cha_statst_05",
+   "en": "GROUP HUG! GROUP HUG! GROPUG?",
+   "ko": "단체 포옹! 단체 포옹! 단체 포옥?",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 말장난(group hug/grope). 살리기 어려움"
+  },
+  {
+   "id": "ste_longtaunt_01",
+   "en": "You just stupid actors making more money than me!",
+   "ko": "멍청한 배우 주제에 나보다 출연료를 더 받아?!",
+   "ko_draft1": "너흰 나보다 돈 더 버는 멍청한 배우들일 뿐이야!",
+   "review2": "기존 스크립트 윤문"
+  },
+  {
+   "id": "ste_longtaunt_02",
+   "en": "I will make you love me, ladies!",
+   "ko": "아가씨들, 날 사랑하게 만들어 주지!"
+  },
+  {
+   "id": "ste_longtaunt_03",
+   "en": "I NEED NO STUNMAN!",
+   "ko": "스턴트맨 따윈 필요 없어!"
+  },
+  {
+   "id": "ste_longtaunt_04",
+   "en": "I was just acting beat up before you know!",
+   "ko": "아까는 맞은 척 연기한 거야, 알아?"
+  },
+  {
+   "id": "ste_shorttaunt_01",
+   "en": "I direct you to get hit!",
+   "ko": "맞으라고 연출해 주지!"
+  },
+  {
+   "id": "ste_shorttaunt_02",
+   "en": "STUPID ACTORS!",
+   "ko": "멍청한 배우들!"
+  },
+  {
+   "id": "ste_shorttaunt_03",
+   "en": "YOU DON'T MAKE MESS!",
+   "ko": "엉망으로 만들지 마!"
+  },
+  {
+   "id": "ste_shorttaunt_04",
+   "en": "NOW YOU GET PUNCHED!",
+   "ko": "이제 한 대 맞아라!"
+  },
+  {
+   "id": "ste_shorttaunt_05",
+   "en": "I WILL MAKE LADIES LOVE ME!",
+   "ko": "아가씨들이 날 사랑하게 만들 거야!"
+  },
+  {
+   "id": "ste_shorttaunt_06",
+   "en": "YOU PLAY DEAD NOW!",
+   "ko": "이제 죽은 척해!"
+  },
+  {
+   "id": "ste_shorttaunt_07",
+   "en": "I was acting beat up!",
+   "ko": "맞은 척한 거야!"
+  },
+  {
+   "id": "ste_shorttaunt_08",
+   "en": "I DIRECT YOU!",
+   "ko": "내가 연출한다!"
+  },
+  {
+   "id": "ste_sto_statsc_5star",
+   "en": "Ha ha ha ha! What a teeny weeny! My sausage could beat up your sausage!",
+   "ko": "하하하! 쪼끄만 게! 내 소시지가 네 소시지쯤은 두들겨 패겠다!",
+   "ko_draft1": "하하하하! 정말 쪼끄맣네! 내 소시지가 네 소시지를 이기겠다!",
+   "review2": "말장난 번역 후보"
+  },
+  {
+   "id": "ste_ui_bio",
+   "en": "After mastering everything as director of perfect films I decided to decide to become actor and display my ability for man to admire and ladies to horniness People always say Xiao, but you're so inflexible. How you gonna win? Then I tell them something very clever and witty Yeah",
+   "ko": "완벽한 영화의 감독으로 모든 걸 통달한 뒤, 나는 배우가 되기로 결심하기로 결심했지. 남자들은 감탄하고 여자들은 달아오르게 내 능력을 보여 주려고. 사람들은 늘 말해. 샤오, 넌 너무 뻣뻣한데 어떻게 이기려고? 그럼 난 아주 똑똑하고 재치 있는 말을 해 주지. 그래.",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 자막이 매우 길어 여러 줄로 나뉨. 화면에서 확인 필요"
+  },
+  {
+   "id": "ste_var_statsc_01",
+   "en": "Ha! You call Dad a Sausage of Envy? Right now I call this Envy Sausage!",
+   "ko": "하! 그걸 부러움의 소시지라고? 지금 이게 바로 부러운 소시지야!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 확정 원문 'Dad'를 medium.en의 'that'으로 해석"
+  },
+  {
+   "id": "xui_bat_statsc_01",
+   "en": "I will celebrate my win by bleeding out your nose!",
+   "ko": "네 코피로 내 승리를 축하하겠다!"
+  },
+  {
+   "id": "xui_bat_statsc_02",
+   "en": "My kicks on those have donkeys with birds on their thighs.",
+   "ko": "내 발차기는 허벅지에 가시 박힌 당나귀처럼 사납다!",
+   "ko_draft1": "내 발차기는... 허벅지에 새가 앉은 당나귀다.",
+   "decision": "의미 기준 확정(2026-11-28): donkeys with burrs on their thighs로 판단"
+  },
+  {
+   "id": "xui_bat_statsc_03",
+   "en": "I shall every time be the one who makes winning easy!",
+   "ko": "언제나 승리를 쉽게 만드는 건 바로 나다!"
+  },
+  {
+   "id": "xui_bat_statsc_04",
+   "en": "Like soaring wings of eagle! My nauseous, flaring dominance!",
+   "ko": "날아오르는 독수리 날개처럼! 벌름거리는 내 콧구멍이 압도한다!",
+   "ko_draft1": "날아오르는 독수리 날개처럼! 메스껍게 타오르는 나의 지배!",
+   "decision": "의미 기준 확정(2026-11-28): large-v3의 my nostrils flare dominates로 판단"
+  },
+  {
+   "id": "xui_bat_statsc_05",
+   "en": "To look back is to cross eyes.",
+   "ko": "뒤를 돌아보면 사팔뜨기가 된다."
+  },
+  {
+   "id": "xui_bat_statsc_06",
+   "en": "Every step forward is not two steps backward, but instead, a bleeding head.",
+   "ko": "한 걸음 전진은 두 걸음 후퇴가 아니라, 피 흘리는 머리다."
+  },
+  {
+   "id": "xui_bat_statsc_07",
+   "en": "A cat has claws as sharp as slivers, and I kill cats easily!",
+   "ko": "고양이 발톱은 가시처럼 날카롭지만, 난 고양이도 쉽게 죽인다!"
+  },
+  {
+   "id": "xui_bat_statsc_08",
+   "en": "Like a wild horse cut and capture, you cannot saddle me.",
+   "ko": "길들지 않는 야생마처럼, 너는 내게 안장을 얹을 수 없다.",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 원문 불확실: cut and capture 뜻 불명. 의역"
+  },
+  {
+   "id": "xui_bat_statsc_09",
+   "en": "From now until then, I will be read now and forever!",
+   "ko": "지금부터 그때까지, 나는 지금도 영원히도 기억되리라!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 원문 불확실: be read 뜻 불명. 의역"
+  },
+  {
+   "id": "xui_bat_statsc_10",
+   "en": "I am the salt in the wounds of destiny!",
+   "ko": "나는 운명의 상처에 뿌리는 소금이다!"
+  },
+  {
+   "id": "xui_bat_statst_01",
+   "en": "We are the bringers who bring you pain with a side of disgrace.",
+   "ko": "우리는 고통에 치욕을 곁들여 가져다주는 자들이다."
+  },
+  {
+   "id": "xui_bat_statst_02",
+   "en": "Demise, it's in their eyes.",
+   "ko": "파멸이 저들 눈에 보인다."
+  },
+  {
+   "id": "xui_bat_statst_03",
+   "en": "Our punches are hard, like peasant bread!",
+   "ko": "우리 주먹은 서민들이 먹는 빵처럼 딱딱하다!",
+   "ko_draft1": "우리 주먹은 농민 빵처럼 딱딱하다!",
+   "review2": "기존 스크립트 윤문"
+  },
+  {
+   "id": "xui_bat_statst_04",
+   "en": "The bittersweet taste of revenge tasting good!",
+   "ko": "복수의 씁쓸하고 달콤한 맛, 맛있다!"
+  },
+  {
+   "id": "xui_bat_statst_05",
+   "en": "Strike the final blowing!",
+   "ko": "마지막 일격을 날려라!"
+  },
+  {
+   "id": "xui_bat_statst_06",
+   "en": "Our will will be our challenger's will when they die!",
+   "ko": "우리의 의지가 저들이 죽을 때 남길 유언이 될 것이다!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 말장난: will(의지/유언)"
+  },
+  {
+   "id": "xui_bat_statst_07",
+   "en": "We will clean our bloodied fists with the fallen's tears!",
+   "ko": "쓰러진 자들의 눈물로 피 묻은 주먹을 씻겠다!"
+  },
+  {
+   "id": "xui_bat_statst_08",
+   "en": "We... we are the fun and funerals!",
+   "ko": "이야! 우린 유쾌하고도 무시무시하지!",
+   "ko_draft1": "우리는... 우리는 재미와 장례식이다!",
+   "decision": "의미 기준 확정(2026-11-28): Fun and Furious(영화 제목 패러디)로 판단"
+  },
+  {
+   "id": "xui_bat_statst_09",
+   "en": "WE ARE THE HOLDERS OF GORGEOUS!",
+   "ko": "우리는 아름다움의 소유자다!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 원문 불확실: medium.en은 'wholeness of creatures'"
+  },
+  {
+   "id": "xui_bat_statst_10",
+   "en": "Together we are a powerful orc to pussycats. We raise our cloud tentacles in victory.",
+   "ko": "함께라면 우리는 강력한 문어 고양이다! 승리의 발톱과 촉수를 치켜든다!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 확정 원문 뜻이 통하지 않아 medium.en('octopussy cat', 'claw and tentacles')으로 해석"
+  },
+  {
+   "id": "xui_cha_statsc_01",
+   "en": "I feel good feeling bad for those I have broken.",
+   "ko": "내가 부순 자들에게 미안해하니 기분이 좋다."
+  },
+  {
+   "id": "xui_cha_statsc_02",
+   "en": "And like the legs of serpents who wear no legs, my kicks are biting!",
+   "ko": "다리가 없는 뱀의 다리처럼, 내 발차기는 물어뜯는다!"
+  },
+  {
+   "id": "xui_cha_statsc_03",
+   "en": "This big win! I almost smile!",
+   "ko": "큰 승리다! 웃을 뻔했다!"
+  },
+  {
+   "id": "xui_cha_statsc_04",
+   "en": "I would kill 100 times for one chance to kill again!",
+   "ko": "한 번 더 죽일 기회를 위해서라면 백 번이라도 죽이겠다!"
+  },
+  {
+   "id": "xui_cha_statsc_05",
+   "en": "Yes, but I have bigger fish to fly!",
+   "ko": "그래, 하지만 난 날려 보낼 더 큰 물고기가 있다!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 관용구 오용: bigger fish to fry(더 중요한 일). 직역"
+  },
+  {
+   "id": "xui_cha_statst_01",
+   "en": "We have not avenged my family's debt, but still good practice.",
+   "ko": "가문의 원수는 아직 못 갚았지만, 좋은 연습이었다."
+  },
+  {
+   "id": "xui_cha_statst_02",
+   "en": "We strike out like rich girl angry at wilting flowers!",
+   "ko": "시든 꽃에 화난 부잣집 딸처럼 휘둘렀다!"
+  },
+  {
+   "id": "xui_cha_statst_03",
+   "en": "We will all remember this feeling till we forget!",
+   "ko": "잊을 때까지 이 기분을 기억하겠다!"
+  },
+  {
+   "id": "xui_cha_statst_04",
+   "en": "We put the kill in killing everybody!",
+   "ko": "모조리 죽이기? 그 '죽이기'는 우리가 맡지!",
+   "ko_draft1": "모두 죽이기의 '죽이기'가 바로 우리다!",
+   "review2": "말장난 후보"
+  },
+  {
+   "id": "xui_cha_statst_05",
+   "en": "Glory is ours to share by me alone.",
+   "ko": "영광은 우리 것이다. 나 혼자 나눠 갖겠다."
+  },
+  {
+   "id": "xui_longtaunt_01",
+   "en": "This is for my travels and family and goldfish.",
+   "ko": "이건 내 고생 몫, 가족 몫, 그리고 금붕어 몫이다!",
+   "ko_draft1": "이건 내 고생과 가족과 금붕어를 위한 거다!",
+   "review2": "공통 구절 번역 · 첫 항목 재청취",
+   "decision": "의미 기준 확정(2026-11-28): troubles and family and goldfish로 판단"
+  },
+  {
+   "id": "xui_longtaunt_02",
+   "en": "You are too fat. My friends show you fast diet.",
+   "ko": "넌 너무 뚱뚱하다. 내 부채가 급속 다이어트를 보여 주지.",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 확정 원문 friends를 medium.en의 fans(쉬탄의 무기인 부채)로 해석"
+  },
+  {
+   "id": "xui_longtaunt_03",
+   "en": "My blade want to taste your coverless liver and vomit your blood!",
+   "ko": "내 칼날이 네 겁쟁이 간을 맛보고 네 피를 토하고 싶어 한다!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 원문 coverless를 large-v3의 cowardice(겁쟁이)로 해석"
+  },
+  {
+   "id": "xui_longtaunt_07",
+   "en": "You are the child of a thousand bastard fathers!",
+   "ko": "넌 천 명의 개자식 아비를 둔 자식이다!"
+  },
+  {
+   "id": "xui_shorttaunt_01",
+   "en": "I hate you!",
+   "ko": "네가 싫다!"
+  },
+  {
+   "id": "xui_shorttaunt_02",
+   "en": "I avenge you!",
+   "ko": "복수하겠다!"
+  },
+  {
+   "id": "xui_shorttaunt_03",
+   "en": "You are a tongueless donkey!",
+   "ko": "이 혀 빠진 당나귀야!",
+   "ko_draft1": "넌 혀 없는 당나귀다!",
+   "review2": "재청취 후보",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 검토 후보 2차 반영(조건부): 한 전사의 tongueless donkey는 일관된 모욕이지만 다른 전사는 불명확하다. 혀 없는 당나귀의 뜬금없음을 남기되 외치는 대사처럼 줄였다."
+  },
+  {
+   "id": "xui_shorttaunt_04",
+   "en": "THIS IS FOR MY FAMILY!",
+   "ko": "가족을 위해서다!"
+  },
+  {
+   "id": "xui_shorttaunt_05",
+   "en": "You're too fat!",
+   "ko": "너무 뚱뚱하구나!"
+  },
+  {
+   "id": "xui_shorttaunt_07",
+   "en": "Blades like you!",
+   "ko": "칼날이 널 좋아한다!"
+  },
+  {
+   "id": "xui_shorttaunt_08",
+   "en": "You will rats!",
+   "ko": "쥐새끼 같은 놈!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 원문 불확실(사용자 수정본): 뜻 불명. 의역"
+  },
+  {
+   "id": "xui_shorttaunt_09",
+   "en": "My blade want to taste your liver!",
+   "ko": "내 칼날이 네 간을 맛보고 싶어 한다!"
+  },
+  {
+   "id": "xui_sto_generic_01",
+   "en": "AAAAAAAAH! DIE!",
+   "ko": "으아아아! 죽어라!"
+  },
+  {
+   "id": "xui_sto_generic_02",
+   "en": "SLICE AND DICE AND SLICE AND DICE AND SLICE AND DICE!",
+   "ko": "썰고 다지고! 썰고 다지고! 썰고 다지고!",
+   "ko_draft1": "썰고 다지고 썰고 다지고 썰고 다지고!",
+   "review2": "두 전사 비교 · 조건부",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 검토 후보 2차 반영(조건부): 관용적 짝인 slice and dice가 1안이다. 실제로 dance가 들리면 “썰고 춤추고!”로 반복하는 별도 농담이므로 말끝을 듣고 선택한다."
+  },
+  {
+   "id": "xui_sto_generic_03",
+   "en": "ELEPHANT!",
+   "ko": "코끼리!",
+   "decision": "의미 기준 확정(2026-11-28), 현 번역 유지: 장면 맥락 확인 필요"
+  },
+  {
+   "id": "xui_ui_bio_01",
+   "en": "My name is Sweet and Sour. My family was taken from me, so I will spend my eternity seeking out those who have wronged me. And when I find them, I will slice them up into one million pieces, then torture each piece and laugh at each piece till my gut hurt.",
+   "ko": "내 이름은 새콤달콤 쉬탄. 가족을 빼앗겼으니 나에게 잘못한 자들을 찾는 데 영원을 바치겠다. 그리고 찾아내면 백만 조각으로 썰어서, 조각마다 고문하고 배가 아플 때까지 조각마다 비웃어 주겠다."
+  }
+ ],
+ "revision": {
+  "round": 2,
+  "date": "2026-11-16",
+  "source": "translation_check.html KFC_REVIEW_SUGGESTIONS (user-edited) + exports/character_translation_check_*.json",
+  "rule": "adopt single-line candidates consistent with confirmed English; conflicts/alternatives/holds -> 재청취 필요"
+ },
+ "revision3": {
+  "date": "2026-11-28",
+  "rule": "user cannot settle by listening -> fix each uncertain line to the most plausible meaning; all checks resolved"
+ }
+}

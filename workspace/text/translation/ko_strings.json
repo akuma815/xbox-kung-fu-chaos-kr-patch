@@ -1,0 +1,6698 @@
+{
+  "schema_version": 1,
+  "phase": "untranslated_survey_ledger_not_build_input",
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "entries": [
+    {
+      "id": "global_en:LOCK_GAME_CHAMPIONSHIP",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_GAME_VARIETY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_GAME_BIO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_GAME_PAYOFF",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_1_MAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_2_MAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_3_MAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_4_MAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_5_MAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_6_MAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_7_MAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_1_DELETED",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_2_DELETED",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_3_DELETED",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_4_DELETED",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_5_DELETED",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_6_DELETED",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_7_DELETED",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_1_CLOSING",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_2_CLOSING",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_3_CLOSING",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_4_CLOSING",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_5_CLOSING",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_6_CLOSING",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_SURVIVAL2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_SURVIVAL3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_NC_TRAINING_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_NC_TRAINING_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_NC_TRAINING_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_NC_TRAINING_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_COMBAT_KILLS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_COMBAT_MOJO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_COMBAT_WOODEN_MAN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_COMBAT_POINTS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_OPTION_SPEED",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_OPTION_FILM_FILTERS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_BIO_LAM",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_BIO_NINJA",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_BIO_CHOP",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_BIO_SPANKY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_BIO_LUCY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_BIO_CHIKI",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_BIO_CAPTAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_BIO_XUITAN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_BIO_WU",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_PAYOFF_LAM",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_PAYOFF_NINJA",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_PAYOFF_CHOP",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_PAYOFF_SPANKY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_PAYOFF_LUCY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_PAYOFF_CHIKI",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_PAYOFF_CAPTAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_PAYOFF_XUITAN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_PAYOFF_WU",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_LAM",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_NINJA",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_CHOP",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_SPANKY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_LUCY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_CHIKI",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_CAPTAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_XUITAN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_WU",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_CHARACTER_CAPTAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_CHARACTER_SPANKY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_CHARACTER_ANG_WU",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVELS_GENERAL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_DEMO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_INCOMPLETE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_PREVIEWS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_FINALCUTS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_UNLOCK_CONGRATULATIONS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_UNLOCK_NEW_FEATURE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_UNLOCK_NEW_LEVEL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_UNLOCK_NOW_AVAILABLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TITLE_UNLOCK",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_LOCK_TYPE_LEVEL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_LOCK_TYPE_GAME",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_LOCK_TYPE_RULE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_LOCK_TYPE_OPTION",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_LOCK_TYPE_BIO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_LOCK_TYPE_OUTFIT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_LOCK_TYPE_CHARACTER",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_LOCK_TYPE_PAYOFF",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_LOCK_TYPE_VARIETY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PLAYER_LAM_SHORT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PLAYER_NINJA_SHORT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PLAYER_CHOP_SHORT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PLAYER_SPANKY_SHORT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PLAYER_LUCY_SHORT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PLAYER_CHIKI_SHORT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PLAYER_CAPTAIN_SHORT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PLAYER_XUITAN_SHORT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PLAYER_ANG_WU_SHORT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:PLAYER_LAM",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:PLAYER_NINJA",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:PLAYER_CHOP",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:PLAYER_SPANKY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:PLAYER_LUCY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:PLAYER_CHIKI",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:PLAYER_CAPTAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:PLAYER_XUITAN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:PLAYER_ANG_WU",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TITANIC_MAIN_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TITANIC_CLOSING_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TITANIC_DELETED_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_MAIN_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_CLOSING_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_DELETED_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SCIFI_MAIN_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SCIFI_CLOSING_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SCIFI_DELETED_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ADVENTURE_MAIN_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ADVENTURE_CLOSING_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ADVENTURE_DELETED_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FOREST_MAIN_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FOREST_CLOSING_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FOREST_DELETED_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_MAIN_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_CLOSING_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_DELETED_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WAREHOUSE_MAIN_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WAREHOUSE_DELETED_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_1_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_2_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_3_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_NC_TRAIN_1_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_NC_TRAIN_2_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_NC_TRAIN_3_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_NC_TRAIN_4_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_TITANIC_MAIN_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_TITANIC_CLOSING_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_TITANIC_DELETED_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_DINOSAUR_MAIN_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_DINOSAUR_CLOSING_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_DINOSAUR_DELETED_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_SCIFI_MAIN_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_SCIFI_CLOSING_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_SCIFI_DELETED_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_ADVENTURE_MAIN_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_ADVENTURE_CLOSING_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_ADVENTURE_DELETED_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_FOREST_MAIN_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_FOREST_CLOSING_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_FOREST_DELETED_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_KUNGFU_MAIN_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_KUNGFU_CLOSING_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_KUNGFU_DELETED_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_WAREHOUSE_MAIN_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_WAREHOUSE_DELETED_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_NC_SURVIVAL_1_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_NC_SURVIVAL_2_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_NC_SURVIVAL_3_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_NC_TRAIN_1_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_NC_TRAIN_2_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_NC_TRAIN_3_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:TIT_NC_TRAIN_4_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FC_SAVE_NAME",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TITANIC_MF_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TITANIC_CS_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TITANIC_DS_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_MF_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_CS_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_DS_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SCIFI_MF_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SCIFI_CS_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SCIFI_DS_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ADVENTURE_MF_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ADVENTURE_CS_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ADVENTURE_DS_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FOREST_MF_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FOREST_CS_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FOREST_DS_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_MF_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_CS_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_DS_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WAREHOUSE_MF_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WAREHOUSE_DS_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_1_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_2_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_3_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_NC_TRAINING_1_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_NC_TRAINING_2_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_NC_TRAINING_3_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_NC_TRAINING_4_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BAT_TITANIC_MF_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BAT_TITANIC_DS_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BAT_DINOSAUR_MF_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BAT_DINOSAUR_DS_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BAT_SCIFI_MF_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BAT_SCIFI_DS_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BAT_ADVENTURE_MF_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BAT_ADVENTURE_DS_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BAT_FOREST_MF_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BAT_FOREST_DS_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BAT_KUNGFU_MF_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BAT_KUNGFU_DS_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BAT_WAREHOUSE_DS_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_LEVEL_DESC_FULL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_LEVEL_DESC_MINI",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CHAMP_TITANIC_MF_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CHAMP_DINOSAUR_MF_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CHAMP_SCIFI_MF_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CHAMP_ADVENTURE_MF_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CHAMP_FOREST_MF_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CHAMP_KUNGFU_MF_DESC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TITANIC_MF_SAVE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TITANIC_DS_SAVE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_MF_SAVE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_DS_SAVE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SCIFI_MF_SAVE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SCIFI_DS_SAVE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ADVENTURE_MF_SAVE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ADVENTURE_DS_SAVE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FOREST_MF_SAVE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FOREST_DS_SAVE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_MF_SAVE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_DS_SAVE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WAREHOUSE_MF_SAVE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WAREHOUSE_DS_SAVE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BUTTON_SAVE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BUTTON_SELECT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BUTTON_CANCEL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BUTTON_BACK",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BUTTON_START",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BUTTON_CONTINUE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BUTTON_PLAY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BUTTON_DELETE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BUTTON_PLAY_FILM",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_STORY_SCORE_FIVE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_STORY_SCORE_FOUR",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_STORY_SCORE_THREE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_STORY_SCORE_TWO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_STORY_SCORE_ONE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ISLAND_INTRO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ISLAND_OUTRO_NINJA",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ISLAND_OUTRO_MASTER",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ISLAND_OUTRO_LUCY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ISLAND_OUTRO_CANDI",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ISLAND_OUTRO_MONKEY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ISLAND_OUTRO_CHOP",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ISLAND_OUTRO_XUI",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ISLAND_OUTRO_CAPTAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ISLAND_OUTRO_SHAO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ROUND_BATTLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ROUND_CHAMP",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ROUND_CHAMP_CLOSING",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_TITANIC_MF",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_TITANIC_DS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_TITANIC_CS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_DINO_MF",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_DINO_DS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_DINO_CS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_SCIFI_MF",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_SCIFI_DS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_SCIFI_CS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_ADVENTURE_MF",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_ADVENTURE_DS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_ADVENTURE_CS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_FOREST_MF",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_FOREST_DS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_FOREST_CS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_KUNGFU_MF",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_KUNGFU_DS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_KUNGFU_CS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_WAREHOUSE_MF",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_LEVEL_WAREHOUSE_DS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_TITANIC_MF",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_TITANIC_DS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_DINO_MF",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_DINO_DS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_SCIFI_MF",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_SCIFI_DS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_ADVENTURE_MF",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_ADVENTURE_DS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_FOREST_MF",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_FOREST_DS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_KUNGFU_MF",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_KUNGFU_DS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_WAREHOUSE_MF",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_WAREHOUSE_DS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_SURVIVAL1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_SURVIVAL2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_NC_SURVIVAL3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_SCORE_FREE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_SCORE_TEAM",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_TAKES_FREE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_TAKES_TEAM",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_STINKY_FREE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_STINKY_TEAM",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_MOJO_FREE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_MOJO_TEAM",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_POINTS_FREE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_POINTS_TEAM",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_NINJA_FREE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_NINJA_TEAM",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_SUDDEN_FREE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_SUDDEN_TEAM",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_WOODEN_FREE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_WOODEN_TEAM",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_BLOCK_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_COUNT_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_FAST",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_RECOVER",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_TRIP_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_MED_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_FAST_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_UNBLO_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_TAUNT_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_RUN_SPEC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_WIDE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_WOOD_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_WOOD_ADV",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_FIGHT_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_COMBAT_FREE_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FAIL_COMBAT_BLOCK_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FAIL_COMBAT_COUNT_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FAIL_COMBAT_FAST",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FAIL_COMBAT_RECOVER",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FAIL_COMBAT_TRIP_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FAIL_COMBAT_MED_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FAIL_COMBAT_FAST_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FAIL_COMBAT_UNBLO_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FAIL_COMBAT_TAUNT_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FAIL_COMBAT_RUN_SPEC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FAIL_COMBAT_WIDE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FAIL_COMBAT_WOOD_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FAIL_COMBAT_WOOD_TRAIN_ADV",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FAIL_COMBAT_FIGHT_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WIN_COMBAT_BLOCK_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WIN_COMBAT_COUNT_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WIN_COMBAT_FAST",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WIN_COMBAT_RECOVER",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WIN_COMBAT_TRIP_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WIN_COMBAT_MED_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WIN_COMBAT_FAST_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WIN_COMBAT_UNBLO_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WIN_COMBAT_TAUNT_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WIN_COMBAT_RUN_SPEC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WIN_COMBAT_WIDE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WIN_COMBAT_WOOD_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WIN_COMBAT_WOOD_TRAIN_ADV",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WIN_COMBAT_FIGHT_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_LAM_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_LAM_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_LAM_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_LAM_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_NINJA_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_NINJA_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_NINJA_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_NINJA_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_CHOP_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_CHOP_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_CHOP_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_CHOP_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_SPANKY_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_SPANKY_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_SPANKY_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_SPANKY_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_LUCY_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_LUCY_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_LUCY_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_LUCY_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_CHIKI_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_CHIKI_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_CHIKI_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_CHIKI_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_CAPTAIN_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_CAPTAIN_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_CAPTAIN_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_CAPTAIN_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_XUITAN_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_XUITAN_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_XUITAN_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_XUITAN_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_WU_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_WU_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_WU_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_VAR_WU_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_BLOCK_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_COUNT_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_FAST_COUNT_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_RECOVER_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_TRIP_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_MED_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_FAST_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_UNBLOCK_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_TAUNT_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_TAUNT_SIG_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_RUN_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WIDE_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_FIGHT_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_REDNINJA_HINT_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BLINDNINJA_HINT_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD1_SUB0",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD1_SUB1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD1_SUB2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD1_SUB3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD1_SUB4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD1_SUB5",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD1_SUB6",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD1_SUB7",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD1_SUB8",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD1_SUB9",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD1_SUB10",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD1_SUB11",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD1_SUB12",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD1_SUB13",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD1_SUB14",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB0",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB5",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB6",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB7",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB8",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB9",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB10",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB11",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB12",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB13",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB14",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB15",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB16",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB17",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB18",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB19",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB20",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB21",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB22",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB23",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB24",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB25",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TRAIN_WOOD2_SUB26",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_POINTS_FOR_ROUND",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_POLE_JUMPS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_POLE_HITS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_PRINCESS_CATCH_SUCCESS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_ENEMIES_INCINERATED",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_CLOSING_STAR_RATING",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_STUNTMEN_SAVED",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_STUNTMEN_ACCURACY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_NINJAS_KNOCKED",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_NINJA_KNOCK_ACCURACY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_GOLD_STOLEN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_GOLD_STOLEN_NUM",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_NINJAS_SAVED",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_NINJA_SAVE_ACCURACY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_PIRANHA_HITS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_PIRANHA_HIT_ACCURACY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_ALIENS_SAVED",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_OPPONENTS_KILLED",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_TOTAL_KILLS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_TOTAL_BEEN_KILLED",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_SUICIDE_DEATHS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_TAUNT_SUCCESS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_SIGNITURE_ATTACKS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_LIVES_REMAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_LIVES_TAKEN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_TOTAL_TIME_STINKY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_NUM_TIMES_STINKY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_TAUNT_POINTS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_NUM_KNOCKDOWN_POINTS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_NUM_KILLS_POINTS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_SIGNITURE_POINTS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_DEATH_POINTS_NEG",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_WOODEN_MAN_PERCENTAGE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_NINJAS_KILLED",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_BEST_NINJAS_KILLED",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_LIVES_GAINED",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_STAR_RATING",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_TIME",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_BEST_TIME",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_TIME_ALIVE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_TOTAL_POINTS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_TOTAL_TIME_WITH_MOJO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_NUM_TIMES_HAD_MOJO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_MOJO_POINTS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SUB_MULTISTAT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LAM_TITLE_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LAM_TITLE_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LAM_TITLE_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_NINJA_TITLE_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_NINJA_TITLE_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_NINJA_TITLE_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHOP_TITLE_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHOP_TITLE_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHOP_TITLE_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SPANKY_TITLE_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SPANKY_TITLE_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SPANKY_TITLE_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHIKI_TITLE_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHIKI_TITLE_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHIKI_TITLE_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CAPTAIN_TITLE_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CAPTAIN_TITLE_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CAPTAIN_TITLE_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_XUI_TITLE_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_XUI_TITLE_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_XUI_TITLE_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SHAO_TITLE_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SHAO_TITLE_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SHAO_TITLE_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LUCY_TITLE_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LUCY_TITLE_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LUCY_TITLE_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LAM_DESC_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LAM_DESC_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LAM_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_NINJA_DESC_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_NINJA_DESC_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_NINJA_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHOP_DESC_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHOP_DESC_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHOP_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SPANKY_DESC_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SPANKY_DESC_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SPANKY_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHIKI_DESC_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHIKI_DESC_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHIKI_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CAPTAIN_DESC_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CAPTAIN_DESC_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CAPTAIN_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_XUI_DESC_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_XUI_DESC_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_XUI_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SHAO_DESC_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SHAO_DESC_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SHAO_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LUCY_DESC_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LUCY_DESC_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LUCY_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ACTION_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ACTION_JUMP",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ACTION_ATTACK",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ACTION_HEAVY_ATTACK",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ACTION_FAST_ATTACK",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ACTION_WIDE_ATTACK",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ACTION_RUNNING_ATTACK",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ACTION_TRIP",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ACTION_BLOCK",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ACTION_TAUNT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ACTION_SPECIAL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ACTION_BUTT_JUMP",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ACTION_BUTT_ATTACK",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ACTION_BUTT_HEAVY_ATTACK",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ACTION_BUTT_FAST_ATTACK",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ACTION_BUTT_WIDE_ATTACK",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ACTION_BUTT_RUNNING_ATTACK",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ACTION_BUTT_TRIP",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ACTION_BUTT_BLOCK",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ACTION_BUTT_TAUNT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ACTION_BUTT_SPECIAL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:COMBAT_RULE_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:COMBAT_RULE_SCORE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:COMBAT_RULE_TAKES",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:COMBAT_RULE_MOJO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:COMBAT_RULE_POINTS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:COMBAT_RULE_WOODEN_MAN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:COMBAT_RULE_SUDDEN_DEATH",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:COMBAT_RULE_SCORE_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:COMBAT_RULE_TAKES_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:COMBAT_RULE_STINKY_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:COMBAT_RULE_MOJO_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:COMBAT_RULE_POINTS_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:COMBAT_RULE_WOODEN_MAN_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_SPEED_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_SPEED_VV_SLOW",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_SPEED_V_SLOW",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_SPEED_SLOW",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_SPEED_NORMAL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_SPEED_FAST",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_SPEED_V_FAST",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_SPEED_VV_FAST",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_SPEED_VV_SLOW_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_SPEED_V_SLOW_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_SPEED_SLOW_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_SPEED_NORMAL_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_SPEED_FAST_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_SPEED_V_FAST_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_SPEED_VV_FAST_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:FILM_EFFECT_UNLOCK",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:FILM_EFFECT_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:FILM_EFFECT_50S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:FILM_EFFECT_70S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:FILM_EFFECT_80S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:FILM_EFFECT_50S_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:FILM_EFFECT_70S_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:FILM_EFFECT_80S_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:COOL_CAMERA_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:COOL_CAMERA_NONE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:COOL_CAMERA_MIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:COOL_CAMERA_FULL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:COOL_CAMERA_NONE_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:COOL_CAMERA_MIN_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:COOL_CAMERA_FULL_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BOOL_TRUE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BOOL_FALSE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_POWER_UP_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_POWER_UP_YES_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_POWER_UP_NO_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ZOOM_CAMERA_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ZOOM_CAMERA_YES_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ZOOM_CAMERA_NO_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ANG_WU_DIRECT_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ANG_WU_DIRECT_YES_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ANG_WU_DIRECT_NO_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_NUMBER_WINS_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_WINS_ONE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_WINS_TWO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_WINS_THREE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_WINS_FOUR",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_WINS_FIVE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_WINS_ONE_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_WINS_TWO_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_WINS_THREE_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_WINS_FOUR_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:GAME_WINS_FIVE_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SOUND_VOLUME_MUSIC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SOUND_SUBTITLE_MUSIC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SOUND_VOLUME_EFFECTS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SOUND_SUBTITLE_EFFECTS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SOUND_VOLUME_CHAR",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SOUND_SUBTITLE_CHAR",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SOUND_VOLUME_DIRECTOR",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SOUND_SUBTITLE_DIRECTOR",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SOUND_OPTION_SOUNDTRACK",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SOUND_SUBTITLE_SOUNDTRACK",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_MUSIC_KUNG_FU_CHAOS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_MUSIC_ENTER_THE_DRAGON",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_MUSIC_KUNG_FU_FIGHTING",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FINALCUT_VOLUME_MUSIC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FINALCUT_SUBTITLE_MUSIC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FINALCUT_VOLUME_EFFECTS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FINALCUT_SUBTITLE_EFFECTS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FINALCUT_VOLUME_CHAR",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FINALCUT_SUBTITLE_CHAR",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FINALCUT_VOLUME_DIRECTOR",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FINALCUT_SUBTITLE_DIRECTOR",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FINALCUT_OPTION_STRACK",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FINALCUT_SUBTITLE_STRACK",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FINALCUT_OPTION_TUNE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FINALCUT_SUBTITLE_TUNE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:PLAYER_DIFFICULTY_EASY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:PLAYER_DIFFICULTY_MEDIUM",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:PLAYER_DIFFICULTY_HARD",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PLAYER_TEAM_ONE_FULL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PLAYER_TEAM_TWO_FULL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PLAYER_TEAM_THREE_FULL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PLAYER_TEAM_FOUR_FULL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:PLAYER_TEAM_ONE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:PLAYER_TEAM_TWO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:PLAYER_TEAM_THREE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:PLAYER_TEAM_FOUR",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:CONTROLLER_CONFIG_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:CONTROLLER_CONFIG_ONE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:CONTROLLER_CONFIG_TWO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:CONTROLLER_CONFIG_THREE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:CONTROLLER_CONFIG_FOUR",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:CONTROLLER_VIBRATION_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:CONTROLLER_AUTOBLOCK_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:CONTROLLER_SUB_CONFIG",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:CONTROLLER_SUB_VIB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:CONTROLLER_SUB_BLOCK",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ATTRACT_CONTROLLER",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ATTRACT_BUTTON",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_MAIN_MENU_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_MAIN_MENU_BUTTON_BATTLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_MAIN_MENU_SUBTITLE_BATTLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_MAIN_MENU_BUTTON_STORY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_MAIN_MENU_SUBTITLE_STORY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_MAIN_MENU_BUTTON_CHAMP",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_MAIN_MENU_SUBTITLE_CHAMP",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_MAIN_MENU_BUTTON_VARIETY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_MAIN_MENU_SUBTITLE_VARIETY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_MAIN_MENU_BUTTON_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_MAIN_MENU_SUBTITLE_TRAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_MAIN_MENU_BUTTON_SPECIAL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_MAIN_MENU_SUBTITLE_SPECIAL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_MAIN_MENU_BUTTON_OPTIONS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_MAIN_MENU_SUBTITLE_OPTIONS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_MAIN_MENU_BUTTON_FREE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_MAIN_MENU_SUBTITLE_FREE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CHAR_TITLE_SINGLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CHAR_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CHAR_TITLE_CPU",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PLAYER_ONE_SHORT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PLAYER_TWO_SHORT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PLAYER_THREE_SHORT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PLAYER_FOUR_SHORT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PLAYER_CPU_SHORT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PLAYER_ONE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PLAYER_TWO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PLAYER_THREE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PLAYER_FOUR",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PLAYER_CPU",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CHAR_SUBTITLE_ADD_PLAYER",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CHAR_SUBTITLE_INSERT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CHAR_SUBTITLE_ADD_CPU",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CHAR_ADD_HUMAN_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CHAR_ADD_CPU_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CHAR_AUTO_COMP_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SC_TITLE_NAME",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SC_TITLE_STYLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SC_TITLE_SPECIAL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SC_LAM_STYLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SC_LAM_SPECIAL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SC_NINJA_STYLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SC_NINJA_SPECIAL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SC_MONKEY_STYLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SC_MONKEY_SPECIAL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SC_LUCY_STYLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SC_LUCY_SPECIAL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SC_XUI_STYLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SC_XUI_SPECIAL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SC_CHOP_STYLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SC_CHOP_SPECIAL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SC_SPANKY_STYLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SC_SPANKY_SPECIAL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SC_CAPTAIN_STYLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SC_CAPTAIIN_SPECIAL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SC_SHAO_STYLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SC_SHAO_SPECIAL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_COMBAT_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_COMBAT_BUTTON_WOODEN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_COMBAT_SUBTITLE_WOODEN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_COMBAT_BUTTON_BLOCK",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_COMBAT_SUBTITLE_BLOCK",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_COMBAT_BUTTON_THREESIXTY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_COMBAT_SUBTITLE_THREESIXTY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_COMBAT_BUTTON_RUN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_COMBAT_SUBTITLE_RUN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_COMBAT_BUTTON_TRIP",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_COMBAT_SUBTITLE_TRIP",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_COMBAT_BUTTON_RECOVER",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_COMBAT_SUBTITLE_RECOVER",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_COMBAT_BUTTON_COUNTER",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_COMBAT_SUBTITLE_COUNTER",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_COMBAT_BUTTON_FAST",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_COMBAT_SUBTITLE_FAST",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_COMBAT_BUTTON_TAUNT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_COMBAT_SUBTITLE_TAUNT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_COMBAT_BUTTON_WOODEN_ADV",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_COMBAT_SUBTITLE_WOODEN_ADV",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_LEVEL_SELECT_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_LOADING_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_LOADING",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_LOADING_READY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_LOADING_READY_REPLAY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_LOADING_UNLOAD",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CHAMP_INTRO_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CHAMP_INTRO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_STORY_RES_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_STORY_RES_BUTTON_AGAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_STORY_RES_SUBTITLE_AGAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_STORY_RES_BUTTON_CONTINUE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_STORY_RES_SUBTITLE_CONTINUE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_STORY_RES_BUTTON_QUIT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_STORY_RES_SUBTITLE_QUIT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BATTLE_MODE_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BATTLE_MODE_BUTTON_FREE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BATTLE_MODE_SUBTITLE_FREE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BATTLE_MODE_BUTTON_TEAM",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BATTLE_MODE_SUBTITLE_TEAM",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BATTLE_DETAILS_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INSTRUCT_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SUDDEN_DEATH_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_B_STATS_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_BUTTON_CONTINUE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_SUBTITLE_CONTINUE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_BUTTON_FINISH",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_SUBTITLE_FINISH",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_BUTTON_VIEW_FC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_SUBTITLE_VIEW_FC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_BUTTON_SAVE_FC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_SUBTITLE_SAVE_FC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_BUTTON_QUIT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_SUBTITLE_QUIT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_BUTTON_DEL_FC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_B_RESULTS_SUBTITLE_DEL_FC",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_A_RESULTS_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_A_RESULTS_NEXT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_A_RESULTS_NEXT_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_A_RESULTS_AGAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_A_RESULTS_AGAIN_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_A_RESULTS_CHOOSE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_A_RESULTS_CHOOSE_SUB",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_A_RESULTS_BUTTON_QUIT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_A_RESULTS_SUBTITLE_QUIT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FINALCUT_OPTIONS_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INTRO_FINAL_CUT_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_INTRO_FINAL_CUT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FC_SAVE_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FC_SPACE_REMAINING",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FC_SAVED_AS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FC_BLOCKS_TOP_OUT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CHAMP_MODE_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CHAMP_MODE_BUTTON_FREE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CHAMP_MODE_SUBTITLE_FREE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CHAMP_MODE_BUTTON_TEAM",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CHAMP_MODE_SUBTITLE_TEAM",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CHAMP_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_C_RESULTS_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_C_RESULTS_BUTTON_CONTINUE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_C_RESULTS_SUBTITLE_CONTINUE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_C_RESULTS_BUTTON_FINISH",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_C_RESULTS_SUBTITLE_FINISH",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_C_RESULTS_BUTTON_QUIT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_C_RESULTS_SUBTITLE_QUIT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_C_RESULTS_LIFE_STAR",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_C_RESULTS_BUTTON_CON_RES",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_FAIL_LEVEL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_WIN_LEVEL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_BUTTON_CONT_WIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SUBTITLE_CONTI_WIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_BUTTON_CONT_FAIL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SUBTITLE_CONT_FAIL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_BUTTON_QUIT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SUBTITLE_QUIT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_BUTTON_RESUME",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_SUBTITLE_RESUME",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_BUTTON_SOUND",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_SUBTITLE_SOUND",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_BUTTON_CONTROL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_SUBTITLE_CONTROL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_BUTTON_INSTRUCT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_SUBTITLE_INSTRUCT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_BUTTON_RETIRE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_SUBTITLE_RETIRE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_BUTTON_QUIT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_SUBTITLE_QUIT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_BUTTON_RESTART_LEVEL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_SUB_RESTART_LEVEL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_BUTTON_QUIT_LEVEL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_SUBTITLE_QUIT_LEVEL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_NON_BUTTON_RESUME",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_NON_SUBTITLE_RESUME",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_NON_BUTTON_SKIP",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_NON_SUBTITLE_SKIP",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_PAY_BUTTON_RESUME",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_PAY_SUBTITLE_RESUME",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_PAY_BUTTON_SKIP",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAUSE_PAY_SUBTITLE_SKIP",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_REPLAY_PAUSE_BUTTON_GO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_REPLAY_PAUSE_SUBTITLE_GO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_REPLAY_PAUSE_BUTTON_QUIT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_REPLAY_PAUSE_SUBTITLE_QUIT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SPECIAL_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SPECAIL_BUTTON_BIOS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SPECIAL_SUBTITLE_BIOS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SPECAIL_BUTTON_TRAILER",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SPECIAL_SUBTITLE_TRAILER",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SPECAIL_BUTTON_FIANL_CUT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SPECIAL_SUBTITLE_FINAL_CUT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SPECAIL_BUTTON_PAYOFF",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SPECIAL_SUBTITLE_PAYOFF",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SPECAIL_BUTTON_CREDITS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SPECIAL_SUBTITLE_CREDITS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SPECAIL_BUTTON_DEMO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SPECIAL_SUBTITLE_DEMO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_BIO_MENU_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FINALCUT_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FINALCUT_NONE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FINALCUT_SUB_PICK",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FINALCUT_SUB_NONE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_OPTIONS_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_OPTIONS_BUTTON_SOUND",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_OPTIONS_SUBTITLE_SOUND",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_OPTIONS_BUTTON_CONTROL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_OPTIONS_SUBTITLE_CONTROL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_OPTIONS_BUTTON_GAMEPLAY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_OPTIONS_SUBTITLE_GAMEPLAY",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_OPTIONS_SUBTITLE_SAVING",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SOUND_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONTROLLER_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONTROLLER_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONTROLLER_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONTROLLER_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONTROLLER_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_GLOBAL_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_LEVEL_RESTART_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_LEVEL_RESTART_YES",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_LEVEL_RESTART_NO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_LEVEL_RESTART_SUB_Y",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_LEVEL_RESTART_SUB_N",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_LEVEL_QUIT_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_LEVEL_QUIT_YES",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_LEVEL_QUIT_NO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_LEVEL_QUIT_SUB_YES",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_LEVEL_QUIT_SUB_NO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_GAME_QUIT_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_GAME_QUIT_YES",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_GAME_QUIT_NO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_GAME_QUIT_SUB_YES",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_GAME_QUIT_SUB_NO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_FC_DELETE_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_FC_DELETE_YES",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_FC_DELETE_NO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_FC_DELETE_SUB_YES",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_FC_DELETE_SUB_NO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_DEMO_QUIT_TITLE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_DEMO_QUIT_YES",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_DEMO_QUIT_NO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_DEMO_QUIT_SUB_YES",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONFIRM_DEMO_QUIT_SUB_NO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONTROL_DISCONNECT_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONTROL_DISCONNECT_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONTROL_DISCONNECT_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONTROL_DISCONNECT_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONTROL_DISCONNECT_1_GAME",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONTROL_DISCONNECT_2_GAME",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONTROL_DISCONNECT_3_GAME",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONTROL_DISCONNECT_4_GAME",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_CONTROL_DISCONNECT_ALL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WARNING_LOAD",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WARNING_OPTION_SPACE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WARNING_FINAL_CUT_SPACE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WARNING_FINAL_CUT_SAVE_FAIL",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WARNING_FINAL_CUT_NO_SLOTS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WARNING_FINAL_CUT_NO_LOAD",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_DEMO_BUTTON_QUIT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_DEMO_SUBTITLE_QUIT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FRACTION_SEPERATOR",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FINAL_CUT_SEPERATOR",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TIME_SEPERATOR",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_GAME_CHAMPIONSHIP_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_GAME_VARIETY_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_1_MAIN_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_2_MAIN_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_3_MAIN_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_4_MAIN_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_5_MAIN_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_6_MAIN_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_7_MAIN_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_1_DELETED_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_2_DELETED_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_3_DELETED_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_4_DELETED_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_5_DELETED_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_6_DELETED_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_7_DELETED_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_1_CLOSING_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_2_CLOSING_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_3_CLOSING_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_4_CLOSING_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_5_CLOSING_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_6_CLOSING_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_SURVIVAL2_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_SURVIVAL3_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_COMBAT_KILLS_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_COMBAT_MOJO_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_COMBAT_WOODEN_MAN_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_COMBAT_POINTS_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_OPTION_SPEED_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_OPTION_FILM_FILTERS_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_BIO_LAM_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_BIO_NINJA_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_BIO_CHOP_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_BIO_SPANKY_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_BIO_LUCY_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_BIO_CHIKI_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_BIO_CAPTAIN_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_BIO_XUITAN_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_BIO_WU_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_PAYOFF_LAM_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_PAYOFF_NINJA_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_PAYOFF_CHOP_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_PAYOFF_SPANKY_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_PAYOFF_LUCY_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_PAYOFF_CHIKI_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_PAYOFF_CAPTAIN_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_PAYOFF_XUITAN_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_PAYOFF_WU_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_LAM_1_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_LAM_2_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_LAM_3_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_NINJA_1_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_NINJA_2_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_NINJA_3_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_CHOP_1_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_CHOP_2_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_CHOP_3_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_SPANKY_1_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_SPANKY_2_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_SPANKY_3_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_LUCY_1_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_LUCY_2_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_LUCY_3_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_CHIKI_1_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_CHIKI_2_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_CHIKI_3_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_CAPTAIN_1_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_CAPTAIN_2_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_CAPTAIN_3_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_XUITAN_1_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_XUITAN_2_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_XUITAN_3_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_WU_1_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_WU_2_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VAR_WU_3_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_OUTFIT_LAM_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_OUTFIT_NINJA_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_OUTFIT_CHOP_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_OUTFIT_SPANKY_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_OUTFIT_LUCY_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_OUTFIT_CHIKI_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_OUTFIT_CAPTAIN_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_OUTFIT_XUITAN_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_TRAINING_COMBO1_NC_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_TRAINING_COMBO2_NC_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_TRAINING_FAST_COUNTER_NC_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_TRAINING_TAUNT_NC_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_CHARACTER_SPANKY_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_CHARACTER_CAPTAIN_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_CHARACTER_ANG_WU_S",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PERCENTAGE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_UNLOCKED",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_STARS_OUT_OF",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_LAM_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_LAM_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_LAM_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_NINJA_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_NINJA_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_NINJA_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_CHOP_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_CHOP_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_CHOP_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_SPANKY_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_SPANKY_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_SPANKY_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_LUCY_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_LUCY_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_LUCY_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_CHIKI_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_CHIKI_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_CHIKI_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_CAPTAIN_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_CAPTAIN_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_CAPTAIN_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_XUITAN_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_XUITAN_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_XUITAN_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_WU_1",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_WU_2",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_VARIETY_WU_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SPECAIL_BUTTON_ONLINE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SPECIAL_SUBTITLE_ONLINE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:LOCK_ONLINE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_STORY_RES_BUTTON_FIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_STORY_RES_SUBTITLE_FIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WARNING_OPTION_CORUPT",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_MF_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_CS_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_DS_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FOREST_MF_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FOREST_CS_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FOREST_DS_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ADVENTURE_MF_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ADVENTURE_CS_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ADVENTURE_DS_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TITANIC_MF_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TITANIC_CS_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TITANIC_DS_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_MF_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_CS_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_DS_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SCIFI_MF_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SCIFI_CS_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SCIFI_DS_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WAREHOUSE_MF_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WAREHOUSE_DS_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_1_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_2_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_3_DESC_3",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_MF_DESC_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_CS_DESC_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_KUNGFU_DS_DESC_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FOREST_MF_DESC_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FOREST_CS_DESC_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_FOREST_DS_DESC_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ADVENTURE_MF_DESC_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ADVENTURE_CS_DESC_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_ADVENTURE_DS_DESC_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TITANIC_MF_DESC_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TITANIC_CS_DESC_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_TITANIC_DS_DESC_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_MF_DESC_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_CS_DESC_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_DS_DESC_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SCIFI_MF_DESC_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SCIFI_CS_DESC_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SCIFI_DS_DESC_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WAREHOUSE_MF_DESC_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_WAREHOUSE_DS_DESC_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_1_DESC_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_2_DESC_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_NC_SURVIVAL_3_DESC_4",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_LOCK_TYPE_VARIETY_GAME",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_LIVES_LIVES_REMAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:STAT_KILLS_TOTAL_KILLS",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:CHAMP_CLOSE_MINUS_TWO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:CHAMP_CLOSE_MINUS_ONE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:CHAMP_CLOSE_NONE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:CHAMP_CLOSE_ONE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:CHAMP_CLOSE_TWO",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:NC_TRAINING_FAILURE",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_PAYOFF_EXPLAIN",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "global_en:IDS_SOMETHING",
+      "translation": "",
+      "review_state": "untranslated",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>캐릭터 번역 점검 · 검토 후보 2차</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#6b7280;--line:#e3e6eb;--accent:#2563eb;--warn:#b45309;--warnbg:#fef3c7;--ok:#15803d;--okbg:#dcfce7;--hold:#7c3aed;--holdbg:#ede9fe;--edit:#0369a1;--editbg:#e0f2fe}
+@media (prefers-color-scheme:dark){:root{--bg:#14161b;--card:#1d2027;--ink:#e6e8ec;--muted:#9aa1ad;--line:#2e333d;--accent:#60a5fa;--warn:#fbbf24;--warnbg:#3a2f12;--ok:#4ade80;--okbg:#14301f;--hold:#c4b5fd;--holdbg:#2a2342;--edit:#7dd3fc;--editbg:#10293a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,"Malgun Gothic",sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);padding:14px 16px}
+h1{margin:0 0 2px;font-size:20px}
+.sub{color:var(--muted);font-size:13px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+select,input[type=search],button{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+button{cursor:pointer}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.stat{margin-left:auto;color:var(--muted);font-size:13px}
+main{max-width:1000px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:12px}
+.top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.play{width:34px;height:34px;border-radius:50%;padding:0}
+.id{font-family:ui-monospace,Consolas,monospace;font-weight:600}
+.who{font-size:12px;padding:1px 8px;border-radius:99px;background:var(--editbg);color:var(--edit)}
+.st{margin-left:auto;font-size:12px;padding:1px 8px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+.st.ok{background:var(--okbg);color:var(--ok);border-color:transparent}
+.st.edit{background:var(--editbg);color:var(--edit);border-color:transparent}
+.st.hold{background:var(--holdbg);color:var(--hold);border-color:transparent}
+.en{margin:10px 0 6px}
+.why{background:var(--warnbg);color:var(--warn);border-radius:8px;padding:6px 10px;font-size:13px;margin-bottom:8px}
+.draft{color:var(--muted);font-size:13px;margin-bottom:4px}
+textarea{width:100%;font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);resize:vertical;min-height:44px}
+.row{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;align-items:center}
+.row input{flex:1;min-width:200px;font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.row button.on{outline:2px solid var(--accent)}
+.empty{color:var(--muted);text-align:center;padding:40px}
+@media (max-width:600px){.stat{margin-left:0;width:100%}}
+
+.suggestion{border:1px solid var(--accent);border-left-width:4px;border-radius:8px;padding:9px 12px;margin:10px 0;background:var(--card)}
+.suggestion .suggest-head{font-size:13px;font-weight:700;color:var(--accent)}
+.suggestion p{margin:6px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.suggestion .suggest-ko{font-weight:600}
+.suggestion .suggest-note,.suggestion .suggest-evidence{font-size:13px;color:var(--muted)}
+.candidate-help{font-size:13px;color:var(--muted);margin-top:6px}
+</style>
+</head>
+<body>
+<header>
+  <h1>캐릭터 번역 점검 · 검토 후보 2차</h1>
+  <div class="sub">캐릭터·스님 대사 번역 초안(미승인) 중 어색하거나 원문이 불확실한 줄을 모았습니다. 음성을 들으며 번역을 고치고, 끝나면 "JSON 내보내기" 파일을 넘겨 주세요.</div>
+  <details class="candidate-help"><summary>검토 후보 61줄 · 미승인 / 원문과 내 편집은 그대로</summary>
+    <div>후보 패널은 참고용입니다. 제안은 자동으로 적용되거나 JSON 내보내기에 포함되지 않습니다. 채택하려면 아래 번역 칸에 직접 고쳐 적어 주세요. 원문 확인 후보는 음성으로 확정된 문장이 아닙니다.</div>
+    <div>데이터는 이 HTML에 내장되어 있습니다. 원래 review 폴더에 두면 audio/ID.wav를 그대로 재생합니다. 파일 이름·위치를 바꾸면 브라우저의 기존 편집이 보이지 않을 수 있으니 기존 페이지에서 먼저 JSON을 내보내 보관하세요. 동일 위치의 교체본에서는 기존 저장키를 그대로 사용합니다.</div>
+  </details>
+  <details class="candidate-help" id="reference-links"><summary>참고 자료</summary>
+    <div><a href="https://everything2.com/title/Kung+Fu+Chaos" target="_blank" rel="noopener noreferrer">Everything2 · Kung Fu Chaos</a></div>
+    <div>사용자 제공 · 비공식 리뷰 참고 링크 · 본문 미확인 · 전사 근거 아님</div>
+    <div style="margin-top:6px"><a href="https://gamefaqs.gamespot.com/xbox/557709-kung-fu-chaos/faqs/28999" target="_blank" rel="noopener noreferrer">GameFAQs · Kung Fu Chaos Xbox 공략</a></div>
+    <div>사용자 제공 · alaskanpie (Vico), v1.25 (2008) · 비공식 게임 진행·맥락 참고 자료 · 음성 전사 근거 아님</div>
+    <div>검색 색인에서 스테이지·레벨, Mini Series와 캐릭터 소개 해금 관련 맥락을 확인한 자료입니다. 대사의 실제 발음이나 정확한 원문을 확정하는 데 사용하지 않습니다.</div>
+    <div><a href="https://www.gamingtarget.com/article.php?artid=2822" target="_blank" rel="noopener noreferrer">제작진 인터뷰</a> · 일부 도발의 엉뚱한 말맛은 작품의 연출입니다. 감독 대사는 촬영 지시와 재생 중 해설을 구분합니다.</div><div><a href="https://manualzz.com/doc/24503291/microsoft-kung-fu-chaos-video-game-user-manual" target="_blank" rel="noopener noreferrer">Xbox 매뉴얼</a> · 복귀작 줄거리, 닌자 일족, 캐릭터 영어 표기, Final Cuts의 맥락을 참고했습니다. 개별 대사의 전사를 확정하는 자료는 아닙니다.</div><div><a href="https://news.microsoft.com/source/2002/03/07/kung-fu-chaos-hits-xbox/" target="_blank" rel="noopener noreferrer">Microsoft 캐릭터 소개</a> · Xui Tan Sour의 애완 금붕어는 공식 설정입니다. 대사의 첫 항목은 아직 확인이 필요합니다.</div>
+  </details>
+  <div class="bar">
+    <select id="fScope"><option value="check">점검 대상만</option><option value="all">전체 번역</option><option value="suggested">검토 후보 61줄</option><option value="touched">고친/판정한 줄</option></select>
+    <select id="fWho"><option value="">모든 캐릭터</option></select>
+    <select id="fSt"><option value="">모든 상태</option><option value="todo">미판정</option><option value="ok">그대로 OK</option><option value="edit">수정함</option><option value="hold">보류</option></select>
+    <input type="search" id="fq" placeholder="검색 (ID·영어·한국어)">
+    <button class="primary" id="exp">JSON 내보내기</button>
+    <span class="stat" id="stat"></span>
+  </div>
+</header>
+<main id="list"></main>
+<script src="tcheck_data.js"></script><script>
+window.KFC_REVIEW_SUGGESTIONS = [{"id":"luc_shorttaunt_07","ko_candidate":"주먹 칵테일 한 잔 받아라, 얼간아!","en_candidate":"","kind":"말장난 번역 후보","note":"두 전사에서 Sip on this punch가 유지된다. 과일 펀치 한 잔과 주먹 한 방을 한 짧은 문장에 담았다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"spa_longtaunt_04","ko_candidate":"둘, 넷, 여섯, 여덟! 누굴 날려 버릴까?","en_candidate":"","kind":"말장난 번역 후보","note":"영어의 응원 구호 리듬이 탈락 위협으로 뒤집힌다. 한국어는 원문의 숫자 박자를 유지한다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"cho_shorttaunt_01","ko_candidate":"비열한 놈!","en_candidate":"Despicable! / It's Pickle Bull!","kind":"원문 재확인 필요","note":"medium.en 기준 가안. large-v3의 피클 불은 뜻이 통하지 않지만 실제 조어를 쓰는 캐릭터라 청취 검증 없이 바꾸지 않는다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"cap_shorttaunt_01","ko_candidate":"캡틴 원톤이다!","en_candidate":"Wondon / Wonton → Won Ton","kind":"이름 표기 검토","note":"두 전사 모두 뒤쪽을 비슷한 이름으로 받았으며 공식 캐릭터 표기는 Won Ton. 이 행의 정황을 별개 클립의 확인으로 간주하지 않음.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"cap_cha_statsc_04","ko_candidate":"이 원톤 님이 시비를 걸면, 넌 어쩔 건데?","en_candidate":"When I, Won Ton, look for trouble, what are you going to do?","kind":"원문 재확인 필요","note":"앞 약 0.22–0.98초. 캐릭터 이름을 자칭한다는 사용자 후보가 문법상 맞지만 세 자동 전사는 입증하지 못했다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"cap_cha_statst_05","ko_candidate":"잘 봐, 얘들아! 범죄자를 울보로 만드는 거야!","en_candidate":"","kind":"말장난 후보","note":"cry/crime 유사음을 그대로 베끼지 않고, 나쁜 놈을 울린다는 슈퍼히어로식 어린이 훈계를 살렸다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"chi_bat_statsc_07","ko_candidate":"시간은 신난 새처럼 날아가느니라. 바나나엔 초파리가 날아들지. 음!","en_candidate":"","kind":"말장난 후보","note":"time flies/fruit flies의 품사 전환은 그대로 옮기기 어려워 ‘날아가다/날아들다’로 반복감을 만들었다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"nin_bat_statsc_02","ko_candidate":"내가 이 바닥의 대장견이다! 멍멍!","en_candidate":"","kind":"말장난 후보","note":"세 전사가 dog that is top에 일치했다. 1인자의 뜻과 개 짖는 소리를 함께 남겼다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"nin_bat_statsc_10","ko_candidate":"이야, 역시 난 닌자라니까!","en_candidate":"","kind":"번역 다듬기","note":"colour me는 정말로 색칠하라는 명령이 아니다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"nin_cha_statsc_01","ko_candidate":"딱 두 단어로 말하지. 내가! 바로! 닌자다!","en_candidate":"","kind":"말장난 후보","note":"두 단어라 자랑하고 세 덩이로 끊어 말하는 농담을 옮겼다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"cap_longtaunt_08","ko_candidate":"정의를 위해 출렁출렁!","en_candidate":"Jiggling for justice!","kind":"번역 유지 권장","note":"새 small.en은 Jiggling으로 잡았다. 실제 청취 확인은 하지 않았다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"spa_bat_statsc_05","ko_candidate":"참고로, 이제 네 엉덩이를 걷어차 줄 거야!","en_candidate":"FYI, I'm about to K-Y-A!","kind":"원문 해석 후보","note":"세 전사가 KYA에 일치한다. FYI와 짝을 이루므로 kick your ass의 머리글자 후보이나 약어 풀이는 추정.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"spa_bat_statst_10","ko_candidate":"승자 마을에 온 걸 환영해! 주민은 바로 우리!","en_candidate":"Welcome to Winnerville. Population: us.","kind":"원문 재확인 필요","note":"세 전사가 Winterville/ Winterbell/Winter Bell 및 뒤 단어에서 갈린다. 승자의 마을과 주민 수 농담은 문맥 후보일 뿐.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"luc_ui_bio","ko_candidate":"어떤 싸움이든 받아 주지. 방아쇠만 보이면 신나게 당겨 주고. 쓰레기 같은 놈은 데리고 나가서 저녁값까지 내게 하지, 자기.","en_candidate":"by me dinner → buy me dinner","kind":"동음어·말장난 후보","note":"by와 buy는 동음어. trigger-happy와 take out의 쓰레기 버리기/데이트를 교차해 해석했다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"spa_bat_statsc_06","ko_candidate":"짜증 내며 몸부림친 보람이 있네!","en_candidate":"","kind":"말장난 후보","note":"양쪽 전사의 hissy fitness는 hissy fit와 fitness를 겹친 말이다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"xui_cha_statst_04","ko_candidate":"모조리 죽이기? 그 ‘죽이기’는 우리가 맡지!","en_candidate":"","kind":"말장난 후보","note":"두 전사가 일치하는 put the kill in killing의 의도적인 반복을 보존한다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"luc_sto_statsc_5star_01","ko_candidate":"내 발이 네 입에, 내 주먹이 네 얼굴에 꽂히면, 눈앞엔 별 다섯 개, 입안엔 피 맛뿐이지!","en_candidate":"my fist hits your face","kind":"조건부 번역","note":"해당 구절은 large-v3에서만 명확하다. 별점과 얻어맞아 별이 보인다는 뜻을 함께 남겼다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"luc_cha_statst_04","ko_candidate":"기분 끝내주네. 우린 맨날 이기거든!","en_candidate":"mighty fine / modified","kind":"원문 재확인 필요","note":"large-v3의 mighty fine 해석을 쓰면 fine/time 운도 맞는다. 원문 확인 전까지 가안.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"luc_sto_statsc_4star_02","ko_candidate":"빨리 뒈져, 애송이!","en_candidate":"Get dead quick / Get that quick","kind":"원문 재확인 필요","note":"dead일 때만 성립하는 후보.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"ste_bat_statst_09","ko_candidate":"beautiful이면 ‘저 굴욕적인 패배, 정말 아름답군!’ / dutiful이면 ‘참 성실하게도 굴욕적으로 졌군!’","en_candidate":"dutiful / beautiful","kind":"원문 재확인 필요","note":"양쪽 자동 전사는 dutiful. beautiful은 문맥 추정이며 원톤과 별개.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"ste_bat_statsc_02","ko_candidate":"나는 감독 겸 배우 겸 주먹잡이 겸 기둥서방의 치명적인 조합이다!","en_candidate":"beater-upper / gigolo?","kind":"원문 재확인 필요","note":"PITA APA 또는 BETA APPA / CHICOLO로 잡힌 단어의 문맥 후보일 뿐. 확인 전 번역 교체 금지.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"xui_bat_statst_08","ko_candidate":"Fun and Furious라면 ‘이야! 우린 유쾌하고도 무시무시하지!’ / fun in funerals라면 ‘장례식도 우리 덕에 즐거워진다!’","en_candidate":"Fun and Furious / fun in funerals?","kind":"원문 재확인 필요","note":"두 번째는 medium.en의 불완전한 전사를 토대로 삼은 확인 전 말장난 후보다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"cho_bat_statsc_11","ko_candidate":"촙은. 절대. 얼굴 안 구긴다. 말 그대로.","en_candidate":"","kind":"말장난 후보","note":"lose face는 체면을 잃는다는 뜻이지만 literally가 실제 얼굴을 가리키는 농담을 만든다. ‘얼굴 구기다’로 두 층을 전달한다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"spa_bat_statst_03","ko_candidate":"어머, 같이 찍던 배우들이 한 무더기네!","en_candidate":"","kind":"번역 다듬기","note":"두 전사의 co-stars는 함께 출연하는 배우들이다. 조연으로 한정하지 않는다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"luc_shorttaunt_03","ko_candidate":"신나게 터져 봐, 얼간이들아!","en_candidate":"","kind":"말장난 후보","note":"have a blast의 ‘신나게 놀다’와 blast의 폭발을 함께 남겼다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"luc_bat_statst_05","ko_candidate":"오늘의 특선, 굴욕 파이! 무한 리필이다, 얼간이들아!","en_candidate":"","kind":"말장난 다듬기","note":"eat humble pie는 패배나 잘못을 인정하고 굴욕을 맛본다는 표현. 식당 말투와 파이를 지운 의역보다 기존의 음식 소재를 유지한다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"lam_longtaunt_06","ko_candidate":"자네 그 멍청한 머리, 곧 따끔하게 깨우쳐 주겠네!","en_candidate":"","kind":"말장난 후보","note":"smart의 ‘영리하다/따끔거리다’를 대비한다. 원문보다 화자의 위협을 명확하게 한 후보.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"cap_bat_statsc_08","ko_candidate":"악당들 입에 주먹 샌드위치를 먹여 주지!","en_candidate":"","kind":"말장난 후보","note":"knuckle sandwich는 얻어맞는 주먹 한 방. 이 대사에서는 음식 비유를 일부러 살린다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"cho_shorttaunt_07","ko_candidate":"보류. 비언어 발성으로 확인되면 [신음] 등으로 표기.","en_candidate":"","kind":"원문 재확인 필요","note":"두 전사 모두 M을 반복해, ‘골치 아프다!’라는 번역을 뒷받침하지 않는다. 아직 음성 종류도 확정하지 않는다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"cho_bat_statst_06","ko_candidate":"roosts면 ‘우리가 이 판을 주름잡는다!’ / roasts면 ‘구이판은 우리가 접수했다!’","en_candidate":"We rule roosts! / We rule roasts!","kind":"원문 재확인 필요","note":"roosts라면 “rule the roost”(판을 쥐고 흔들다)를 비튼 자랑이다. 구이 쪽은 roasts가 실제로 들릴 때의 대안이다. 일본판 이름에 음식과 젓가락 이미지가 있다는 사실만으로 roasts를 확정할 수는 없다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"cho_bat_statsc_08","ko_candidate":"sword too가 맞으면 ‘나도 기쁘다. 칼도 기쁘다!’","en_candidate":"Happy now, so too– / Me happy now, sword too!","kind":"원문 재확인 필요","note":"두 번째 전사는 칼을 의인화한다. sword 발음 확인 전에는 확정하지 않는다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"chi_shorttaunt_02","ko_candidate":"present면 ‘네 선물이다!’ / pizza면 ‘피자 받아라!’","en_candidate":"Present for you! / Pizza for you!","kind":"원문 재확인 필요","note":"두 모델이 대상을 다르게 잡았다. 원음 확인 전에는 피자 농담을 새로 넣지 않는다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"xui_longtaunt_01","ko_candidate":"이건 내 가족 몫이다! 그리고 내 금붕어 몫까지!","en_candidate":"This is for my [travels / troubles] and family and goldfish!","kind":"공통 구절 번역 · 첫 항목 재청취","note":"두 자동 전사에서 family와 goldfish가 일치한다. Microsoft 캐릭터 소개도 애완 금붕어의 복수라는 설정을 뒷받침하므로 마지막에 농담을 살렸다. 첫 항목이 갈려 비교용 번역에서는 일단 보류했고, 원음 확인 후 복원한다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"cho_bat_statsc_05","ko_candidate":"공포를 몰고 오는 자! 운명을 몰고 오는 자! 그리고 아기는 업고 오는 자다!","en_candidate":"I am the sender of fear, bringer of fate, and carrier of baby.","kind":"말장난 번역 후보","note":"large-v3의 장엄한 삼단 나열을 기준으로 했다. 두 전사 모두 마지막에 아기가 나오고, 매뉴얼의 등에 아이를 업은 캐릭터 설정과도 맞는다. ‘몰고 오는/업고 오는’으로 박자와 마지막 반전을 살렸다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"cap_bat_statsc_09","ko_candidate":"세상에, 이 쫄쫄이 정말…!","en_candidate":"Holy moly, this spandex is a [chefe / jiffy].","kind":"원문 재확인 필요 · 조건부 번역","note":"두 자동 전사가 일치하는 구절까지만 옮긴 임시안이다. 끝이 chafe(살이 쓸리다)로 들리면 “세상에, 이 쫄쫄이 때문에 살 다 쓸리겠네!”가 대안이다. 원음부터 말끝이 잘린 농담이면 이 임시안처럼 여운을 남긴다. Xbox 매뉴얼의 쫄쫄이 농담은 캐릭터 맥락일 뿐, 이 클립의 말끝을 확정해 주지 않는다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"cap_sto_statsc_hard","ko_candidate":"좋아, 거품 올라온다! 오늘의 협찬은 온탕의 과일, 콩!","en_candidate":"","kind":"원문 재확인 필요 · 광고 패러디","note":"뒤는 medium.en의 hot tub fruit를 따른 조건부 번역이다. 콩을 먹고 나온 거품을 욕조 거품 광고처럼 발표하는 농담으로 읽힌다. large-v3의 heart of fruit와 갈려 끝부분은 재청취가 필요하다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"nin_longtaunt_01","ko_candidate":"별빛 번쩍, 별싸움 한판!","en_candidate":"","kind":"말장난 번역 후보","note":"starlight/starfight의 반복을 ‘별빛/별싸움’으로 살렸다. 원문의 짧은 기술명 같은 리듬을 우선했다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"xui_sto_generic_02","ko_candidate":"썰고 다지고! 썰고 다지고! 썰고 다지고!","en_candidate":"","kind":"두 전사 비교 · 조건부","note":"관용적 짝인 slice and dice가 1안이다. 실제로 dance가 들리면 “썰고 춤추고!”로 반복하는 별도 농담이므로 말끝을 듣고 선택한다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"luc_bat_statsc_04","ko_candidate":"몸이 들썩들썩, 멍이 울긋불긋!","en_candidate":"","kind":"말장난 번역 후보","note":"grooving/bruising의 끝소리를 그대로 옮기기보다 두 덩어리에 같은 박자를 주었다. 춤을 추기 시작하면 상대가 멍든다는 허세를 유지한다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"spa_bat_statsc_09","ko_candidate":"캔디 맛, 억지로라도 좀 봤지? 하!","en_candidate":"","kind":"말장난 번역 후보","note":"force-fed candy는 사탕을 억지로 먹이는 말인 동시에 캔디 본인에게 당했다는 도발이다. ‘캔디 맛을 보다’로 두 해석이 남는다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"spa_bat_statst_08","ko_candidate":"속편에, 3부작에… 뭐였지, 영화 네 편짜리! 아주 우리를 영화로 파묻겠어.","en_candidate":"","kind":"원문 재확인 필요 · 조건부 번역","note":"for/four가 갈리지만 3부작 다음의 숫자 및 말을 잊는 흐름으로 보면 four가 유력하다. 주어는 전사끼리 불일치하므로 단정하지 않았다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"ste_bat_statsc_06","ko_candidate":"힘도 세고 얼굴도 예쁘고! 여러분, 이게 바로 1+1 특가야!","en_candidate":"","kind":"말장난 번역 후보","note":"감독의 자기 자랑이 갑자기 할인 광고로 바뀐다. bargain hunters는 명사로 직역하지 않고 광고하듯 관객을 불렀다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"ste_cha_statsc_03","ko_candidate":"이 멍청한 카메라맨아, 방금 찍었어? 내 얼굴 클로즈업 잡았냐고! 나 완벽했잖아!","en_candidate":"","kind":"기존 스크립트 윤문","note":"카메라맨, close-up, 자신의 연기라는 연결이 선명해 기존 초안의 클로즈업을 유지했다. 카메라 앞에서 공을 자기에게 돌리는 감독의 투를 살렸다.","before":"멍청한 카메라맨, 방금 찍었어? 내 클로즈업 찍었냐고? 완벽했잖아!","evidence":"기존 번역 초안을 윤문. 기존 전사를 확정하거나 교체하지 않음."},{"id":"ste_longtaunt_01","ko_candidate":"멍청한 배우 주제에 나보다 출연료를 더 받아?!","en_candidate":"","kind":"기존 스크립트 윤문","note":"배우의 출연료를 질투하는 맥락이 드러나게 줄였다. 원문의 진술을 비꼬는 반문으로 바꾼 비교용 번역이다.","before":"너흰 나보다 돈 더 버는 멍청한 배우들일 뿐이야!","evidence":"기존 번역 초안을 윤문. 기존 전사를 확정하거나 교체하지 않음."},{"id":"chi_bat_statst_08","ko_candidate":"뼈는 유리, 주먹은 돌! 으하하!","en_candidate":"","kind":"기존 스크립트 윤문","note":"허약한 쪽과 강한 쪽을 뒤집어 놓는 대비를 살리고, 문장을 짧게 잘라 승리 구호처럼 읽히게 했다.","before":"뼈는 유리요 주먹은 돌이로다, 하하!","evidence":"기존 번역 초안을 윤문. 기존 전사를 확정하거나 교체하지 않음."},{"id":"chi_bat_statst_07","ko_candidate":"매가 닭장에서 불운한 수탉을 낚아채듯, 승리도 우리가 낚아채노라!","en_candidate":"","kind":"기존 스크립트 윤문","note":"두 동작에 모두 ‘낚아채다’를 써 비유의 반복을 유지했다. 수탉은 large-v3의 cockerel을 따른 기존 해석이다.","before":"매가 닭장에서 불운한 수탉을 채 가듯, 승리는 우리가 가져가노라!","evidence":"기존 번역 초안을 윤문. 기존 전사를 확정하거나 교체하지 않음."},{"id":"cap_bat_statsc_02","ko_candidate":"미안할 뻔했잖아, 아미고! 하하하!","en_candidate":"","kind":"기존 스크립트 윤문","note":"almost가 핵심이다. 거의 미안하다는 말 뒤에 웃어 버리는 도발이라 진짜 사과처럼 옮기지 않았다.","before":"미안할 지경이야, 아미고! 하하하하하!","evidence":"기존 번역 초안을 윤문. 기존 전사를 확정하거나 교체하지 않음."},{"id":"ste_bat_statst_01","ko_candidate":"우리 팀은 운도 좋지! 나 같은 내가 있으니!","en_candidate":"","kind":"기존 스크립트 윤문","note":"I’m myself라는 당연한 말이 감독의 자기 자랑이 된다. 그냥 ‘내가 있으니까’보다 일부러 자기 얘기를 두 번 하는 맛을 남겼다.","before":"우리 팀은 운이 좋아. 내가 있으니까!","evidence":"기존 번역 초안을 윤문. 기존 전사를 확정하거나 교체하지 않음."},{"id":"cap_cha_statsc_02","ko_candidate":"벽이다! 아니, 트럭이다! 아니라니까, 캡틴 원톤이다!","en_candidate":"","kind":"기존 스크립트 윤문","note":"슈퍼히어로 소개 흉내인데 날아가는 것 대신 묵직한 물체만 나온다. 벽, 트럭, 원톤의 재치 있는 순서를 유지했다.","before":"벽이다! 아니, 트럭이다! 아니, 캡틴 원톤이다!","evidence":"기존 번역 초안을 윤문. 기존 전사를 확정하거나 교체하지 않음."},{"id":"xui_bat_statst_03","ko_candidate":"우리 주먹은 서민들이 먹는 빵처럼 딱딱하다!","en_candidate":"","kind":"기존 스크립트 윤문","note":"hard와 punches가 들린다는 전사 기준으로 ‘농민 빵’이라는 직역을 다듬었다. 엉뚱한 빵 비유를 빼지 않았다. hot과 punters를 채택하려면 원음 확인이 필요하다.","before":"우리 주먹은 농민 빵처럼 딱딱하다!","evidence":"기존 번역 초안을 윤문. 기존 전사를 확정하거나 교체하지 않음."},{"id":"nin_bat_statsc_05","ko_candidate":"아아… 이것이 바로 닌자경(忍者境)… 아니, 황홀경인가.","en_candidate":"","kind":"말장난 번역 후보","note":"medium.en은 두 단어를 붙인 ninjecstacy, large-v3는 두 단어로 잡았다. ‘닌자경’은 한국어 말장난 실험안이며, 글자 제한이 빡빡하면 기존 ‘닌자 황홀경’을 우선한다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"cap_cha_statsc_03","ko_candidate":"소화전쯤이야 두 번만 뛰면 넘지! 그게 바로 나다!","en_candidate":"","kind":"말장난 번역 후보","note":"높은 건물도 단번에 뛰어넘는 슈퍼히어로 자랑과 달리 소화전도 두 번 뛰는 게 핵심이다. 말투로 허세를 살린다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"nin_bat_statsc_03","ko_candidate":"쉿. 내 침묵에 귀 기울여라.","en_candidate":"","kind":"번역 다듬기","note":"조용히 하라면서 자신의 침묵을 들으라는 모순이 농담이다. ‘귀 기울여라’로 진지하게 말해 대비를 살렸다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"luc_bat_statsc_06","ko_candidate":"부츠는 퍽퍽, 피는 뚝뚝!","en_candidate":"","kind":"말장난 번역 후보","note":"kicking/dripping을 직역하는 대신 두 구절 끝에 대응하는 의성어를 넣어 루시의 짧은 라임을 살렸다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"chi_cha_statsc_04","ko_candidate":"이 순간만 기다렸노라. 세 시간 십 분 하고도… 칠백 년을!","en_candidate":"","kind":"번역 다듬기","note":"평범한 기다림처럼 시작해 마지막에 말도 안 되는 세월을 덧붙인다. 숫자 순서와 양은 그대로다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"ste_sto_statsc_5star","ko_candidate":"하하하! 쪼끄만 게! 내 소시지가 네 소시지쯤은 두들겨 패겠다!","en_candidate":"","kind":"말장난 번역 후보","note":"작다고 놀린 뒤 소시지끼리 주먹질을 시키는 과장이다. 크기 농담과 소시지의 엉뚱한 의인화를 모두 남겼다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"chi_bat_statsc_08","ko_candidate":"나 미쳤노라! 벌처럼 미쳤노라! 어디 한번 윙윙대 볼까?","en_candidate":"buzz (후보)","kind":"말장난 번역 후보","note":"엉뚱한 벌 비유와 마지막 윙윙거리는 소리가 웃음의 중심이다. 멀쩡한 관용구로 바꾸지 않았다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"xui_shorttaunt_03","ko_candidate":"이 혀 빠진 당나귀야!","en_candidate":"You are a tongueless donkey! (후보)","kind":"재청취 후보","note":"한 전사의 tongueless donkey는 일관된 모욕이지만 다른 전사는 불명확하다. 혀 없는 당나귀의 뜬금없음을 남기되 외치는 대사처럼 줄였다.","before":"","evidence":"기존 자동 전사·문맥 대조. 직접 청취로 확정하지 않음."},{"id":"spa_shorttaunt_06","ko_candidate":"엉덩이 좀 맞아야겠네!","en_candidate":"","kind":"기존 스크립트 윤문","note":"설명조였던 문장을 캔디의 짧고 능청스러운 도발로 다듬었다. 두 전사의 시제 차이는 확정하지 않았다.","before":"엉덩이 맞을 줄 알아!","evidence":"기존 번역 초안을 윤문. 기존 전사를 확정하거나 교체하지 않음."},{"id":"ste_bat_statsc_01","ko_candidate":"어우, 나 어디 삔 거 아냐? 아이고오…","en_candidate":"","kind":"기존 스크립트 윤문","note":"승부 뒤 허세를 부리는 대신 어디 삐었다고 신음하는 반전이다. ‘어디’로 원문의 막연한 부상 부위를 유지했다.","before":"나 방금 어디 삐끗한 것 같아! 아이고!","evidence":"기존 번역 초안을 윤문. 기존 전사를 확정하거나 교체하지 않음."},{"id":"luc_var_statsc_02","ko_candidate":"죽으면 꿈도 못 꿔, 이 멍청아!","en_candidate":"","kind":"기존 스크립트 윤문","note":"원문의 위협을 유지하되 루시가 툭 내뱉는 한 호흡으로 줄였다.","before":"죽은 놈은 꿈도 못 꿔, 얼간아!","evidence":"기존 번역 초안을 윤문. 기존 전사를 확정하거나 교체하지 않음."}];
+</script>
+<script>
+const D = window.TCHECK || {records: []};
+const KEY = 'kfc_character_translation_check_v1';
+let S = {};
+try { S = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { S = {}; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+const CANDIDATES = Object.fromEntries((window.KFC_REVIEW_SUGGESTIONS || []).map(x => [x.id, x]));
+function suggestionHTML(id) {
+  const x = CANDIDATES[id];
+  if (!x) return '';
+  return `<aside class="suggestion" aria-label="미승인 검토 후보">
+    <div class="suggest-head">${esc(x.kind)} · 미승인 · 자동 적용 안 함</div>
+    ${x.en_candidate ? `<p lang="en">원문/해석 후보: ${esc(x.en_candidate)}</p>` : ''}
+    ${x.before ? '<p class="suggest-evidence">기존 번역: '+esc(x.before)+'</p>' : ''}
+    <p class="suggest-ko">${esc(x.ko_candidate)}</p>
+    <p class="suggest-note">${esc(x.note)}</p>
+    <p class="suggest-evidence">근거: ${esc(x.evidence)}</p>
+  </aside>`;
+}
+const whos = [...new Set(D.records.map(r => r.who))];
+whos.forEach(w => { const o = document.createElement('option'); o.value = w; o.textContent = w; $('fWho').appendChild(o); });
+let audio = null;
+function play(id, btn) {
+  if (audio) { audio.pause(); if (audio._id === id) { audio = null; btn.textContent = '▶'; return; } document.querySelectorAll('.play').forEach(b => b.textContent = '▶'); }
+  audio = new Audio('audio/' + id + '.wav'); audio._id = id; btn.textContent = '■';
+  audio.onended = () => { btn.textContent = '▶'; audio = null; }; audio.play();
+}
+function st(id) { return (S[id] && S[id].status) || 'todo'; }
+const LABEL = {todo: '미판정', ok: '그대로 OK', edit: '수정함', hold: '보류'};
+function render() {
+  const sc = $('fScope').value, w = $('fWho').value, fs = $('fSt').value, q = $('fq').value.trim().toLowerCase();
+  const rows = D.records.filter(r => (sc === 'all' || (sc === 'check' && r.check) || (sc === 'touched' && S[r.id]) || (sc === 'suggested' && CANDIDATES[r.id]))
+    && (!w || r.who === w) && (!fs || st(r.id) === fs)
+    && (!q || (r.id + ' ' + r.en + ' ' + r.ko + ' ' + ((S[r.id] || {}).ko || '') + ' ' + JSON.stringify(CANDIDATES[r.id] || '')).toLowerCase().includes(q)));
+  const L = $('list');
+  L.innerHTML = rows.length ? '' : '<div class="empty">조건에 맞는 줄이 없습니다.</div>';
+  for (const r of rows) {
+    const s = S[r.id] || {}, cur = s.ko != null ? s.ko : r.ko, t = st(r.id);
+    const c = document.createElement('div'); c.className = 'card';
+    c.innerHTML = `<div class="top"><button class="play" title="재생">▶</button><span class="id">${esc(r.id)}</span><span class="who">${esc(r.who)}</span><span class="st ${t}">${LABEL[t]}</span></div>
+      <div class="en">${esc(r.en)}</div>
+      ${r.check ? `<div class="why">${esc(r.check)}</div>` : ''}
+      ${suggestionHTML(r.id)}
+      ${s.ko != null && s.ko !== r.ko ? `<div class="draft">초안: ${esc(r.ko)}</div>` : ''}
+      <textarea rows="2">${esc(cur)}</textarea>
+      <div class="row"><button data-s="ok">그대로 OK</button><button data-s="hold">보류</button><button data-s="reset">초안으로 되돌리기</button><input placeholder="메모 (선택)" value="${esc(s.memo || '')}"></div>`;
+    c.querySelector('.play').onclick = e => play(r.id, e.currentTarget);
+    const ta = c.querySelector('textarea'), memo = c.querySelector('.row input');
+    ta.oninput = () => { const v = ta.value; S[r.id] = Object.assign(S[r.id] || {}, {ko: v, status: v === r.ko ? (S[r.id] && S[r.id].status === 'hold' ? 'hold' : 'todo') : 'edit', t: new Date().toISOString()}); save(); stat(); };
+    ta.onchange = render;
+    memo.onchange = () => { S[r.id] = Object.assign(S[r.id] || {status: 'todo'}, {memo: memo.value, t: new Date().toISOString()}); save(); };
+    c.querySelectorAll('[data-s]').forEach(b => {
+      if (b.dataset.s === t) b.classList.add('on');
+      b.onclick = () => {
+        const k = b.dataset.s;
+        if (k === 'reset') { delete S[r.id]; }
+        else { const v = ta.value; S[r.id] = Object.assign(S[r.id] || {}, {status: k === 'ok' && v !== r.ko ? 'edit' : k, ko: v, t: new Date().toISOString()}); }
+        save(); render();
+      };
+    });
+    L.appendChild(c);
+  }
+  stat(rows.length);
+}
+function stat(shown) {
+  const f = D.records.filter(r => r.check), done = f.filter(r => st(r.id) !== 'todo').length;
+  const edits = D.records.filter(r => st(r.id) === 'edit').length;
+  $('stat').textContent = (shown != null ? `표시 ${shown} · ` : '') + `점검 대상 ${done}/${f.length} 판정 · 수정 ${edits}줄`;
+}
+$('exp').onclick = () => {
+  const recs = D.records.filter(r => S[r.id]).map(r => ({id: r.id, en: r.en, ko_draft: r.ko, ko: (S[r.id].ko != null ? S[r.id].ko : r.ko), status: st(r.id), memo: S[r.id].memo || '', check: r.check, updated: S[r.id].t || ''}));
+  const out = {schema: 'kfc_character_translation_check_v1', exported_at: new Date().toISOString(), drafts: D.drafts,
+               note: 'human translation check of character-speech drafts', counts: {total: D.records.length, flagged: D.records.filter(r => r.check).length, decided: recs.length}, records: recs};
+  const d = new Date(), p = n => String(n).padStart(2, '0');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], {type: 'application/json'}));
+  a.download = `character_translation_check_${d.getFullYear()}${p(d.getMonth()+1)}${p(d.getDate())}_${p(d.getHours())}${p(d.getMinutes())}.json`;
+  a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+};
+['fScope', 'fWho', 'fSt'].forEach(i => $(i).onchange = render);
+$('fq').oninput = render;
+render();
+</script>
+</body>
+</html>

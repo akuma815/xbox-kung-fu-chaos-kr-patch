@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-11-08T05:49:39.972091+00:00",
+  "authored_by": "Parent localization worker, conservative source-order development selection",
+  "id": "hud_lives_numeric_suffix_001",
+  "source_text": "LIVES",
+  "draft_text": "목숨",
+  "source_identity": {
+    "identity": {
+      "asset_index": 58,
+      "texture_ordinal": 45,
+      "name": "hud_lives",
+      "struct_offset": 892596,
+      "struct_size": 4188,
+      "platform": 5,
+      "rw_format": 1280,
+      "has_alpha": 1,
+      "unknown": 0,
+      "width": 128,
+      "height": 32,
+      "depth": 32,
+      "mip_levels": 1,
+      "type": 4,
+      "xbox_format": 15,
+      "pixel_size": 4096,
+      "struct_sha256": "5432cdc1ea343dfda1135601877f54411270e887a3fad4259677021bcba55e19",
+      "status": "decoded_not_visually_inspected",
+      "png": "decoded/058_045_hud_lives.png",
+      "pixel_sha256": "1d7b38f10d770bcc1dbb783a2250995d81fb0a5424aa6b98c3f2702b3686eb76",
+      "rgba_sha256": "b503c03f3d4d823c2cddec478c96372a1bfbec15a2e8e30ff02e83d5beaf7e21"
+    },
+    "source_asset": {
+      "container": "global_en.group",
+      "member": "global_en.txd",
+      "member_index": 0,
+      "member_offset": 4096,
+      "iso_offset": 230107136,
+      "size": 1772712,
+      "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+      "extension": ".txd"
+    },
+    "visual_review": {
+      "asset_index": 58,
+      "texture_ordinal": 45,
+      "name": "hud_lives",
+      "png": "decoded/058_045_hud_lives.png",
+      "source_struct_sha256": "5432cdc1ea343dfda1135601877f54411270e887a3fad4259677021bcba55e19",
+      "review_method": "Actual decoded pixels viewed in labeled contact sheet; thumbnails are screening, not full-resolution pixel clearance",
+      "consumer_status": "unresolved_static_hints_only",
+      "population_status": "unresolved",
+      "visual_class": "pixel_text",
+      "transcription": "LIVES",
+      "review_source": "work/graphics_text_population_002/visual_reviews.json"
+    },
+    "pixel_equivalence_not_directly_viewed": null,
+    "status008": "original_unchanged_direct_iso_bound",
+    "status009": "original_unchanged_direct_iso_bound",
+    "native_008": {
+      "struct_offset": 892596,
+      "struct_size": 4188,
+      "sha256": "5432cdc1ea343dfda1135601877f54411270e887a3fad4259677021bcba55e19"
+    },
+    "native_009": {
+      "struct_offset": 892596,
+      "struct_size": 4188,
+      "sha256": "5432cdc1ea343dfda1135601877f54411270e887a3fad4259677021bcba55e19"
+    }
+  },
+  "scope": "Translate only existing hud_lives image; keep source %dl numeric-first template, existing descriptor width4, advance0.8 and code byte-identical. Do not adopt l%d reorder or add a space token/counter.",
+  "user_evidence": [
+    {
+      "message_id": "Sentinel_12c7a1b6c7a88191b8272ac141575074",
+      "text": "lives, life up 등 생명 관련된 용어 미번역"
+    },
+    {
+      "message_id": "Sentinel_d2673f3bf0548191a8f48e35c97878ba",
+      "text": "표시 상 목숨이 맞아"
+    }
+  ],
+  "font_selection": "Existing Galmuri EXPERIMENTAL 목숨 art in work/life_hud_font_001; exact selected bytes must be pinned by producer, no invented separately authored source file.",
+  "parent_visual_evidence": "Galmuri_EXPERIMENTAL_composition.png viewed: numeric-first 2/9/10/99/100 and diagnostic signs/large bounded values have complete label and separated digits at actualunit24; prefix option seen but not selected.",
+  "design_tradeoff": "Numeric-first 목숨 retains source composition and requires no executable/template changes. More idiomatic prefix or counter alternatives remain possible future human choices; this is not final presentation approval.",
+  "remaining_source_constraint": "8-sprite capacity and unguarded first-caller signed integer domain remain original limitations. No claims of universal safety, natural gameplay values or fixing that source issue. No new tokens or widened ink introduced.",
+  "state": "parent_selected_for_bounded_development_native_candidate",
+  "human_term_evidence": "User confirmed observed value means 목숨; not approval of every artwork/layout.",
+  "human_artwork_approval": false,
+  "human_layout_approval": false,
+  "selected_for_product_build": false,
+  "distribution_eligible": false,
+  "runtime": "NOT_RUN",
+  "lifeup": "Not selected or changed; separate energy/life branch still unresolved."
+}

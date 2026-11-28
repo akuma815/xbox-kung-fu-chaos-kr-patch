@@ -1,0 +1,562 @@
+{
+  "schema_version": 1,
+  "draft_id": "miniseries-titles-draft-002",
+  "purpose": "27_contextual_title_and_description_pairs",
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "context_package": "workspace/text/reports/miniseries_titles_002/context.json",
+  "entries": [
+    {
+      "id": "global_en:IDS_VARIETY_LAM_TITLE_1",
+      "draft_text": "취중 구출 작전\\n(쉬움)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LAM_TITLE_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LAM_DESC_1",
+      "draft_text": "몽롱한 시야로 술 취한 싸움꾼들을 구해라",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LAM_DESC_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LAM_TITLE_2",
+      "draft_text": "얼음 닌자들\\n(쉬움)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LAM_TITLE_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LAM_DESC_2",
+      "draft_text": "평화로운 빙산에서 닌자들을 떨어뜨려라",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LAM_DESC_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LAM_TITLE_3",
+      "draft_text": "신비의 촙\\n(쉬움)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LAM_TITLE_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LAM_DESC_3",
+      "draft_text": "힘이 솟는 공기 속에서 사무라이를 쓰러뜨려라",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LAM_DESC_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_NINJA_TITLE_1",
+      "draft_text": "신비의 그림자들\\n(쉬움)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_NINJA_TITLE_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_NINJA_DESC_1",
+      "draft_text": "두려움을 이겨 내고 그림자들을 쓰러뜨려라",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_NINJA_DESC_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_NINJA_TITLE_2",
+      "draft_text": "달의 닌자들\\n(쉬움)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_NINJA_TITLE_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_NINJA_DESC_2",
+      "draft_text": "중력이 약한 달에서 닌자들을 쓰러뜨려라",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_NINJA_DESC_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_NINJA_TITLE_3",
+      "draft_text": "쉬탄의 술집 싸움\\n(쉬움)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_NINJA_TITLE_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_NINJA_DESC_3",
+      "draft_text": "남의 복수에 당하지 마라",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_NINJA_DESC_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHOP_TITLE_1",
+      "draft_text": "재빠른 외계인들\\n(보통)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHOP_TITLE_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHOP_DESC_1",
+      "draft_text": "UFO의 진실이 마침내 드러난다",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHOP_DESC_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHOP_TITLE_2",
+      "draft_text": "형제와 함께 무덤 탐험\\n(보통)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHOP_TITLE_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHOP_DESC_2",
+      "draft_text": "버려진 무덤을 탐험해라",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHOP_DESC_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHOP_TITLE_3",
+      "draft_text": "맹독 결투\\n(보통)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHOP_TITLE_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHOP_DESC_3",
+      "draft_text": "명예로운 자에게 휴식은 없다",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHOP_DESC_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SPANKY_TITLE_1",
+      "draft_text": "사회봉사 난투극\\n(어려움)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SPANKY_TITLE_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SPANKY_DESC_1",
+      "draft_text": "사회에 진 빚을 갚아라",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SPANKY_DESC_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SPANKY_TITLE_2",
+      "draft_text": "신비의 캡틴\\n(어려움)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SPANKY_TITLE_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SPANKY_DESC_2",
+      "draft_text": "세상에서 악당을 몰아내라",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SPANKY_DESC_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SPANKY_TITLE_3",
+      "draft_text": "고함으로 한 수 가르치기\\n(어려움)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SPANKY_TITLE_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SPANKY_DESC_3",
+      "draft_text": "누구도 너에게 그딴 식으로 말할 순 없다",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SPANKY_DESC_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LUCY_TITLE_1",
+      "draft_text": "숲속 대포들\\n(보통)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LUCY_TITLE_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LUCY_DESC_1",
+      "draft_text": "닌자 피하기",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LUCY_DESC_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LUCY_TITLE_2",
+      "draft_text": "도장의 원숭이들\\n(보통)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LUCY_TITLE_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LUCY_DESC_2",
+      "draft_text": "죽음의 입맞춤",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LUCY_DESC_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LUCY_TITLE_3",
+      "draft_text": "유령의 철창\\n(보통)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LUCY_TITLE_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LUCY_DESC_3",
+      "draft_text": "연기 나는 혼령은 건강에 해롭다",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LUCY_DESC_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHIKI_TITLE_1",
+      "draft_text": "고대의 황금\\n(쉬움)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHIKI_TITLE_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHIKI_DESC_1",
+      "draft_text": "손쉽게 돈을 벌어라",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHIKI_DESC_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHIKI_TITLE_2",
+      "draft_text": "축구팬들 사이에서 살아남기\\n(쉬움)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHIKI_TITLE_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHIKI_DESC_2",
+      "draft_text": "한 팀을 통째로 상대해라",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHIKI_DESC_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHIKI_TITLE_3",
+      "draft_text": "맹독의 소굴\\n(쉬움)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHIKI_TITLE_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHIKI_DESC_3",
+      "draft_text": "독기조차 손오공을 꺾지 못한다",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHIKI_DESC_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CAPTAIN_TITLE_1",
+      "draft_text": "신비의 캔디들\\n(어려움)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CAPTAIN_TITLE_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CAPTAIN_DESC_1",
+      "draft_text": "너의 평온을 깨는 자들",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CAPTAIN_DESC_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CAPTAIN_TITLE_2",
+      "draft_text": "토끼와 산탄총\\n(어려움)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CAPTAIN_TITLE_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CAPTAIN_DESC_2",
+      "draft_text": "끔찍한 오해... 게다가 총까지",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CAPTAIN_DESC_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CAPTAIN_TITLE_3",
+      "draft_text": "유령 마을\\n(어려움)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CAPTAIN_TITLE_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CAPTAIN_DESC_3",
+      "draft_text": "유령조차 네 엉덩이 앞에선 안전하지 않다",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CAPTAIN_DESC_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_XUI_TITLE_1",
+      "draft_text": "배고픈 열병\\n(보통)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_XUI_TITLE_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_XUI_DESC_1",
+      "draft_text": "병상에서 낚시를 해라",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_XUI_DESC_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_XUI_TITLE_2",
+      "draft_text": "뛰어오르는 원숭이\\n(보통)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_XUI_TITLE_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_XUI_DESC_2",
+      "draft_text": "높이 뛰는 모든 소녀를 대신해 본때를 보여 줘라",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_XUI_DESC_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_XUI_TITLE_3",
+      "draft_text": "투명 닌자들\\n(보통)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_XUI_TITLE_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_XUI_DESC_3",
+      "draft_text": "보이지 않는 것도 널 해칠 수 있다",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_XUI_DESC_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SHAO_TITLE_1",
+      "draft_text": "장대높이뛰기\\n(어려움)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SHAO_TITLE_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SHAO_DESC_1",
+      "draft_text": "지역 기록을 노려라",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SHAO_DESC_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SHAO_TITLE_2",
+      "draft_text": "닌자 토끼들\\n(어려움 )",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SHAO_TITLE_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SHAO_DESC_2",
+      "draft_text": "최고의 파티",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SHAO_DESC_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SHAO_TITLE_3",
+      "draft_text": "악몽의 원숭이들\\n(어려움)",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SHAO_TITLE_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SHAO_DESC_3",
+      "draft_text": "최악의 악몽",
+      "supersedes_unapproved_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SHAO_DESC_3"
+    }
+  ],
+  "state": "in_progress_unapproved",
+  "human_approval": "not_received",
+  "independent_review": "pending_revision_002",
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "runtime_verified": false,
+  "previous_draft": "workspace/text/translation/miniseries_titles_draft_001.json",
+  "previous_draft_sha256": "2009e88abb874082dec4481db27f0ffd8bb1b5e977f10641ceb04007e16ca12b",
+  "prior_independent_review": "work/analysis/miniseries_titles_review_001.json",
+  "prior_independent_review_sha256": "2116e74922f7991b513c0f3885ac8179055e5b1c6fb04ec1ce5c9eb05a7673a8",
+  "explicit_supersession_for_future_draft_catalog": [
+    {
+      "id": "global_en:IDS_VARIETY_LAM_TITLE_1",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LAM_TITLE_1",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_LAM_TITLE_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LAM_DESC_1",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LAM_DESC_1",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_LAM_DESC_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LAM_TITLE_2",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LAM_TITLE_2",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_LAM_TITLE_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LAM_DESC_2",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LAM_DESC_2",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_LAM_DESC_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LAM_TITLE_3",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LAM_TITLE_3",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_LAM_TITLE_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LAM_DESC_3",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LAM_DESC_3",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_LAM_DESC_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_NINJA_TITLE_1",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_NINJA_TITLE_1",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_NINJA_TITLE_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_NINJA_DESC_1",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_NINJA_DESC_1",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_NINJA_DESC_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_NINJA_TITLE_2",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_NINJA_TITLE_2",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_NINJA_TITLE_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_NINJA_DESC_2",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_NINJA_DESC_2",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_NINJA_DESC_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_NINJA_TITLE_3",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_NINJA_TITLE_3",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_NINJA_TITLE_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_NINJA_DESC_3",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_NINJA_DESC_3",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_NINJA_DESC_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHOP_TITLE_1",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHOP_TITLE_1",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_CHOP_TITLE_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHOP_DESC_1",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHOP_DESC_1",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_CHOP_DESC_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHOP_TITLE_2",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHOP_TITLE_2",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_CHOP_TITLE_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHOP_DESC_2",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHOP_DESC_2",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_CHOP_DESC_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHOP_TITLE_3",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHOP_TITLE_3",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_CHOP_TITLE_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHOP_DESC_3",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHOP_DESC_3",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_CHOP_DESC_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SPANKY_TITLE_1",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SPANKY_TITLE_1",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_SPANKY_TITLE_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SPANKY_DESC_1",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SPANKY_DESC_1",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_SPANKY_DESC_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SPANKY_TITLE_2",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SPANKY_TITLE_2",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_SPANKY_TITLE_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SPANKY_DESC_2",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SPANKY_DESC_2",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_SPANKY_DESC_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SPANKY_TITLE_3",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SPANKY_TITLE_3",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_SPANKY_TITLE_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SPANKY_DESC_3",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SPANKY_DESC_3",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_SPANKY_DESC_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LUCY_TITLE_1",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LUCY_TITLE_1",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_LUCY_TITLE_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LUCY_DESC_1",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LUCY_DESC_1",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_LUCY_DESC_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LUCY_TITLE_2",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LUCY_TITLE_2",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_LUCY_TITLE_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LUCY_DESC_2",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LUCY_DESC_2",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_LUCY_DESC_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LUCY_TITLE_3",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LUCY_TITLE_3",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_LUCY_TITLE_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_LUCY_DESC_3",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_LUCY_DESC_3",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_LUCY_DESC_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHIKI_TITLE_1",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHIKI_TITLE_1",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_CHIKI_TITLE_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHIKI_DESC_1",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHIKI_DESC_1",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_CHIKI_DESC_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHIKI_TITLE_2",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHIKI_TITLE_2",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_CHIKI_TITLE_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHIKI_DESC_2",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHIKI_DESC_2",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_CHIKI_DESC_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHIKI_TITLE_3",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHIKI_TITLE_3",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_CHIKI_TITLE_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CHIKI_DESC_3",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CHIKI_DESC_3",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_CHIKI_DESC_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CAPTAIN_TITLE_1",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CAPTAIN_TITLE_1",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_CAPTAIN_TITLE_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CAPTAIN_DESC_1",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CAPTAIN_DESC_1",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_CAPTAIN_DESC_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CAPTAIN_TITLE_2",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CAPTAIN_TITLE_2",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_CAPTAIN_TITLE_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CAPTAIN_DESC_2",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CAPTAIN_DESC_2",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_CAPTAIN_DESC_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CAPTAIN_TITLE_3",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CAPTAIN_TITLE_3",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_CAPTAIN_TITLE_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_CAPTAIN_DESC_3",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_CAPTAIN_DESC_3",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_CAPTAIN_DESC_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_XUI_TITLE_1",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_XUI_TITLE_1",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_XUI_TITLE_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_XUI_DESC_1",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_XUI_DESC_1",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_XUI_DESC_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_XUI_TITLE_2",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_XUI_TITLE_2",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_XUI_TITLE_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_XUI_DESC_2",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_XUI_DESC_2",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_XUI_DESC_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_XUI_TITLE_3",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_XUI_TITLE_3",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_XUI_TITLE_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_XUI_DESC_3",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_XUI_DESC_3",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_XUI_DESC_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SHAO_TITLE_1",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SHAO_TITLE_1",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_SHAO_TITLE_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SHAO_DESC_1",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SHAO_DESC_1",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_SHAO_DESC_1"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SHAO_TITLE_2",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SHAO_TITLE_2",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_SHAO_TITLE_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SHAO_DESC_2",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SHAO_DESC_2",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_SHAO_DESC_2"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SHAO_TITLE_3",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SHAO_TITLE_3",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_SHAO_TITLE_3"
+    },
+    {
+      "id": "global_en:IDS_VARIETY_SHAO_DESC_3",
+      "prior_wording_id": "miniseries-titles-draft-001:global_en:IDS_VARIETY_SHAO_DESC_3",
+      "new_wording_id": "miniseries-titles-draft-002:global_en:IDS_VARIETY_SHAO_DESC_3"
+    }
+  ]
+}

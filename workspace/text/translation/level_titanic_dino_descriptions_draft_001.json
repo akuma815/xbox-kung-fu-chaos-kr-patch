@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "draft_id": "level-titanic-dino-descriptions-draft-001",
+  "purpose": "serialize_exact_parent_authored_level_descriptions_and_locks",
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "context_package": "workspace/text/reports/level_titanic_dino_descriptions_001/context.json",
+  "authored_path": "workspace/text/translation/level_titanic_dino_descriptions_authored_001.json",
+  "authored_sha256": "091afd0a6e10f59add82ab646af7dc0a36c32b1c422fe58972ae39a8ad970bff",
+  "authored_manifest": "workspace/text/translation/level_descriptions_authored_manifest_001.json",
+  "authored_manifest_sha256": "08464368cee518e900b6d11b0e96f562c431f9a0863adc83c8efac8be81898cb",
+  "entries": [
+    {
+      "id": "global_en:IDS_TITANIC_MF_DESC",
+      "draft_text": "빙산의 습격!"
+    },
+    {
+      "id": "global_en:IDS_TITANIC_MF_DESC_3",
+      "draft_text": "여기서 별 4개를 따면 신나는 새 플레이 방식이 열린다!"
+    },
+    {
+      "id": "global_en:IDS_TITANIC_MF_DESC_4",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!"
+    },
+    {
+      "id": "global_en:IDS_BAT_TITANIC_MF_DESC",
+      "draft_text": "빙산의 습격!"
+    },
+    {
+      "id": "global_en:IDS_CHAMP_TITANIC_MF_DESC",
+      "draft_text": "빙산의 습격!"
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_4_MAIN",
+      "draft_text": "‘수련의 길: 고급 콤보’를 완료하면 해제"
+    },
+    {
+      "id": "global_en:IDS_TITANIC_CS_DESC",
+      "draft_text": "물에 빠진 배우들을 구하라!"
+    },
+    {
+      "id": "global_en:IDS_TITANIC_CS_DESC_3",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!"
+    },
+    {
+      "id": "global_en:IDS_TITANIC_CS_DESC_4",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!"
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_4_CLOSING",
+      "draft_text": "‘타이타닉’에서 별 3개를 획득하면 해제"
+    },
+    {
+      "id": "global_en:IDS_TITANIC_DS_DESC",
+      "draft_text": "출렁이는 빙산 위의 액션!"
+    },
+    {
+      "id": "global_en:IDS_TITANIC_DS_DESC_3",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!"
+    },
+    {
+      "id": "global_en:IDS_TITANIC_DS_DESC_4",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!"
+    },
+    {
+      "id": "global_en:IDS_BAT_TITANIC_DS_DESC",
+      "draft_text": "출렁이는 빙산 위의 액션!"
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_4_DELETED",
+      "draft_text": "‘운명의 물개’에서 별 3개를 획득하면 해제"
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_MF_DESC",
+      "draft_text": "쥐라기 엉덩이 걷어차기!"
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_MF_DESC_3",
+      "draft_text": "여기서 별 4개를 따면 끝내주는 필름 필터가 열린다!"
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_MF_DESC_4",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!"
+    },
+    {
+      "id": "global_en:IDS_BAT_DINOSAUR_MF_DESC",
+      "draft_text": "쥐라기 엉덩이 걷어차기!"
+    },
+    {
+      "id": "global_en:IDS_CHAMP_DINOSAUR_MF_DESC",
+      "draft_text": "쥐라기 엉덩이 걷어차기!"
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_5_MAIN",
+      "draft_text": "‘촬영 막후의 난투극’에서 별 3개를 획득하면 해제"
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_CS_DESC",
+      "draft_text": "험한 물 위의 다리에서 한바탕 소동!"
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_CS_DESC_3",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!"
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_CS_DESC_4",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!"
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_5_CLOSING",
+      "draft_text": "‘공룡의 습격’에서 별 3개를 획득하면 해제"
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_DS_DESC",
+      "draft_text": "수련잎 위에서 쿵푸 한 판!"
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_DS_DESC_3",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!"
+    },
+    {
+      "id": "global_en:IDS_DINOSAUR_DS_DESC_4",
+      "draft_text": "여기서 별 5개를 따면 미니시리즈 게임 하나가 열린다!"
+    },
+    {
+      "id": "global_en:IDS_BAT_DINOSAUR_DS_DESC",
+      "draft_text": "수련잎 위에서 쿵푸 한 판!"
+    },
+    {
+      "id": "global_en:LOCK_LEVEL_5_DELETED",
+      "draft_text": "‘기어오르는 물고기, 떨어지는 거북이’에서 별 3개를 획득하면 해제"
+    }
+  ],
+  "state": "in_progress_unapproved",
+  "independent_review": "pending",
+  "human_approval": false,
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "runtime_verified": false
+}

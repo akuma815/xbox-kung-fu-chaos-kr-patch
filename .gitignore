@@ -1,0 +1,46 @@
+# Public Korean patch repo: allowlist only hand-written source, docs, translations and review records.
+# Never commit game-derived data: ISO/XBE, audio, textures/images, JAM groups, raw dumps, analysis JSON
+# that embeds original bytes, build outputs, emulator instances or local tooling.
+
+# 1) ignore every file, keep directories traversable
+*
+!*/
+
+# 2) allowed file types (hand-written)
+!.gitignore
+!*.py
+!*.md
+!*.ps1
+!*.cmd
+!*.lua
+!*.html
+
+# 3) allowed text data: translations, listening/translation review records, review page data
+!/workspace/text/**/*.json
+!/workspace/config/**/*.json
+!/work/*/exports/*.json
+!/work/director_speech_asr_001/transcripts.json
+!/work/character_speech_asr_001/transcripts.json
+!/work/director_speech_listen_review_001/data.js
+!/work/character_speech_listen_review_001/data.js
+!/work/character_speech_listen_review_001/tcheck_data.js
+
+# 4) never: game data, outputs, tooling, caches (overrides the allowlist above)
+/original/
+/extracted/
+/build/
+/qa/screenshots/
+/qa/saves/
+/qa/logs/
+/work/local_asr_tooling_001/
+/work/director_subtitle_runtime_001/instance*/
+/work/current_cache_cleanup_001/
+/work/director_subtitle_iso019_001/out/
+# generated context/source dumps that embed original bytes as raw_hex / raw_line_hex
+/workspace/text/reports/
+/workspace/text/source/
+/workspace/text/translation/remaining_source_wording_authored_001.json
+/workspace/text/translation/gigantic_unlock_alternatives_001.json
+/workspace/text/translation/disc_error_bitmap_authored_001.json
+__pycache__/
+*.pyc

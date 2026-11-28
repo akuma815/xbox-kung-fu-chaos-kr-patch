@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "poc_id": "hangul-glyph-001",
+  "claim": "development-only single glyph mapping and mixed string; no release eligibility",
+  "source_profile_id": "kung-fu-chaos-local-survey-001",
+  "glyph": "가",
+  "codepoint": 44032,
+  "font_name": "Galmuri11",
+  "font_version": "2.403",
+  "font_sha256": "2c709890595668f7bdb6df408420fda957dde0288e95b31a1cc17a2ab98b4b4f",
+  "font_size": 16,
+  "font_license": "SIL OFL 1.1",
+  "font_license_url": "https://github.com/quiple/galmuri/blob/main/ofl.md",
+  "glyph_slot": [
+    0,
+    224,
+    20,
+    28
+  ],
+  "draw_position": [
+    2,
+    5
+  ],
+  "abc_metrics": [
+    0,
+    18,
+    18
+  ],
+  "target_key": "IDS_ATTRACT_BUTTON",
+  "expected_text": "Press START To Begin.",
+  "poc_text": "가 / START / ABC123456",
+  "target_font": "fe_font_system",
+  "target_style": "STYLE_SYSTEM",
+  "target_screens": [
+    "attracttitlemovie.fes",
+    "attracttitledemo.fes"
+  ],
+  "limits": [
+    "Only English source language path is changed",
+    "Original 225 glyph records and all sampled glyph regions remain unchanged",
+    "Original title video and audio remain unchanged",
+    "No changes to production translation ledger",
+    "No emulator or hardware execution in this build step"
+  ]
+}

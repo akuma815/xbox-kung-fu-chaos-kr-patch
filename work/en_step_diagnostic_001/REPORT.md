@@ -1,0 +1,37 @@
+# EN single-step failure: file-only diagnosis
+
+## Scope and result
+No new runtime attempt, emulator, process/socket inspection, UI/input/audio, storage/configuration read, game/firmware transfer, or product build occurred. Frozen/consumed inputs were not modified. This is a diagnostic-only candidate, not a ready or authorized owner package.
+
+Pinned OUTCOME.json matches runtime_2e344af9458f4318a9877d53767da2b7.json byte-for-byte. INPUT_PINS.json verifies outcome, frozen package record and independent review binding against the supplied hashes.
+
+The recorded run reached the approved reader site three times; each was rejected as other_group before any returned wrapper dereference. The first two remove/s/g/reinsert sequences passed their checks. On the third, remove returned OK, s returned T05thread:01;, g passed packet decoding, then STEP_WRONG_PC terminated the probe. The actual wrong EIP and other selected register values are absent. They cannot be reconstructed from a command log or the error string. ESP and preserved-register checks following the PC check were not evaluated on this third step.
+
+All three reader removals are acknowledged. No dictionary trap insertion occurred because EN font selection was never reached. Both owned EN trap entries were absent at failure. Recorded memory reads total 136 bytes, inbound wire count 5417. The retained owned PID8052 was terminated and handle closed, with elapsed18.750seconds under90. These facts do not prove EN acquisition, dictionary success, a rendered frame, release, whole-image identity, or guest-thread identity.
+
+The entry result mixes inherited SYNTHETIC_ENTRY_SEQUENCE_PASS / capture_provenance synthetic labels with runtime integration labels and an observed_unattested capture. Preserve those raw labels: the outer owner record supports actual owned execution, while the entry identity claim remains a96-byte fingerprint comparison, not a whole-image attestation. Diagnostic change deliberately does not relabel historical or future provenance; owner-label cleanup is separately required before another integrated package is prepared.
+
+## Source-supported semantics, not a recovered cause
+Official xemu commit fc24584ce88f0915ad7f04775bb7712c2e3f49ee is the recorded source baseline. SOURCE_VERIFICATION.json records checked local source hashes and official URLs.
+
+- gdbstub/gdbstub.c:1355-1362 handles plain s by enabling current sstep flags and continuing; an optional address would set PC, but this probe sends no address. Lines72-77 establish default ENABLE|NOIRQ|NOTIMER, and qqemu.sstep returns configured flags. The probe's exact0x7 check passed; it never sets flags.
+- gdbstub/system.c:547-552 continues via vm_start. Lines151-175 map debug state to TRAP;208-216 format T05thread and disable single stepping after sending. T05 alone therefore does not attest that this ADD completed at the expected successor.
+- accel/tcg/cpu-exec.c:502-509 raises EXCP_DEBUG after an ordinary step if no other exception arose. Lines747-762 process a guest exception, then also return EXCP_DEBUG while single-stepping. Thus an exception-handler landing is a source-supported alternative compatible with T05, not an observed diagnosis here.
+- cpu-exec.c:826-830 handles CPU_INTERRUPT_DEBUG separately;852-855 masks external interrupts with SSTEP_NOIRQ. Flags7 must not be described as proof that every possible exception/debug path is suppressed. Lines322-332 explicitly bypass ordinary breakpoint checking while single stepping, weakening a simplistic explanation that an installed reader breakpoint necessarily immediately retriggered. The reader removal was also acknowledged in this run.
+
+The expected bytes83 c4 0c represent ADD ESP,12, normally advancing EIP by3 to0x1F5595. The original reader snapshot already uses seven selected registers, and the expectation is consistent with the sampled bytes. Nothing retained identifies an actual exception vector, handler PC, translation issue, or emulator defect. Ordinary timer/IRQ interruption should not be asserted despite flags7. Remaining paths are alternatives, not causes ranked by fabricated observations.
+
+## Minimal correction
+probe.py is an isolated copy with diagnostic persistence only; probe.diff shows every change. On a validated g packet it attaches ONLY eip, esp, eax, ebx, ebp, esi, edi to the current event before caller semantic validation can throw. Both the preceding reader state and failing step state are therefore available for comparison. It never stores the full344-byte register payload.
+
+A single last_control_observation is replaced before each control send. It records whether a full checksum-validated framed response returned and, when available, its exact bytes as hex before stop/vCPU checks. Response length remains bounded by the existing4096-byte limit; hex is at most8192characters. Unexpected T02, changed-vCPU T05 and non-stop replies remain terminal. No g is newly requested after such replies. Timeout, NACK, incomplete/malformed frame or checksum failure keeps reply_received false without inventing a stop or copying an earlier reply. A complete reply whose acknowledgment transmission fails also remains unavailable here; no claim is made that partial transport bytes were retained.
+
+Existing validation order, all command guards, deadlines, budgets, trap ownership, terminal failure and cleanup contracts remain unchanged. No retry, recovery, new memory read, expanded register selection, step-flag write, PC write or execution fallback is added. Diagnostics are accumulated in the returned result for owner serialization, not a crash-resilient write-ahead journal.
+
+## Tests and limitations
+27 fake-only unittest methods pass:22 preserved baseline methods plus5 diagnostic methods, including wrong PC/ESP/preserved register, unexpected stop, changed vCPU, malformed register packet, uncertain transport, and third-other-group failure. Synthetic wrong PC0x12345678 in tests is invented and is NOT the observed runtime PC. Five differential scenarios additionally preserve exact command sequence, status/error, ledgers, budgets and close result against the original source. See TEST_RESULTS.txt and DIFFERENTIAL_RESULTS.txt.
+
+## Alternatives and next discriminating step
+A temporary successor breakpoint plus c would observe eventual arrival at0x1F5595, not one-instruction completion. Normal continuation can execute exception handlers, scheduling and other work before arrival, or never arrive; a same-vCPU token is not a guest-thread identity. It needs new site ownership, byte/coverage evidence and bounded cleanup review. Moving the main reader site after ADD would change stack-relative offsets by12 and require rederivation of every active caller/read guard. Neither is implemented or justified as a fix by the missing PC.
+
+Keep the product baseline fixed. Independently review this diagnostic-only diff, then prepare a separately reviewed owner integration if another run is chosen. A future separately authorized fresh run should preserve the same bounded observations, halt on the same mismatches and compare actual successor PC/ESP against the preceding reader values. That separates a same-PC stop, expected successor with wrong state, and an off-site landing; an off-site address still requires source-grounded interpretation before naming a cause. Existing one-shot authorization is consumed. No new execution has been requested or performed. EN runtime validation and localization remain unfinished.

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "draft_id": "training-wood1-draft-001",
+  "purpose": "fifteen_basic_combo_training_subtitles_with_exact_action_tokens",
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "dynamic_index_evidence": "work/analysis/dynamic_training_text_001.json",
+  "consumer_evidence": "work/analysis/training_text_consumers_002.json",
+  "control_policy": "work/analysis/inf_escape_policy_001.json",
+  "state": "in_progress_unapproved",
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "human_approval": "not_received",
+  "independent_review": "pending",
+  "candidate_decisions": [
+    {"decision_id": "candidate.training.wooden_man.001", "candidate": "목인", "scope": "Wooden Man practice dummy in these basic-combo subtitles; not an approved global substitution", "state": "unapproved_candidate"},
+    {"decision_id": "candidate.combat.combo.001", "candidate": "콤보", "scope": "Linked attacks in training subtitles", "state": "unapproved_candidate"},
+    {"decision_id": "candidate.combat.counter.001", "candidate": "반격", "scope": "Counter attacks described by these training subtitles", "state": "unapproved_candidate"},
+    {"decision_id": "candidate.combat.block_fast.001", "candidate": "방어 / 빠른 공격", "scope": "Action meanings for b and f, not physical controller button labels", "state": "unapproved_candidate"}
+  ],
+  "entries": [
+    {"id": "global_en:IDS_TRAIN_WOOD1_SUB0", "draft_text": "표시된 버튼을 눌러 목인을 때려라!", "decision_ids": ["candidate.training.wooden_man.001"]},
+    {"id": "global_en:IDS_TRAIN_WOOD1_SUB1", "draft_text": "방금 쓴 콤보는 화면 왼쪽 위에 표시된다!", "decision_ids": ["candidate.combat.combo.001"], "questions": ["원문 위치 Top Left를 보존했다. 실제 한글화 화면의 위치를 관찰했다는 뜻은 아니다."]},
+    {"id": "global_en:IDS_TRAIN_WOOD1_SUB2", "draft_text": "간단하지만 약한 콤보로 적을 쓰러뜨린다!", "decision_ids": ["candidate.combat.combo.001"]},
+    {"id": "global_en:IDS_TRAIN_WOOD1_SUB3", "draft_text": "이 콤보에 맞은 적은 금방 일어난다!", "decision_ids": ["candidate.combat.combo.001"], "questions": ["바로 앞 자막의 적을 쓰러뜨리는 콤보 문맥에서 Recover를 일어나기로 옮겼다. 체력 회복으로 표현하지 않았다."]},
+    {"id": "global_en:IDS_TRAIN_WOOD1_SUB4", "draft_text": "이 약한 콤보는 쉽게 막힌다!", "decision_ids": ["candidate.combat.combo.001"]},
+    {"id": "global_en:IDS_TRAIN_WOOD1_SUB5", "draft_text": "강력하지만 느리고, 막을 수 없는 공격이다!"},
+    {"id": "global_en:IDS_TRAIN_WOOD1_SUB6", "draft_text": "이 공격으로 여러 적을 한꺼번에 제압할 수 있다!", "questions": ["Take Out을 제압으로 옮겨 사망·영구 제거를 추가로 단정하지 않았다."]},
+    {"id": "global_en:IDS_TRAIN_WOOD1_SUB7", "draft_text": "막을 수 없는 강력한 콤보다! 적이 방어할 때 써라!", "decision_ids": ["candidate.combat.combo.001", "candidate.combat.block_fast.001"]},
+    {"id": "global_en:IDS_TRAIN_WOOD1_SUB8", "draft_text": "막을 수 없는 공격을 하면 네가 빨갛게 번쩍인다!", "questions": ["플레이어 자신이 빨갛게 번쩍인다는 원문과 다음 항목의 적을 구분했다."]},
+    {"id": "global_en:IDS_TRAIN_WOOD1_SUB9", "draft_text": "적이 빨갛게 번쩍이면, 맞기 전에 먼저 때려라!"},
+    {"id": "global_en:IDS_TRAIN_WOOD1_SUB10", "draft_text": "빠른 공격 \\f로 반격하되, 먼저 방어 \\b부터 해라!", "decision_ids": ["candidate.combat.counter.001", "candidate.combat.block_fast.001"], "questions": ["원래 아이콘 순서 f 다음 b를 유지하면서 실제 행동 순서는 방어가 먼저임을 명시했다. f/b를 물리 X/B 버튼으로 바꾸지 않았다."]},
+    {"id": "global_en:IDS_TRAIN_WOOD1_SUB11", "draft_text": "반격에 노란 궤적이 남는 게 보이나?", "decision_ids": ["candidate.combat.counter.001"], "questions": ["Yellow Trails를 노란 궤적으로 옮겼다. 빨간 방어 불가 신호와 구분한다."]},
+    {"id": "global_en:IDS_TRAIN_WOOD1_SUB12", "draft_text": "단순한 \\a,\\a,\\a 콤보보다 강력하다!", "decision_ids": ["candidate.combat.combo.001"]},
+    {"id": "global_en:IDS_TRAIN_WOOD1_SUB13", "draft_text": "게다가 단순한 \\a,\\a,\\a 콤보보다 빠르다!", "decision_ids": ["candidate.combat.combo.001"]},
+    {"id": "global_en:IDS_TRAIN_WOOD1_SUB14", "draft_text": "기본 콤보는 \\a,\\a,\\a 그리고 \\a,\\a,\\f 그리고 \\a,\\a,\\h!", "decision_ids": ["candidate.combat.combo.001"], "questions": ["세 콤보의 아이콘 순서와 각 콤보 안의 쉼표 구분을 유지했다. 실제 버튼 배치는 플레이어 설정에 따라 달라질 수 있다."]}
+  ],
+  "limits": [
+    "The fifteen IDs form the complete WOOD1 source group, not proof that every subtitle is reached in normal play.",
+    "The dynamic index is conditionally 0..14 for identified mystic spawn data; broader override and mode joins are separately evidenced.",
+    "Action controls remain raw one-backslash tokens; no fixed physical button names, automatic substitutions or new control arguments.",
+    "No source, translation ledger, game resource or ISO is modified by this draft. No UI or emulator is used.",
+    "Translation, terminology, glyph repertoire, subtitle capacity and runtime are unapproved or unverified."
+  ]
+}

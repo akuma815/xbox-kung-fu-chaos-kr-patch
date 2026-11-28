@@ -1,0 +1,1054 @@
+{
+  "schema_version": 1,
+  "authored_by": "parent_localization_worker",
+  "purpose": "Fourteen individually authored action, counter and combo score-graphic wording proposals; no game asset or pixel modification.",
+  "inputs": [
+    {
+      "path": "work/hud_graphics_consumer_context_001/context.json",
+      "sha256": "60cab62dd25de77e8d2f27e7bda6cb1125560c6d2ae778f45a169a8681b8bbe4"
+    },
+    {
+      "path": "work/hud_graphics_consumer_context_addendum_001/evidence.json",
+      "sha256": "8f3dc89ce476d01b201c568b03e746e5b4026af761ea550243dbb7d1f7e0737d"
+    },
+    {
+      "path": "work/hud_graphics_consumer_context_addendum_002/evidence.json",
+      "sha256": "978feb243cf43d1a77f2e9465f75b7067da6589bd948135997f04e19eb9786fb"
+    },
+    {
+      "path": "docs/manual_combat_terms_001.md",
+      "sha256": "f04d5e8047e3f9283f0f872df8ec8b3eeff94a9717618815d374a37f76219fa7"
+    },
+    {
+      "path": "workspace/text/reports/draft_worklist_017.json",
+      "sha256": "85298eac111c6227e3f2066fbfb5e56ac615aacf2efd721006f47755bee70ec8"
+    }
+  ],
+  "entries": [
+    {
+      "id": "hud-action-score-001:hud_attack",
+      "texture_name": "hud_attack",
+      "source_text_transcription": "ATTACK",
+      "draft_text": "공격",
+      "context": "Generic attack action score feedback; current working IDS_ACTION_ATTACK term. Do not specify an input button.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 17,
+        "name": "hud_attack",
+        "struct_offset": 411828,
+        "struct_size": 4188,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 128,
+        "height": 32,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 4096,
+        "struct_sha256": "2e7e9b4d8fe37d349c0998629f9213ed2dfc8a1d1618e73400d76374f8e02f7b",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_017_hud_attack.png",
+        "pixel_sha256": "fd170d1c82bba7f9b9da7a11feaf81ca22f33f4888f505a9dc438d36b54d5972",
+        "rgba_sha256": "5f8d6d6713cf1060dc15cf3488759af929a6012d107e9c91a4239dd99ee0a70b"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_017_hud_attack.png",
+      "source_png_sha256": "986bd3f03da9c9c5c50d64b99ff080756aecd051d9cb5ccae22de98986587880",
+      "source_visual_review": "Parent localization worker viewed each individual decoded source PNG at native image viewing during this resumed phase. This is not a runtime screenshot.",
+      "selection_records": [
+        {
+          "index": 18,
+          "token": "m",
+          "texture": "hud_attack",
+          "evidence": {
+            "va": "0x35d5a8",
+            "file_offset": 3470312,
+            "size": 40,
+            "raw_hex": "6d000000304a2e00000080400000803f00000000000000000000803f0000803f0000000000000000",
+            "sha256": "f0a56f2cfeb5febe9791a172b0ef8c94087bdb3ebccd300358782d588a1f1f67"
+          },
+          "width_units": 4.0,
+          "height_units": 1.0
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-action-score-001:hud_heavy",
+      "texture_name": "hud_heavy",
+      "source_text_transcription": "HEAVY",
+      "draft_text": "강한 공격",
+      "context": "Heavy action score feedback; follows current working IDS_ACTION_HEAVY_ATTACK. Korean manual 헤비 어택 is a source-backed alternative, not an adopted global replacement.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 44,
+        "name": "hud_heavy",
+        "struct_offset": 888372,
+        "struct_size": 4188,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 128,
+        "height": 32,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 4096,
+        "struct_sha256": "1ea8a3c9d7920e5eeb2bc3d9e6df55e48b63431fb86cacfce887ca1df9c171e0",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_044_hud_heavy.png",
+        "pixel_sha256": "e85d318af15f883ce7e9409594a1df7822322a7fa6721827be6936448706484b",
+        "rgba_sha256": "067fe0040c3f58f608aa13ae6d741b57fb877d03ff3aa707e19ced095b3454bb"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_044_hud_heavy.png",
+      "source_png_sha256": "1259ef0661862fc6f179719b93f67a897eb24de4bd80927b1b637bd774a0e707",
+      "source_visual_review": "Parent localization worker viewed each individual decoded source PNG at native image viewing during this resumed phase. This is not a runtime screenshot.",
+      "selection_records": [
+        {
+          "index": 19,
+          "token": "s",
+          "texture": "hud_heavy",
+          "evidence": {
+            "va": "0x35d5d0",
+            "file_offset": 3470352,
+            "size": 40,
+            "raw_hex": "73000000244a2e00000080400000803f00000000000000000000803f0000803f0000000000000000",
+            "sha256": "c1e196c3b2d68fd083776fa58c3cc1c1a1352c86c10b67d3f88f4532a6deb6d9"
+          },
+          "width_units": 4.0,
+          "height_units": 1.0
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-action-score-001:hud_trip",
+      "texture_name": "hud_trip",
+      "source_text_transcription": "TRIP",
+      "draft_text": "넘어뜨리기",
+      "context": "Trip action score feedback, not a journey. Korean manual lists 넘어뜨리기 with grab and throw controls; this label remains distinct from THROW.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 12,
+        "name": "hud_trip",
+        "struct_offset": 267828,
+        "struct_size": 4188,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 128,
+        "height": 32,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 4096,
+        "struct_sha256": "0f3bdc2706cfb1987e0aeb70bb31e772e7402f072d19f653f5e39a187876d88a",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_012_hud_trip.png",
+        "pixel_sha256": "4d750b80734bf149f466a8c9de8b1c0e3e1e16f275c34476eee1c3f5bfc7a354",
+        "rgba_sha256": "ebae09f98b19c3ea9c2247b76052701a493c53c92a971ffe682643a9aeb89395"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_012_hud_trip.png",
+      "source_png_sha256": "27a680fa2d5bbc0d5a70aff72f9e53612659a6e87a0274ab1c24fa9c4d3d770e",
+      "source_visual_review": "Parent localization worker viewed each individual decoded source PNG at native image viewing during this resumed phase. This is not a runtime screenshot.",
+      "selection_records": [
+        {
+          "index": 20,
+          "token": "t",
+          "texture": "hud_trip",
+          "evidence": {
+            "va": "0x35d5f8",
+            "file_offset": 3470392,
+            "size": 40,
+            "raw_hex": "74000000184a2e00000080400000803f00000000000000000000803f0000803f0000000000000000",
+            "sha256": "517dd7ea3cdfef7c1f85b7ab42ce563d8d326b9ae44745ccf3ddf269f2e493e4"
+          },
+          "width_units": 4.0,
+          "height_units": 1.0
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-action-score-001:hud_fast",
+      "texture_name": "hud_fast",
+      "source_text_transcription": "FAST",
+      "draft_text": "빠른 공격",
+      "context": "Fast action score feedback; follows current working IDS_ACTION_FAST_ATTACK. Do not replace with COUNTER because the counter has a separate graphic and template.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 63,
+        "name": "hud_fast",
+        "struct_offset": 1476532,
+        "struct_size": 4188,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 128,
+        "height": 32,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 4096,
+        "struct_sha256": "71b05ac0cd92c58a576c49921740130d45a89d887f13838e7da8b155053c1528",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_063_hud_fast.png",
+        "pixel_sha256": "74ecc93e16841a74d976f0058eade76eed9e8a47eacaea5133e4d40cca3b561f",
+        "rgba_sha256": "84ff174be0d79387f3d1a18a04518fb0ee635b27f025b0b672e36b223ad97fc8"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_063_hud_fast.png",
+      "source_png_sha256": "898489d517a96e9dfbee6d468f1bf9060fcb0704a2fa5c37719535a36de9172a",
+      "source_visual_review": "Parent localization worker viewed each individual decoded source PNG at native image viewing during this resumed phase. This is not a runtime screenshot.",
+      "selection_records": [
+        {
+          "index": 21,
+          "token": "f",
+          "texture": "hud_fast",
+          "evidence": {
+            "va": "0x35d620",
+            "file_offset": 3470432,
+            "size": 40,
+            "raw_hex": "660000000c4a2e00000080400000803f00000000000000000000803f0000803f0000000000000000",
+            "sha256": "fce4fa989ad114b3666d18142fd247fdb07268c246980f19fb223cd8dc907b97"
+          },
+          "width_units": 4.0,
+          "height_units": 1.0
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-action-score-001:hud_throw",
+      "texture_name": "hud_throw",
+      "source_text_transcription": "THROW",
+      "draft_text": "던지기",
+      "context": "Throw action score feedback, distinct from trip/grab. No fixed controller button is added.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 11,
+        "name": "hud_throw",
+        "struct_offset": 263604,
+        "struct_size": 4188,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 128,
+        "height": 32,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 4096,
+        "struct_sha256": "a01a28330ec4e630bcdc95f01c0517d3a1b4813944e4d5b1a70a1683aff80047",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_011_hud_throw.png",
+        "pixel_sha256": "f056c5700d2afce976429fbd537fcc401a9de158641314501bf0a72720691115",
+        "rgba_sha256": "82ef63a25d0ce0aa241389e438cb28a8edf8a2d0fe1fa8b9752c9e7f4236965c"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_011_hud_throw.png",
+      "source_png_sha256": "87119951da92d75df11b5770f8aa00f9ad32ed975b5cac13b70cea66cff42f18",
+      "source_visual_review": "Parent localization worker viewed each individual decoded source PNG at native image viewing during this resumed phase. This is not a runtime screenshot.",
+      "selection_records": [
+        {
+          "index": 22,
+          "token": "T",
+          "texture": "hud_throw",
+          "evidence": {
+            "va": "0x35d648",
+            "file_offset": 3470472,
+            "size": 40,
+            "raw_hex": "54000000004a2e00000080400000803f00000000000000000000803f0000803f0000000000000000",
+            "sha256": "d6bd3be1f22fe67cd2de20f3709c6b23da9a21a121dc474c51e26510bb9f392c"
+          },
+          "width_units": 4.0,
+          "height_units": 1.0
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-action-score-001:hud_kick",
+      "texture_name": "hud_kick",
+      "source_text_transcription": "KICK",
+      "draft_text": "발차기",
+      "context": "Kick action score feedback. The separately selected jump-kick texture preserves the airborne distinction.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 54,
+        "name": "hud_kick",
+        "struct_offset": 1106740,
+        "struct_size": 4188,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 128,
+        "height": 32,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 4096,
+        "struct_sha256": "1786b64b99f2c18116a6ccdb6c6b2250bc8cba5e386e4662f547a036059af1db",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_054_hud_kick.png",
+        "pixel_sha256": "55a05a5e264ee883462d2f823ad101db8c8cd3158b6ce8eb197d0068218730ee",
+        "rgba_sha256": "514f7cd0d07b7782d8436d2b965842bf865bb1bd38a6d318d037f6b1270f484d"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_054_hud_kick.png",
+      "source_png_sha256": "7ec49edd765fc599fce3ea5a52b3fea44c27c304feadafd8565f2c0722e8a097",
+      "source_visual_review": "Parent localization worker viewed each individual decoded source PNG at native image viewing during this resumed phase. This is not a runtime screenshot.",
+      "selection_records": [
+        {
+          "index": 23,
+          "token": "c",
+          "texture": "hud_kick",
+          "evidence": {
+            "va": "0x35d670",
+            "file_offset": 3470512,
+            "size": 40,
+            "raw_hex": "63000000f4492e00000080400000803f00000000000000000000803f0000803f0000000000000000",
+            "sha256": "8b280104fb81e593c8b898d3b041d3bd61174a15ee2ffca3b885844488251fd1"
+          },
+          "width_units": 4.0,
+          "height_units": 1.0
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-action-score-001:hud_jumpkick",
+      "texture_name": "hud_jumpkick",
+      "source_text_transcription": "JUMP KICK",
+      "draft_text": "점프 발차기",
+      "context": "Jump-kick action score feedback. Retains the jump qualifier rather than collapsing to a plain kick.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 53,
+        "name": "hud_jumpkick",
+        "struct_offset": 1098420,
+        "struct_size": 8284,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 256,
+        "height": 32,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 8192,
+        "struct_sha256": "5797c4bdc4aaa378606bb641eb373fc41fb31359d6ba5d9e0c6f87099a09c14b",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_053_hud_jumpkick.png",
+        "pixel_sha256": "83ca702cd1f004c7d679bc6951e0b0ddf2c572f8f3c0ac6712dc9b1aabbc180f",
+        "rgba_sha256": "259566fea77fcfde648acdb0bf9fd56223274da5c2ecbe9b8312057b03f1ed22"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_053_hud_jumpkick.png",
+      "source_png_sha256": "f28cae45a07976c3494ed2144f4391b0fe93ed3180cbf74bf5be8b6f991619a1",
+      "source_visual_review": "Parent localization worker viewed each individual decoded source PNG at native image viewing during this resumed phase. This is not a runtime screenshot.",
+      "selection_records": [
+        {
+          "index": 24,
+          "token": "j",
+          "texture": "hud_jumpkick",
+          "evidence": {
+            "va": "0x35d698",
+            "file_offset": 3470552,
+            "size": 40,
+            "raw_hex": "6a000000e4492e00000000410000803f00000000000000000000803f0000803f0000000000000000",
+            "sha256": "b598f922153de9f1b1ee0e60b342bb552d062f702c9840b9de3672f2aa9857dd"
+          },
+          "width_units": 8.0,
+          "height_units": 1.0
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-action-score-001:hud_running",
+      "texture_name": "hud_running",
+      "source_text_transcription": "RUNNING!!!",
+      "draft_text": "달리기 공격!!!",
+      "context": "Running action score feedback, not a command to run. Follows current working IDS_ACTION_RUNNING_ATTACK and preserves the exclamation emphasis. Korean manual 러닝 어택 remains a source-backed alternative.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 18,
+        "name": "hud_running",
+        "struct_offset": 416052,
+        "struct_size": 8284,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 256,
+        "height": 32,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 8192,
+        "struct_sha256": "6cc976d038f1e8d406276c0bb3e14424e77e8adc02e2a3432dc8203bc6c48155",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_018_hud_running.png",
+        "pixel_sha256": "2d3ce775d98233efb4bd13245385d7cb36917a04e72936e415500d6d5b277610",
+        "rgba_sha256": "1926c37ae176d0df0d2f6e06bc5c601e596bda71b3524bfe8cfb2a02721f1d35"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_018_hud_running.png",
+      "source_png_sha256": "f8e62d5ee506a73eed5b56ad720b2ed4ae0d732094fafbcc64fddf865e2f7892",
+      "source_visual_review": "Parent localization worker viewed each individual decoded source PNG at native image viewing during this resumed phase. This is not a runtime screenshot.",
+      "selection_records": [
+        {
+          "index": 25,
+          "token": "r",
+          "texture": "hud_running",
+          "evidence": {
+            "va": "0x35d6c0",
+            "file_offset": 3470592,
+            "size": 40,
+            "raw_hex": "72000000d8492e00000000410000803f00000000000000000000803f0000803f0000000000000000",
+            "sha256": "e026732ccc72acbf94fbbe3683cd14a82521b1e206305931e3633971f0d3dda1"
+          },
+          "width_units": 8.0,
+          "height_units": 1.0
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-action-score-001:hud_taunt",
+      "texture_name": "hud_taunt",
+      "source_text_transcription": "TAUNT",
+      "draft_text": "조롱하기",
+      "context": "Taunt score-popup recipe i\\n%dp. Current working IDS_ACTION_TAUNT term. This label does not itself promise a power increase or name a specific button.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 64,
+        "name": "hud_taunt",
+        "struct_offset": 1480756,
+        "struct_size": 4188,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 128,
+        "height": 32,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 4096,
+        "struct_sha256": "e2de67b4eb58cccc9b28b1b27831481e72ec1b580cad2787de49d6d112f4c13b",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_064_hud_taunt.png",
+        "pixel_sha256": "db076540b134f3b5ffa347b05904a871ea0840dae56734c89f24e83c4b243b2c",
+        "rgba_sha256": "c5f95b560be5aa244c3dc1d6d3e387331e6431157e5190cc2f0d5fa3e7c9c50b"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_064_hud_taunt.png",
+      "source_png_sha256": "347631d9163fb21ae4749268b8988a5aa023a9da23c9a6734a8b08695ff6d454",
+      "source_visual_review": "Parent localization worker viewed each individual decoded source PNG at native image viewing during this resumed phase. This is not a runtime screenshot.",
+      "selection_records": [
+        {
+          "index": 26,
+          "token": "i",
+          "texture": "hud_taunt",
+          "evidence": {
+            "va": "0x35d6e8",
+            "file_offset": 3470632,
+            "size": 40,
+            "raw_hex": "69000000cc492e00000080400000803f00000000000000000000803f0000803f0000000000000000",
+            "sha256": "37e69a60fc64cdfb9fa283d99c8510a3ec1b6e9d3d9041377ab3e8dcd52f8832"
+          },
+          "width_units": 4.0,
+          "height_units": 1.0
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-action-score-001:hud_double",
+      "texture_name": "hud_double",
+      "source_text_transcription": "DOUBLE",
+      "draft_text": "더블",
+      "context": "Reusable multiplicity label in DOUBLE KO and DOUBLE KILL, also dw spin-attack composition. Preserve multiplicity, do not claim two points or two button presses; composed Korean layouts remain unverified.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 10,
+        "name": "hud_double",
+        "struct_offset": 259380,
+        "struct_size": 4188,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 128,
+        "height": 32,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 4096,
+        "struct_sha256": "362a6f2a19fe50e09f7deb7cb6992be4ff5b125b1d0edcd2b296a3c25cba98ed",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_010_hud_double.png",
+        "pixel_sha256": "50c4441f2b1d050d4c8734888316b5ce1174f400d584fe737f768aadf6713d73",
+        "rgba_sha256": "774cecd45c70b47560949600a0748da0bfa52e312442ea5eb8e466c8fabd8047"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_010_hud_double.png",
+      "source_png_sha256": "5846922c09dcaaaf4474e306c176365df6ea3d0e01657ec615e425db59449de4",
+      "source_visual_review": "Parent localization worker viewed each individual decoded source PNG at native image viewing during this resumed phase. This is not a runtime screenshot.",
+      "selection_records": [
+        {
+          "index": 28,
+          "token": "d",
+          "texture": "hud_double",
+          "evidence": {
+            "va": "0x35d738",
+            "file_offset": 3470712,
+            "size": 40,
+            "raw_hex": "64000000c0492e00000080400000803f00000000000000000000803f0000803f0000000000000000",
+            "sha256": "761a66ddac627b6ac76676d66ebdaeeb678ff0fd5d6bb81bdd95bbf0951f6619"
+          },
+          "width_units": 4.0,
+          "height_units": 1.0
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-action-score-001:hud_triple",
+      "texture_name": "hud_triple",
+      "source_text_transcription": "TRIPLE",
+      "draft_text": "트리플",
+      "context": "Reusable multiplicity label in TRIPLE KO and TRIPLE KILL, also Dw spin-attack composition. Preserve multiplicity, not three points or three input presses.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 56,
+        "name": "hud_triple",
+        "struct_offset": 1119284,
+        "struct_size": 4188,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 128,
+        "height": 32,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 4096,
+        "struct_sha256": "10f5160b8c60744cb8f087c3e73d36abc3877a4e15c927098e2d56d625a8647f",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_056_hud_triple.png",
+        "pixel_sha256": "7aea19b685fe831a86f5eb91a5a242fab4b4c6131a6a90969b0899706da5d061",
+        "rgba_sha256": "0b0d6a6395737d601f9757b4899129dab9d86a46516e4a8530907ec5d1bf83b4"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_056_hud_triple.png",
+      "source_png_sha256": "44de57b0db9388df0dd90c84c1fd0573a3cd4915fe18b6a16d40df7e2680f0bc",
+      "source_visual_review": "Parent localization worker viewed each individual decoded source PNG at native image viewing during this resumed phase. This is not a runtime screenshot.",
+      "selection_records": [
+        {
+          "index": 29,
+          "token": "D",
+          "texture": "hud_triple",
+          "evidence": {
+            "va": "0x35d760",
+            "file_offset": 3470752,
+            "size": 40,
+            "raw_hex": "44000000b4492e00000080400000803f00000000000000000000803f0000803f0000000000000000",
+            "sha256": "b1bc11f228acb578e5e8ddcdfa1819f3cfc3991bdc8a12fe2a9c0c002257c4bb"
+          },
+          "width_units": 4.0,
+          "height_units": 1.0
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-action-score-001:hud_combo",
+      "texture_name": "hud_combo",
+      "source_text_transcription": "COMBO",
+      "draft_text": "콤보",
+      "context": "Reusable combo suffix in numbered KO and KILL composition. Do not equate this counter with the separate LAST COMBO action-history display.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 50,
+        "name": "hud_combo",
+        "struct_offset": 1052980,
+        "struct_size": 4188,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 128,
+        "height": 32,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 4096,
+        "struct_sha256": "01508f9e59772e703fbd8443e8e2a06552124b7b9240b004d3921f0cf539f456",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_050_hud_combo.png",
+        "pixel_sha256": "d15e98720f2ddcc0d4f847f7a460660694e51021be6171df20ac4ebe20a3c501",
+        "rgba_sha256": "df9c22beb09387221a2cf287c1258c211eeba8adbeab4314ea0e30b1f759222a"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_050_hud_combo.png",
+      "source_png_sha256": "a2d1a9b9fe94de47c8755bf715943e3f048720cd3520ae501c589147bdc28d72",
+      "source_visual_review": "Parent localization worker viewed each individual decoded source PNG at native image viewing during this resumed phase. This is not a runtime screenshot.",
+      "selection_records": [
+        {
+          "index": 32,
+          "token": "C",
+          "texture": "hud_combo",
+          "evidence": {
+            "va": "0x35d7d8",
+            "file_offset": 3470872,
+            "size": 40,
+            "raw_hex": "4300000094492e00000080400000803f00000000000000000000803f0000803f0000000000000000",
+            "sha256": "89bfedc205ca5cf1824d98f38a6e3c0951125885748e343fc4f17de41a57d8e0"
+          },
+          "width_units": 4.0,
+          "height_units": 1.0
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-action-score-001:hud_counter",
+      "texture_name": "hud_counter",
+      "source_text_transcription": "COUNTER",
+      "draft_text": "반격",
+      "context": "Counter score-popup recipe I\\n %dp; distinct from the FAST token. The counter label does not alone establish a physical button binding.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 41,
+        "name": "hud_counter",
+        "struct_offset": 867508,
+        "struct_size": 8284,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 256,
+        "height": 32,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 8192,
+        "struct_sha256": "1bb0c274c74d13d00a983e4f333798a2355ae3ac8f73b0b72ea8d520d29f4945",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_041_hud_counter.png",
+        "pixel_sha256": "1ae7132bcb3bd85af548d44d6f8342a2bd2a004d8ecce2ad237f54122dcb062b",
+        "rgba_sha256": "ce664fc3cdfa2848244d568704ae06553a67eb296f8b66e01a6f7fdacd8788fb"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_041_hud_counter.png",
+      "source_png_sha256": "42b9d5311edd326afac56a0c727d35984f925211dd11f245230e63663fbb31a5",
+      "source_visual_review": "Parent localization worker viewed each individual decoded source PNG at native image viewing during this resumed phase. This is not a runtime screenshot.",
+      "selection_records": [
+        {
+          "index": 33,
+          "token": "I",
+          "texture": "hud_counter",
+          "evidence": {
+            "va": "0x35d800",
+            "file_offset": 3470912,
+            "size": 40,
+            "raw_hex": "4900000088492e00000000410000803f00000000000000000000803f0000803f0000000000000000",
+            "sha256": "660af4927124bc43e78059aa45b2019fdf4f6dbaca80c7a5c4a347dae2cc71ac"
+          },
+          "width_units": 8.0,
+          "height_units": 1.0
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-action-score-001:hud_spin_attack",
+      "texture_name": "hud_spin_attack",
+      "source_text_transcription": "SPIN ATTACK",
+      "draft_text": "스핀 어택",
+      "context": "Spin-attack score feedback; follows current working IDS_ACTION_WIDE_ATTACK and IDS_COMBAT_BUTTON_THREESIXTY and Korean manual term. Shared with d/D multiplicity recipes; not Super Attack.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 3,
+        "name": "hud_spin_attack",
+        "struct_offset": 78260,
+        "struct_size": 8284,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 256,
+        "height": 32,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 8192,
+        "struct_sha256": "da01148d4144766241fad3483ddf63ec3289b7e7f29c02e3dd1226a1163a4d31",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_003_hud_spin_attack.png",
+        "pixel_sha256": "5e4635c6f05dafb40c95c3f7f1e2603a25cd627bf0ceb6c40ad94fdbe4332f0a",
+        "rgba_sha256": "c437752f2c14f6c26311ec60077cbfc69af387f1f720fe67eac885cc56bf2456"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_003_hud_spin_attack.png",
+      "source_png_sha256": "7c3f333c75ca931c6f777719b0b40b70dc3b3bbbc0239d03df7dcff9128c60e7",
+      "source_visual_review": "Parent localization worker viewed each individual decoded source PNG at native image viewing during this resumed phase. This is not a runtime screenshot.",
+      "selection_records": [
+        {
+          "index": 34,
+          "token": "w",
+          "texture": "hud_spin_attack",
+          "evidence": {
+            "va": "0x35d828",
+            "file_offset": 3470952,
+            "size": 40,
+            "raw_hex": "7700000078492e00000000410000803f00000000000000000000803f0000803f0000000000000000",
+            "sha256": "dc7d4e5eef6b723d1111a5ab5a738e8bf74a2110a0d0bdae3f08fe757012f0b4"
+          },
+          "width_units": 8.0,
+          "height_units": 1.0
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    }
+  ],
+  "human_approval": false,
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "protected_source_formats": [
+    {
+      "text": "I\n %dp",
+      "evidence": {
+        "va": "0x2dc468",
+        "file_offset": 2938856,
+        "size": 7,
+        "raw_hex": "490a2025647000",
+        "sha256": "334fd8aa0592f7435277386edd3e6ed02c1a98ef2e0e2cb74ceb88d80c8dd6bf"
+      }
+    },
+    {
+      "text": "i\n%dp",
+      "evidence": {
+        "va": "0x2dc470",
+        "file_offset": 2938864,
+        "size": 6,
+        "raw_hex": "690a25647000",
+        "sha256": "e3dffd73f44ba57b6413eb368feba4fa719e766ade4bc1ec1234a8bb04f9fdf0"
+      }
+    },
+    {
+      "text": "%d K C\n%dp",
+      "evidence": {
+        "va": "0x2dc478",
+        "file_offset": 2938872,
+        "size": 11,
+        "raw_hex": "2564204b20430a25647000",
+        "sha256": "83e01ddd20f753cefd592aeba933b543a29997e842394c0e9e9b99b7f181596d"
+      }
+    },
+    {
+      "text": "D K\n%dp",
+      "evidence": {
+        "va": "0x2dc484",
+        "file_offset": 2938884,
+        "size": 8,
+        "raw_hex": "44204b0a25647000",
+        "sha256": "4ad58270c7747763de15520c9d3b0f0a05850ee3702372480dad3e49a542720b"
+      }
+    },
+    {
+      "text": "d K\n%dp",
+      "evidence": {
+        "va": "0x2dc48c",
+        "file_offset": 2938892,
+        "size": 8,
+        "raw_hex": "64204b0a25647000",
+        "sha256": "1e83e992c26324c5540ddbde69f13c556adfc8261962a2f4dcf8b21f2439eb3a"
+      }
+    },
+    {
+      "text": "K\n%dp",
+      "evidence": {
+        "va": "0x2dc494",
+        "file_offset": 2938900,
+        "size": 6,
+        "raw_hex": "4b0a25647000",
+        "sha256": "48071c9dc37cd5722c1017c4c224c9fd3e7f220d354ae02dc422ef2470d43d79"
+      }
+    },
+    {
+      "text": "S\n%dp",
+      "evidence": {
+        "va": "0x2dc49c",
+        "file_offset": 2938908,
+        "size": 6,
+        "raw_hex": "530a25647000",
+        "sha256": "e1ec14e88151fdc7f87532ad4afd82b970e6dab10261db7410d1474be33d4b30"
+      }
+    },
+    {
+      "text": "%d k C\n%dp",
+      "evidence": {
+        "va": "0x2dc4a4",
+        "file_offset": 2938916,
+        "size": 11,
+        "raw_hex": "2564206b20430a25647000",
+        "sha256": "6343a5a46fb5af61a85df5aa3f0e3f864efffc97972b8de4c68ae42d565c140b"
+      }
+    },
+    {
+      "text": "D k\n%dp",
+      "evidence": {
+        "va": "0x2dc4b0",
+        "file_offset": 2938928,
+        "size": 8,
+        "raw_hex": "44206b0a25647000",
+        "sha256": "3c41820dee4a9a9ed5a14cbc512b94891ad23044038fefe01c54b02db11c0b63"
+      }
+    },
+    {
+      "text": "Dw\n%dp",
+      "evidence": {
+        "va": "0x2dc4b8",
+        "file_offset": 2938936,
+        "size": 7,
+        "raw_hex": "44770a25647000",
+        "sha256": "56b9f9a24210a632deeac9e6dfe9f6edc9b2035e6db54a9c733219a7e7bf8be1"
+      }
+    },
+    {
+      "text": "d k\n%dp",
+      "evidence": {
+        "va": "0x2dc4c0",
+        "file_offset": 2938944,
+        "size": 8,
+        "raw_hex": "64206b0a25647000",
+        "sha256": "6bbeb040edec6649c558978a8c0dac83c71691d552f37cd17de68a0767f4b5e6"
+      }
+    },
+    {
+      "text": "dw\n%dp",
+      "evidence": {
+        "va": "0x2dc4c8",
+        "file_offset": 2938952,
+        "size": 7,
+        "raw_hex": "64770a25647000",
+        "sha256": "1b0426e895e70caead3b092eaabbd79ba6aff203ff9a892bb6564b33e9a0ec09"
+      }
+    },
+    {
+      "text": "%c\n%dp",
+      "evidence": {
+        "va": "0x2dc4d0",
+        "file_offset": 2938960,
+        "size": 7,
+        "raw_hex": "25630a25647000",
+        "sha256": "e96ff6430ef98ce616e37dc3fc7378d3302749e21032fd2aa7cadec474744306"
+      }
+    }
+  ],
+  "limits": [
+    "All proposed text remains reviewable working wording, not human-approved or release-eligible.",
+    "Table width units 2/4/8 are layout multipliers, not scores, action counts or timing limits.",
+    "Nine action labels have a bound score-event consumer; not all originating physical action producers or alternate uses are proven.",
+    "DOUBLE, TRIPLE and COMBO are reusable components. KO, KILL and SUPER KILL translations and combined Korean graphic layout remain outside this proposal.",
+    "Manual wording is evidence from the Korean edition, not proof that the current binary revision shares every behavior or that its terminology was approved.",
+    "No raster edits, font fitting, protection masks, container replacement, language residency, game execution or release readiness are established."
+  ]
+}

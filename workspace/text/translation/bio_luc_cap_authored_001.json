@@ -1,0 +1,52 @@
+{
+  "purpose": "Individually authored complete profile proposals; not a prose transformation rule or runtime data",
+  "profiles": {
+    "luc": {
+      "prose": {
+        "display_name": "루시 캐논",
+        "age_label": "나이:", "age_value": "28세.",
+        "born_label": "출생:", "born_value": "말띠.",
+        "sign_label": "별자리:", "sign_value": "천칭자리.",
+        "hobbies_label": "취미:",
+        "hobbies_value": "혼쭐내기, 이름 적어 두기, 다음에 혼쭐내기 쉽도록 이름 목록 정리하기.",
+        "possession_label": "세상에서 가장 소중한 소유물:",
+        "possession_value": "베이비돌(자신의 산탄총).",
+        "film_history_label": "영화 경력:",
+        "film_history_value": "캐논은 액션 고전인 \"이 둘을 담기엔 너무 좁은 마을\", \"난 착하지 않아\", \"뭐든 뚫고 나간다\" 등에 출연했다. 호평을 받은 여성 교도소 영화 \"뭐든 뚫고 나간다\"에서 캐논은 재소자들을 모아 \"다 함께 2막에 탈출하라\"라는 연극을 올리고, 그 와중에 탈옥한다. 최근작 \"스택드\"와 \"스택드 2: 더블 스택드\"로 마침내 크게 성공했다. 두 작품에서는 \"글을 모르는 이들도 정의를 읽을 수 있도록 법을 다시 써야 하는\" 경찰, 애니타 스택 경위 역으로 주연을 맡았다."
+      },
+      "questions": {
+        "hobbies_value": ["Kicking butt / taking names의 위협적인 관용구와 다음 구타를 위한 이름 목록 정리라는 확장을 살린 후보다. 혼쭐내기의 강도와 인물 어조는 미승인이다."],
+        "possession_value": ["Babydoll은 산탄총의 애칭이며 인형을 별도로 소유한다는 뜻이 아니다. 음역은 미승인 후보다."],
+        "film_history_value": [
+          "This Town...These의 대상을 신체 부위로 명시하지 않았다. Bustin' Outta Everything은 탈출과 몸매에 걸친 중의성이 일부 약해지는 후보이며 제목 표현은 미승인이다.",
+          "Stacked / Double-Stacked / Anita Stack을 스택드 / 더블 스택드 / 애니타 스택으로 연결했지만 몸매 말장난의 의미가 음역만으로 전달되지 않는다. FR의 Bien roulée / sacrée paire / Anita Lapair도 근거로 남기며 의미 손실의 채택은 승인되지 않았다.",
+          "Lieutenant는 FR의 un policier와 맥락으로 경찰 역할임을 확인했으나, 경위는 한국어 대응 후보일 뿐 해당 가상 조직의 정확한 계급이 입증된 것은 아니다.",
+          "교도소 탈출은 작품 속 사건이며 실제 배우의 전과가 아니다. 연극 제목의 Second Act는 2막으로 보존했다.",
+          "법을 다시 쓴다는 대사의 정의·문해력 비유는 그대로 남겼으며 실제 법 개정 사건으로 서술하지 않았다."
+        ]
+      }
+    },
+    "cap": {
+      "prose": {
+        "display_name": "캡틴 원톤",
+        "age_label": "나이:", "age_value": "35세.",
+        "born_label": "출생:", "born_value": "소띠.",
+        "sign_label": "별자리:", "sign_value": "게자리.",
+        "hobbies_label": "취미:", "hobbies_value": "먹기, 아이 돌보기, TV 보기, 레슬링.",
+        "possession_label": "세상에서 가장 소중한 소유물:", "possession_value": "망토.",
+        "film_history_label": "영화 경력:",
+        "film_history_value": "캡틴 원톤이 지금까지 출연한 유일한 장편영화는 스페인의 눈 덮인 산에서 촬영한 액션 영화 \"캡틴 원톤 대 랑고스타 옴브레\"다. 그는 자신의 이름을 내건 주인공으로 출연해, 숙적을 무찌르지 못하면 영원토록 가차 없이 꼬집혀야 한다. TV에서는 \"유포리아 엠포리엄 밤비노 아워\"에 특별 손님으로, 인기 실화 범죄 프로그램 \"모티포\"에 \"시체\" 역으로 출연했다. 캡틴 원톤은 TV 광고에서도 자주 보이는 인기 얼굴이다. \"때에도 정의의 심판을!\"이라는 문구의 모스타 코스타 울트라 세제 광고 모델로도 활동한다."
+      },
+      "questions": {
+        "film_history_value": [
+          "as himself는 자신의 캐릭터로 주연을 맡았다는 뜻이며 다른 배우가 캡틴을 연기한 것으로 바꾸지 않았다. 현재 문장의 자신의 이름을 내건 표현이 충분히 명확한지 검토한다.",
+          "스페인의 눈 덮인 산은 촬영 장소이며 출생지나 국적이 아니다. only feature role to date는 지금까지 유일한 장편 출연으로 보존했다.",
+          "Langosta-Hombre는 랑고스타 옴브레라는 미승인 음역이다. pinched에 없는 집게나 괴물 종을 확정하지 않았다.",
+          "The Euphoria Emporium Bambino Hour / Mortifo / Mosta-Costa는 미승인 음역이다. 원문의 유희적 상호와 소리 효과가 음역에서 얼마나 남는지 별도 검토가 필요하다.",
+          "Bringing dirt to justice는 세제의 때 제거와 영웅의 정의 실현을 겹친 광고 문구다. 때에도 정의의 심판을!은 의역 후보이며 공식 한국어 문구로 주장하지 않는다.",
+          "spokesman을 이 광고 맥락의 광고 모델로 옮긴 후보다. 회사 운영자나 제작자로 바꾸지 않았으며 대표 홍보인의 의미 강도는 검토한다."
+        ]
+      }
+    }
+  }
+}

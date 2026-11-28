@@ -1,0 +1,1377 @@
+{
+  "schema_version": 1,
+  "authored_by": "parent_localization_worker",
+  "purpose": "Ten individually authored environmental pixel-text wording proposals. No image replacement, selected layout, masks or build inputs.",
+  "source_revision_sha256": "3056e92c978abe7a3473b1f4d2833f00437c689690c853487583d74f1c8680f2",
+  "scope": {
+    "source_assets": 4,
+    "authored_subunits": 10,
+    "human_approved": 0,
+    "release_eligible": 0
+  },
+  "human_approval": false,
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "runtime": "NOT_RUN",
+  "entries": [
+    {
+      "id": "graphics-env-001:billboard_director",
+      "source_asset": {
+        "container": "scifi.level",
+        "member": "scifi.txd",
+        "member_index": 0,
+        "member_offset": 14336,
+        "iso_offset": 396277760,
+        "size": 2577839,
+        "sha256": "e6fe71856eaa82c9842684b3d4426c5e9e3a40e218a0259f3b30c7060ae0b16a",
+        "extension": ".txd"
+      },
+      "texture_name": "sci_billboard3",
+      "texture_ordinal": 12,
+      "native_struct_offset": 266907,
+      "native_struct_size": 43832,
+      "native_struct_sha256": "9bc305f09b961aafea5477957e9d7dfbe570dbd3423b0bca7b609b09f2600993",
+      "source_png": "work/graphics_text_population_003/decoded/089_012_sci_billboard3.png",
+      "source_png_sha256": "c5aa9c5d3a9d8f4095c354580a7ad7e64ff06a3615fb58973376874262739c22",
+      "dimensions": [
+        256,
+        128
+      ],
+      "mip_levels": 8,
+      "source_text_transcription": "A Shao Ting Film",
+      "draft_text": "샤오 팅 감독 작품",
+      "context": "Fictional film billboard director credit, not a real game legal credit.",
+      "material_refs": [
+        {
+          "container": "scifi.level",
+          "member": "sci_ent_last_buildings.dff",
+          "member_index": 81,
+          "member_sha256": "40387a67c513ee574b80cf446f1b01e6658c37446e400059f10b0109b94f0879",
+          "member_iso_offset": 401381376,
+          "name": "sci_billboard3",
+          "chunk_offset": 85384,
+          "data_offset": 85396,
+          "size": 16,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 10272
+            },
+            {
+              "type": "0xf",
+              "offset": 66600
+            },
+            {
+              "type": "0x8",
+              "offset": 84692
+            },
+            {
+              "type": "0x7",
+              "offset": 85304
+            },
+            {
+              "type": "0x6",
+              "offset": 85356
+            },
+            {
+              "type": "0x2",
+              "offset": 85384
+            }
+          ]
+        },
+        {
+          "container": "scifi.level",
+          "member": "sci_scene.dff",
+          "member_index": 93,
+          "member_sha256": "ad143c09a6b571911c249fac5b76b89194c3f8dc6764332039a92826ccb12b8b",
+          "member_iso_offset": 402112512,
+          "name": "sci_billboard3",
+          "chunk_offset": 38150,
+          "data_offset": 38162,
+          "size": 16,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 19776
+            },
+            {
+              "type": "0xf",
+              "offset": 19804
+            },
+            {
+              "type": "0x8",
+              "offset": 37292
+            },
+            {
+              "type": "0x7",
+              "offset": 38070
+            },
+            {
+              "type": "0x6",
+              "offset": 38122
+            },
+            {
+              "type": "0x2",
+              "offset": 38150
+            }
+          ]
+        },
+        {
+          "container": "scifi.level",
+          "member": "sci_scene.dff",
+          "member_index": 93,
+          "member_sha256": "ad143c09a6b571911c249fac5b76b89194c3f8dc6764332039a92826ccb12b8b",
+          "member_iso_offset": 402112512,
+          "name": "sci_billboard3",
+          "chunk_offset": 952758,
+          "data_offset": 952770,
+          "size": 16,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 19776
+            },
+            {
+              "type": "0xf",
+              "offset": 942318
+            },
+            {
+              "type": "0x8",
+              "offset": 952634
+            },
+            {
+              "type": "0x7",
+              "offset": 952678
+            },
+            {
+              "type": "0x6",
+              "offset": 952730
+            },
+            {
+              "type": "0x2",
+              "offset": 952758
+            }
+          ]
+        },
+        {
+          "container": "scifi.level",
+          "member": "sci_ent_area_3b.dff",
+          "member_index": 102,
+          "member_sha256": "81aeb3ed0e838d4847ef060e1806bfea6c6cdc6e8f74bf2b7428fb65e86d5b31",
+          "member_iso_offset": 403918848,
+          "name": "sci_billboard3",
+          "chunk_offset": 52204,
+          "data_offset": 52216,
+          "size": 16,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 6248
+            },
+            {
+              "type": "0xf",
+              "offset": 6276
+            },
+            {
+              "type": "0x8",
+              "offset": 52068
+            },
+            {
+              "type": "0x7",
+              "offset": 52124
+            },
+            {
+              "type": "0x6",
+              "offset": 52176
+            },
+            {
+              "type": "0x2",
+              "offset": 52204
+            }
+          ]
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false
+    },
+    {
+      "id": "graphics-env-001:billboard_lucy",
+      "source_asset": {
+        "container": "scifi.level",
+        "member": "scifi.txd",
+        "member_index": 0,
+        "member_offset": 14336,
+        "iso_offset": 396277760,
+        "size": 2577839,
+        "sha256": "e6fe71856eaa82c9842684b3d4426c5e9e3a40e218a0259f3b30c7060ae0b16a",
+        "extension": ".txd"
+      },
+      "texture_name": "sci_billboard3",
+      "texture_ordinal": 12,
+      "native_struct_offset": 266907,
+      "native_struct_size": 43832,
+      "native_struct_sha256": "9bc305f09b961aafea5477957e9d7dfbe570dbd3423b0bca7b609b09f2600993",
+      "source_png": "work/graphics_text_population_003/decoded/089_012_sci_billboard3.png",
+      "source_png_sha256": "c5aa9c5d3a9d8f4095c354580a7ad7e64ff06a3615fb58973376874262739c22",
+      "dimensions": [
+        256,
+        128
+      ],
+      "mip_levels": 8,
+      "source_text_transcription": "Lucy Cannon",
+      "draft_text": "루시 캐논",
+      "context": "Fictional billboard cast name; follows the current source-backed Korean name candidate, not a new human approval.",
+      "material_refs": [
+        {
+          "container": "scifi.level",
+          "member": "sci_ent_last_buildings.dff",
+          "member_index": 81,
+          "member_sha256": "40387a67c513ee574b80cf446f1b01e6658c37446e400059f10b0109b94f0879",
+          "member_iso_offset": 401381376,
+          "name": "sci_billboard3",
+          "chunk_offset": 85384,
+          "data_offset": 85396,
+          "size": 16,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 10272
+            },
+            {
+              "type": "0xf",
+              "offset": 66600
+            },
+            {
+              "type": "0x8",
+              "offset": 84692
+            },
+            {
+              "type": "0x7",
+              "offset": 85304
+            },
+            {
+              "type": "0x6",
+              "offset": 85356
+            },
+            {
+              "type": "0x2",
+              "offset": 85384
+            }
+          ]
+        },
+        {
+          "container": "scifi.level",
+          "member": "sci_scene.dff",
+          "member_index": 93,
+          "member_sha256": "ad143c09a6b571911c249fac5b76b89194c3f8dc6764332039a92826ccb12b8b",
+          "member_iso_offset": 402112512,
+          "name": "sci_billboard3",
+          "chunk_offset": 38150,
+          "data_offset": 38162,
+          "size": 16,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 19776
+            },
+            {
+              "type": "0xf",
+              "offset": 19804
+            },
+            {
+              "type": "0x8",
+              "offset": 37292
+            },
+            {
+              "type": "0x7",
+              "offset": 38070
+            },
+            {
+              "type": "0x6",
+              "offset": 38122
+            },
+            {
+              "type": "0x2",
+              "offset": 38150
+            }
+          ]
+        },
+        {
+          "container": "scifi.level",
+          "member": "sci_scene.dff",
+          "member_index": 93,
+          "member_sha256": "ad143c09a6b571911c249fac5b76b89194c3f8dc6764332039a92826ccb12b8b",
+          "member_iso_offset": 402112512,
+          "name": "sci_billboard3",
+          "chunk_offset": 952758,
+          "data_offset": 952770,
+          "size": 16,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 19776
+            },
+            {
+              "type": "0xf",
+              "offset": 942318
+            },
+            {
+              "type": "0x8",
+              "offset": 952634
+            },
+            {
+              "type": "0x7",
+              "offset": 952678
+            },
+            {
+              "type": "0x6",
+              "offset": 952730
+            },
+            {
+              "type": "0x2",
+              "offset": 952758
+            }
+          ]
+        },
+        {
+          "container": "scifi.level",
+          "member": "sci_ent_area_3b.dff",
+          "member_index": 102,
+          "member_sha256": "81aeb3ed0e838d4847ef060e1806bfea6c6cdc6e8f74bf2b7428fb65e86d5b31",
+          "member_iso_offset": 403918848,
+          "name": "sci_billboard3",
+          "chunk_offset": 52204,
+          "data_offset": 52216,
+          "size": 16,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 6248
+            },
+            {
+              "type": "0xf",
+              "offset": 6276
+            },
+            {
+              "type": "0x8",
+              "offset": 52068
+            },
+            {
+              "type": "0x7",
+              "offset": 52124
+            },
+            {
+              "type": "0x6",
+              "offset": 52176
+            },
+            {
+              "type": "0x2",
+              "offset": 52204
+            }
+          ]
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false
+    },
+    {
+      "id": "graphics-env-001:billboard_chop",
+      "source_asset": {
+        "container": "scifi.level",
+        "member": "scifi.txd",
+        "member_index": 0,
+        "member_offset": 14336,
+        "iso_offset": 396277760,
+        "size": 2577839,
+        "sha256": "e6fe71856eaa82c9842684b3d4426c5e9e3a40e218a0259f3b30c7060ae0b16a",
+        "extension": ".txd"
+      },
+      "texture_name": "sci_billboard3",
+      "texture_ordinal": 12,
+      "native_struct_offset": 266907,
+      "native_struct_size": 43832,
+      "native_struct_sha256": "9bc305f09b961aafea5477957e9d7dfbe570dbd3423b0bca7b609b09f2600993",
+      "source_png": "work/graphics_text_population_003/decoded/089_012_sci_billboard3.png",
+      "source_png_sha256": "c5aa9c5d3a9d8f4095c354580a7ad7e64ff06a3615fb58973376874262739c22",
+      "dimensions": [
+        256,
+        128
+      ],
+      "mip_levels": 8,
+      "source_text_transcription": "Chop & Styx",
+      "draft_text": "촙 & 스틱스",
+      "context": "Fictional billboard cast name; ampersand preserved.",
+      "material_refs": [
+        {
+          "container": "scifi.level",
+          "member": "sci_ent_last_buildings.dff",
+          "member_index": 81,
+          "member_sha256": "40387a67c513ee574b80cf446f1b01e6658c37446e400059f10b0109b94f0879",
+          "member_iso_offset": 401381376,
+          "name": "sci_billboard3",
+          "chunk_offset": 85384,
+          "data_offset": 85396,
+          "size": 16,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 10272
+            },
+            {
+              "type": "0xf",
+              "offset": 66600
+            },
+            {
+              "type": "0x8",
+              "offset": 84692
+            },
+            {
+              "type": "0x7",
+              "offset": 85304
+            },
+            {
+              "type": "0x6",
+              "offset": 85356
+            },
+            {
+              "type": "0x2",
+              "offset": 85384
+            }
+          ]
+        },
+        {
+          "container": "scifi.level",
+          "member": "sci_scene.dff",
+          "member_index": 93,
+          "member_sha256": "ad143c09a6b571911c249fac5b76b89194c3f8dc6764332039a92826ccb12b8b",
+          "member_iso_offset": 402112512,
+          "name": "sci_billboard3",
+          "chunk_offset": 38150,
+          "data_offset": 38162,
+          "size": 16,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 19776
+            },
+            {
+              "type": "0xf",
+              "offset": 19804
+            },
+            {
+              "type": "0x8",
+              "offset": 37292
+            },
+            {
+              "type": "0x7",
+              "offset": 38070
+            },
+            {
+              "type": "0x6",
+              "offset": 38122
+            },
+            {
+              "type": "0x2",
+              "offset": 38150
+            }
+          ]
+        },
+        {
+          "container": "scifi.level",
+          "member": "sci_scene.dff",
+          "member_index": 93,
+          "member_sha256": "ad143c09a6b571911c249fac5b76b89194c3f8dc6764332039a92826ccb12b8b",
+          "member_iso_offset": 402112512,
+          "name": "sci_billboard3",
+          "chunk_offset": 952758,
+          "data_offset": 952770,
+          "size": 16,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 19776
+            },
+            {
+              "type": "0xf",
+              "offset": 942318
+            },
+            {
+              "type": "0x8",
+              "offset": 952634
+            },
+            {
+              "type": "0x7",
+              "offset": 952678
+            },
+            {
+              "type": "0x6",
+              "offset": 952730
+            },
+            {
+              "type": "0x2",
+              "offset": 952758
+            }
+          ]
+        },
+        {
+          "container": "scifi.level",
+          "member": "sci_ent_area_3b.dff",
+          "member_index": 102,
+          "member_sha256": "81aeb3ed0e838d4847ef060e1806bfea6c6cdc6e8f74bf2b7428fb65e86d5b31",
+          "member_iso_offset": 403918848,
+          "name": "sci_billboard3",
+          "chunk_offset": 52204,
+          "data_offset": 52216,
+          "size": 16,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 6248
+            },
+            {
+              "type": "0xf",
+              "offset": 6276
+            },
+            {
+              "type": "0x8",
+              "offset": 52068
+            },
+            {
+              "type": "0x7",
+              "offset": 52124
+            },
+            {
+              "type": "0x6",
+              "offset": 52176
+            },
+            {
+              "type": "0x2",
+              "offset": 52204
+            }
+          ]
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false
+    },
+    {
+      "id": "graphics-env-001:billboard_title",
+      "source_asset": {
+        "container": "scifi.level",
+        "member": "scifi.txd",
+        "member_index": 0,
+        "member_offset": 14336,
+        "iso_offset": 396277760,
+        "size": 2577839,
+        "sha256": "e6fe71856eaa82c9842684b3d4426c5e9e3a40e218a0259f3b30c7060ae0b16a",
+        "extension": ".txd"
+      },
+      "texture_name": "sci_billboard3",
+      "texture_ordinal": 12,
+      "native_struct_offset": 266907,
+      "native_struct_size": 43832,
+      "native_struct_sha256": "9bc305f09b961aafea5477957e9d7dfbe570dbd3423b0bca7b609b09f2600993",
+      "source_png": "work/graphics_text_population_003/decoded/089_012_sci_billboard3.png",
+      "source_png_sha256": "c5aa9c5d3a9d8f4095c354580a7ad7e64ff06a3615fb58973376874262739c22",
+      "dimensions": [
+        256,
+        128
+      ],
+      "mip_levels": 8,
+      "source_text_transcription": "A FILM WITH NO NAME AND NO PLOT",
+      "draft_text": "제목도 줄거리도 없는 영화",
+      "context": "Literal joke says the fictional film has neither a name/title nor a plot. Do not invent a missing specific movie title.",
+      "material_refs": [
+        {
+          "container": "scifi.level",
+          "member": "sci_ent_last_buildings.dff",
+          "member_index": 81,
+          "member_sha256": "40387a67c513ee574b80cf446f1b01e6658c37446e400059f10b0109b94f0879",
+          "member_iso_offset": 401381376,
+          "name": "sci_billboard3",
+          "chunk_offset": 85384,
+          "data_offset": 85396,
+          "size": 16,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 10272
+            },
+            {
+              "type": "0xf",
+              "offset": 66600
+            },
+            {
+              "type": "0x8",
+              "offset": 84692
+            },
+            {
+              "type": "0x7",
+              "offset": 85304
+            },
+            {
+              "type": "0x6",
+              "offset": 85356
+            },
+            {
+              "type": "0x2",
+              "offset": 85384
+            }
+          ]
+        },
+        {
+          "container": "scifi.level",
+          "member": "sci_scene.dff",
+          "member_index": 93,
+          "member_sha256": "ad143c09a6b571911c249fac5b76b89194c3f8dc6764332039a92826ccb12b8b",
+          "member_iso_offset": 402112512,
+          "name": "sci_billboard3",
+          "chunk_offset": 38150,
+          "data_offset": 38162,
+          "size": 16,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 19776
+            },
+            {
+              "type": "0xf",
+              "offset": 19804
+            },
+            {
+              "type": "0x8",
+              "offset": 37292
+            },
+            {
+              "type": "0x7",
+              "offset": 38070
+            },
+            {
+              "type": "0x6",
+              "offset": 38122
+            },
+            {
+              "type": "0x2",
+              "offset": 38150
+            }
+          ]
+        },
+        {
+          "container": "scifi.level",
+          "member": "sci_scene.dff",
+          "member_index": 93,
+          "member_sha256": "ad143c09a6b571911c249fac5b76b89194c3f8dc6764332039a92826ccb12b8b",
+          "member_iso_offset": 402112512,
+          "name": "sci_billboard3",
+          "chunk_offset": 952758,
+          "data_offset": 952770,
+          "size": 16,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 19776
+            },
+            {
+              "type": "0xf",
+              "offset": 942318
+            },
+            {
+              "type": "0x8",
+              "offset": 952634
+            },
+            {
+              "type": "0x7",
+              "offset": 952678
+            },
+            {
+              "type": "0x6",
+              "offset": 952730
+            },
+            {
+              "type": "0x2",
+              "offset": 952758
+            }
+          ]
+        },
+        {
+          "container": "scifi.level",
+          "member": "sci_ent_area_3b.dff",
+          "member_index": 102,
+          "member_sha256": "81aeb3ed0e838d4847ef060e1806bfea6c6cdc6e8f74bf2b7428fb65e86d5b31",
+          "member_iso_offset": 403918848,
+          "name": "sci_billboard3",
+          "chunk_offset": 52204,
+          "data_offset": 52216,
+          "size": 16,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 6248
+            },
+            {
+              "type": "0xf",
+              "offset": 6276
+            },
+            {
+              "type": "0x8",
+              "offset": 52068
+            },
+            {
+              "type": "0x7",
+              "offset": 52124
+            },
+            {
+              "type": "0x6",
+              "offset": 52176
+            },
+            {
+              "type": "0x2",
+              "offset": 52204
+            }
+          ]
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false
+    },
+    {
+      "id": "graphics-env-001:billboard_tagline",
+      "source_asset": {
+        "container": "scifi.level",
+        "member": "scifi.txd",
+        "member_index": 0,
+        "member_offset": 14336,
+        "iso_offset": 396277760,
+        "size": 2577839,
+        "sha256": "e6fe71856eaa82c9842684b3d4426c5e9e3a40e218a0259f3b30c7060ae0b16a",
+        "extension": ".txd"
+      },
+      "texture_name": "sci_billboard3",
+      "texture_ordinal": 12,
+      "native_struct_offset": 266907,
+      "native_struct_size": 43832,
+      "native_struct_sha256": "9bc305f09b961aafea5477957e9d7dfbe570dbd3423b0bca7b609b09f2600993",
+      "source_png": "work/graphics_text_population_003/decoded/089_012_sci_billboard3.png",
+      "source_png_sha256": "c5aa9c5d3a9d8f4095c354580a7ad7e64ff06a3615fb58973376874262739c22",
+      "dimensions": [
+        256,
+        128
+      ],
+      "mip_levels": 8,
+      "source_text_transcription": "No Script.No Budget.No Problem",
+      "draft_text": "각본도 없다. 예산도 없다. 문제없다!",
+      "context": "Three-part intentionally confident low-budget joke. Final punctuation is an authored Korean voice proposal, not a source punctuation claim.",
+      "material_refs": [
+        {
+          "container": "scifi.level",
+          "member": "sci_ent_last_buildings.dff",
+          "member_index": 81,
+          "member_sha256": "40387a67c513ee574b80cf446f1b01e6658c37446e400059f10b0109b94f0879",
+          "member_iso_offset": 401381376,
+          "name": "sci_billboard3",
+          "chunk_offset": 85384,
+          "data_offset": 85396,
+          "size": 16,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 10272
+            },
+            {
+              "type": "0xf",
+              "offset": 66600
+            },
+            {
+              "type": "0x8",
+              "offset": 84692
+            },
+            {
+              "type": "0x7",
+              "offset": 85304
+            },
+            {
+              "type": "0x6",
+              "offset": 85356
+            },
+            {
+              "type": "0x2",
+              "offset": 85384
+            }
+          ]
+        },
+        {
+          "container": "scifi.level",
+          "member": "sci_scene.dff",
+          "member_index": 93,
+          "member_sha256": "ad143c09a6b571911c249fac5b76b89194c3f8dc6764332039a92826ccb12b8b",
+          "member_iso_offset": 402112512,
+          "name": "sci_billboard3",
+          "chunk_offset": 38150,
+          "data_offset": 38162,
+          "size": 16,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 19776
+            },
+            {
+              "type": "0xf",
+              "offset": 19804
+            },
+            {
+              "type": "0x8",
+              "offset": 37292
+            },
+            {
+              "type": "0x7",
+              "offset": 38070
+            },
+            {
+              "type": "0x6",
+              "offset": 38122
+            },
+            {
+              "type": "0x2",
+              "offset": 38150
+            }
+          ]
+        },
+        {
+          "container": "scifi.level",
+          "member": "sci_scene.dff",
+          "member_index": 93,
+          "member_sha256": "ad143c09a6b571911c249fac5b76b89194c3f8dc6764332039a92826ccb12b8b",
+          "member_iso_offset": 402112512,
+          "name": "sci_billboard3",
+          "chunk_offset": 952758,
+          "data_offset": 952770,
+          "size": 16,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 19776
+            },
+            {
+              "type": "0xf",
+              "offset": 942318
+            },
+            {
+              "type": "0x8",
+              "offset": 952634
+            },
+            {
+              "type": "0x7",
+              "offset": 952678
+            },
+            {
+              "type": "0x6",
+              "offset": 952730
+            },
+            {
+              "type": "0x2",
+              "offset": 952758
+            }
+          ]
+        },
+        {
+          "container": "scifi.level",
+          "member": "sci_ent_area_3b.dff",
+          "member_index": 102,
+          "member_sha256": "81aeb3ed0e838d4847ef060e1806bfea6c6cdc6e8f74bf2b7428fb65e86d5b31",
+          "member_iso_offset": 403918848,
+          "name": "sci_billboard3",
+          "chunk_offset": 52204,
+          "data_offset": 52216,
+          "size": 16,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 6248
+            },
+            {
+              "type": "0xf",
+              "offset": 6276
+            },
+            {
+              "type": "0x8",
+              "offset": 52068
+            },
+            {
+              "type": "0x7",
+              "offset": 52124
+            },
+            {
+              "type": "0x6",
+              "offset": 52176
+            },
+            {
+              "type": "0x2",
+              "offset": 52204
+            }
+          ]
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false
+    },
+    {
+      "id": "graphics-env-001:crate_fragile",
+      "source_asset": {
+        "container": "dinosaur.level",
+        "member": "dinosaur.txd",
+        "member_index": 0,
+        "member_offset": 8192,
+        "iso_offset": 78069760,
+        "size": 4077856,
+        "sha256": "7ecd49c6b45a8dbc30533aa7cfa3f41df439bd6fe0786d7d06891da12170ff9c",
+        "extension": ".txd"
+      },
+      "texture_name": "din_crate",
+      "texture_ordinal": 10,
+      "native_struct_offset": 733704,
+      "native_struct_size": 21992,
+      "native_struct_sha256": "d4a8df705a225fd8fbd27fe59964413af5e8d501256e71ec60253c31b197fb29",
+      "source_png": "work/graphics_text_population_003/decoded/023_010_din_crate.png",
+      "source_png_sha256": "be61ac57ac3370304855ef660cb5906f63387256cdbb2b375cee198df40fe3c2",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mip_levels": 8,
+      "source_text_transcription": "FRAGILE",
+      "draft_text": "파손 주의",
+      "context": "Shipping-box warning. Do not translate as a command that the game object must be broken.",
+      "material_refs": [],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false
+    },
+    {
+      "id": "graphics-env-001:crate_care",
+      "source_asset": {
+        "container": "dinosaur.level",
+        "member": "dinosaur.txd",
+        "member_index": 0,
+        "member_offset": 8192,
+        "iso_offset": 78069760,
+        "size": 4077856,
+        "sha256": "7ecd49c6b45a8dbc30533aa7cfa3f41df439bd6fe0786d7d06891da12170ff9c",
+        "extension": ".txd"
+      },
+      "texture_name": "din_crate",
+      "texture_ordinal": 10,
+      "native_struct_offset": 733704,
+      "native_struct_size": 21992,
+      "native_struct_sha256": "d4a8df705a225fd8fbd27fe59964413af5e8d501256e71ec60253c31b197fb29",
+      "source_png": "work/graphics_text_population_003/decoded/023_010_din_crate.png",
+      "source_png_sha256": "be61ac57ac3370304855ef660cb5906f63387256cdbb2b375cee198df40fe3c2",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mip_levels": 8,
+      "source_text_transcription": "HANDLE WITH CARE",
+      "draft_text": "취급 주의",
+      "context": "Second box warning. Preserve arrows, glass icon, wood and hardware outside future text masks.",
+      "material_refs": [],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false
+    },
+    {
+      "id": "graphics-env-001:scifi_exit",
+      "source_asset": {
+        "container": "scifi.level",
+        "member": "scifi.txd",
+        "member_index": 0,
+        "member_offset": 14336,
+        "iso_offset": 396277760,
+        "size": 2577839,
+        "sha256": "e6fe71856eaa82c9842684b3d4426c5e9e3a40e218a0259f3b30c7060ae0b16a",
+        "extension": ".txd"
+      },
+      "texture_name": "sci_exit",
+      "texture_ordinal": 42,
+      "native_struct_offset": 1110337,
+      "native_struct_size": 11060,
+      "native_struct_sha256": "bb42a6c720cd4ae34b6b453b09cfbc8e39d92839e7b6f7a23fe6f42d6ce6f6a0",
+      "source_png": "work/graphics_text_population_003/decoded/089_042_sci_exit.png",
+      "source_png_sha256": "f85ead45781f2e946a8d15e3ceb8b422ecb7a8371a75f2960a6582a678fb2e14",
+      "dimensions": [
+        64,
+        128
+      ],
+      "mip_levels": 7,
+      "source_text_transcription": "EXIT",
+      "draft_text": "출구",
+      "context": "Environmental door sign, not a menu quit-game command. DFF material references exist.",
+      "material_refs": [
+        {
+          "container": "scifi.level",
+          "member": "sci_scene.dff",
+          "member_index": 93,
+          "member_sha256": "ad143c09a6b571911c249fac5b76b89194c3f8dc6764332039a92826ccb12b8b",
+          "member_iso_offset": 402112512,
+          "name": "sci_exit",
+          "chunk_offset": 175366,
+          "data_offset": 175378,
+          "size": 12,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 19776
+            },
+            {
+              "type": "0xf",
+              "offset": 113152
+            },
+            {
+              "type": "0x8",
+              "offset": 174412
+            },
+            {
+              "type": "0x7",
+              "offset": 175286
+            },
+            {
+              "type": "0x6",
+              "offset": 175338
+            },
+            {
+              "type": "0x2",
+              "offset": 175366
+            }
+          ]
+        },
+        {
+          "container": "scifi.level",
+          "member": "sci_scene.dff",
+          "member_index": 93,
+          "member_sha256": "ad143c09a6b571911c249fac5b76b89194c3f8dc6764332039a92826ccb12b8b",
+          "member_iso_offset": 402112512,
+          "name": "sci_exit",
+          "chunk_offset": 257718,
+          "data_offset": 257730,
+          "size": 12,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 19776
+            },
+            {
+              "type": "0xf",
+              "offset": 213040
+            },
+            {
+              "type": "0x8",
+              "offset": 256764
+            },
+            {
+              "type": "0x7",
+              "offset": 257638
+            },
+            {
+              "type": "0x6",
+              "offset": 257690
+            },
+            {
+              "type": "0x2",
+              "offset": 257718
+            }
+          ]
+        },
+        {
+          "container": "scifi.level",
+          "member": "sci_scene.dff",
+          "member_index": 93,
+          "member_sha256": "ad143c09a6b571911c249fac5b76b89194c3f8dc6764332039a92826ccb12b8b",
+          "member_iso_offset": 402112512,
+          "name": "sci_exit",
+          "chunk_offset": 326154,
+          "data_offset": 326166,
+          "size": 12,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 19776
+            },
+            {
+              "type": "0xf",
+              "offset": 286214
+            },
+            {
+              "type": "0x8",
+              "offset": 324986
+            },
+            {
+              "type": "0x7",
+              "offset": 326074
+            },
+            {
+              "type": "0x6",
+              "offset": 326126
+            },
+            {
+              "type": "0x2",
+              "offset": 326154
+            }
+          ]
+        },
+        {
+          "container": "scifi.level",
+          "member": "sci_scene.dff",
+          "member_index": 93,
+          "member_sha256": "ad143c09a6b571911c249fac5b76b89194c3f8dc6764332039a92826ccb12b8b",
+          "member_iso_offset": 402112512,
+          "name": "sci_exit",
+          "chunk_offset": 456140,
+          "data_offset": 456152,
+          "size": 12,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 19776
+            },
+            {
+              "type": "0xf",
+              "offset": 415344
+            },
+            {
+              "type": "0x8",
+              "offset": 454972
+            },
+            {
+              "type": "0x7",
+              "offset": 456060
+            },
+            {
+              "type": "0x6",
+              "offset": 456112
+            },
+            {
+              "type": "0x2",
+              "offset": 456140
+            }
+          ]
+        },
+        {
+          "container": "scifi.level",
+          "member": "sci_ent_area_2.dff",
+          "member_index": 148,
+          "member_sha256": "4995bdc6650f1cd507ad729969b660c8d1f0924da1aef1bd46b6932aa0abe7bb",
+          "member_iso_offset": 405006336,
+          "name": "sci_exit",
+          "chunk_offset": 9884,
+          "data_offset": 9896,
+          "size": 12,
+          "chunk_path": [
+            {
+              "type": "0x10",
+              "offset": 0
+            },
+            {
+              "type": "0x1a",
+              "offset": 5172
+            },
+            {
+              "type": "0xf",
+              "offset": 8256
+            },
+            {
+              "type": "0x8",
+              "offset": 9772
+            },
+            {
+              "type": "0x7",
+              "offset": 9804
+            },
+            {
+              "type": "0x6",
+              "offset": 9856
+            },
+            {
+              "type": "0x2",
+              "offset": 9884
+            }
+          ]
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false
+    },
+    {
+      "id": "graphics-env-001:suncream_label",
+      "source_asset": {
+        "container": "island.level",
+        "member": "island.txd",
+        "member_index": 0,
+        "member_offset": 6144,
+        "iso_offset": 294963200,
+        "size": 4509020,
+        "sha256": "b0ec924e436531b45d5b836bd5fec7764081a0a71fdf1001931049509438cd43",
+        "extension": ".txd"
+      },
+      "texture_name": "isl_suncream",
+      "texture_ordinal": 40,
+      "native_struct_offset": 3207636,
+      "native_struct_size": 11060,
+      "native_struct_sha256": "d8f755fa747a69227bfe6e8800686a3013c0083bd5a4611e1c1748291c3f00a0",
+      "source_png": "work/graphics_text_population_003/decoded/066_040_isl_suncream.png",
+      "source_png_sha256": "7c091367d86e9ada019a518d7130151ec369e89ec38cf03f08dae86addeef8f6",
+      "dimensions": [
+        64,
+        128
+      ],
+      "mip_levels": 7,
+      "source_text_transcription": "SUN CREAM",
+      "draft_text": "선크림",
+      "context": "Label on sunscreen prop. No new brand, ingredients or gameplay effect is implied.",
+      "material_refs": [],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false
+    },
+    {
+      "id": "graphics-env-001:suncream_factor",
+      "source_asset": {
+        "container": "island.level",
+        "member": "island.txd",
+        "member_index": 0,
+        "member_offset": 6144,
+        "iso_offset": 294963200,
+        "size": 4509020,
+        "sha256": "b0ec924e436531b45d5b836bd5fec7764081a0a71fdf1001931049509438cd43",
+        "extension": ".txd"
+      },
+      "texture_name": "isl_suncream",
+      "texture_ordinal": 40,
+      "native_struct_offset": 3207636,
+      "native_struct_size": 11060,
+      "native_struct_sha256": "d8f755fa747a69227bfe6e8800686a3013c0083bd5a4611e1c1748291c3f00a0",
+      "source_png": "work/graphics_text_population_003/decoded/066_040_isl_suncream.png",
+      "source_png_sha256": "7c091367d86e9ada019a518d7130151ec369e89ec38cf03f08dae86addeef8f6",
+      "dimensions": [
+        64,
+        128
+      ],
+      "mip_levels": 7,
+      "source_text_transcription": "FACTOR 15",
+      "draft_text": "차단지수 15",
+      "context": "Protection-factor label on same prop. Numeric15 unchanged. Do not turn it into a duration or invent units/PA rating.",
+      "material_refs": [],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false
+    }
+  ],
+  "limits": [
+    "Root personally viewed the four original-size decoded mip0 images before individual wording. Source pixels, not filenames, determine transcription.",
+    "Source bitmap lines are not INF controls. Proposed text has no adopted line breaks, font or geometry. Existing source line layout is not a Korean layout approval.",
+    "Only billboard and EXIT have the DFF material references in this package. The exact crate and sunscreen instance load/selection chains remain unresolved; standalone label meaning is unaffected but replacement eligibility is withheld.",
+    "Text/background masks, all mip variants, source roundtrip, protected decoded pixels, texture residency, runtime appearance and human presentation are not verified. No pixels were edited.",
+    "Character names are source-backed current working choices, still not human-approved. Artwork localization scope and voice remain open human decisions.",
+    "No changes to catalog016, save aliases, original resources, old candidates or canonical ledger."
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "draft_id": "character-training-names-draft-001",
+  "purpose": "provisional_display_names_and_paired_training_level_titles",
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "context_package": "workspace/text/reports/character_training_names_001/context.json",
+  "state": "in_progress_unapproved",
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "human_approval": "not_received",
+  "independent_review": "pending",
+  "candidate_decisions": [
+    {
+      "decision_id": "candidate.character_names.001",
+      "candidate": "마스터 쇼유 / 닌자 푸 하이야 / 찹 앤 스틱스 / 캔디 롤 / 루시 캐넌 / 몽키 / 샤오 팅",
+      "scope": "The fourteen full and short display-name entries in this draft only. Not internal enum tokens, not an automatic corpus replacement.",
+      "state": "unapproved_candidate"
+    },
+    {
+      "decision_id": "candidate.training_titles.001",
+      "candidate": "수련의 길: 기본 콤보 / 지독한 도발 / 신속한 일격 / 고급 콤보",
+      "scope": "Four paired display titles. Source three-segment order, two literal newline tokens and leading0.9 scale retained; one-line versions share the same proposed wording.",
+      "state": "unapproved_candidate"
+    }
+  ],
+  "deferred_entries": [
+    {
+      "id": "global_en:PLAYER_CAPTAIN",
+      "reason": "Captain Won Ton의 전체 음차와 음식 말장난 처리에 대한 발음·한국어 판본 근거가 아직 없다. 짧은 이름과 함께 보류한다."
+    },
+    {
+      "id": "global_en:IDS_PLAYER_CAPTAIN_SHORT",
+      "reason": "전체 이름과 짧은 이름을 한 쌍으로 정하기 위해 보류한다."
+    },
+    {
+      "id": "global_en:PLAYER_XUITAN",
+      "reason": "Xui Tan Sour의 Xui 발음을 문자열 철자만으로 확정하지 않는다. 한국어 표기 근거를 더 확인한다."
+    },
+    {
+      "id": "global_en:IDS_PLAYER_XUITAN_SHORT",
+      "reason": "Xui의 발음과 전체 이름 후보를 함께 결정해야 한다."
+    }
+  ],
+  "entries": [
+    {
+      "id": "global_en:PLAYER_LAM",
+      "draft_text": "마스터 쇼유",
+      "questions": [
+        "Sho-Yu의 간장 말장난을 뜻풀이로 대체하지 않고 이름으로 옮긴 후보. Master를 사부로 옮기는 대안과 한국어 판본 표기는 미확정이다."
+      ]
+    },
+    {
+      "id": "global_en:IDS_PLAYER_LAM_SHORT",
+      "draft_text": "쇼유"
+    },
+    {
+      "id": "global_en:PLAYER_NINJA",
+      "draft_text": "닌자 푸 하이야",
+      "questions": [
+        "전투 기합처럼 들리는 Fu Hiya를 발음형 이름으로 유지한 후보. 공식 한국어 표기나 음성 대조로 확정한 것은 아니다."
+      ]
+    },
+    {
+      "id": "global_en:IDS_PLAYER_NINJA_SHORT",
+      "draft_text": "닌자"
+    },
+    {
+      "id": "global_en:PLAYER_CHOP",
+      "draft_text": "찹 앤 스틱스",
+      "questions": [
+        "Chop & Styx는 두 인물의 이름이다. 짧은 이름 Chop와 구별하고 젓가락 말장난을 뜻풀이로 치환하지 않았다. 말장난 전달과 음차는 사람 검토 대상이다."
+      ]
+    },
+    {
+      "id": "global_en:IDS_PLAYER_CHOP_SHORT",
+      "draft_text": "찹"
+    },
+    {
+      "id": "global_en:PLAYER_SPANKY",
+      "draft_text": "캔디 롤",
+      "questions": [
+        "기존 동시대 한국어 보도에 나오는 후보 표기다. 내부 SPANKY나 영화 속 배역 Tammy로 바꾸지 않았다. 공식 승인 표기는 아니다."
+      ]
+    },
+    {
+      "id": "global_en:IDS_PLAYER_SPANKY_SHORT",
+      "draft_text": "캔디"
+    },
+    {
+      "id": "global_en:PLAYER_LUCY",
+      "draft_text": "루시 캐넌",
+      "questions": [
+        "Lucy는 기존 동시대 보도의 루시와 일치한다. Cannon은 캐넌으로 옮긴 후보이며 loose cannon 말장난의 한국어 전달은 별도 판단 사항이다."
+      ]
+    },
+    {
+      "id": "global_en:IDS_PLAYER_LUCY_SHORT",
+      "draft_text": "루시"
+    },
+    {
+      "id": "global_en:PLAYER_CHIKI",
+      "draft_text": "몽키",
+      "questions": [
+        "표시 이름 Monkey를 이름으로 음차한 후보. 원숭이라는 뜻풀이 또는 신화 인물 이름을 자동 채택하지 않았다."
+      ]
+    },
+    {
+      "id": "global_en:IDS_PLAYER_CHIKI_SHORT",
+      "draft_text": "몽키"
+    },
+    {
+      "id": "global_en:PLAYER_ANG_WU",
+      "draft_text": "샤오 팅",
+      "questions": [
+        "동시대 한국어 보도에 근거한 후보이며 공식 승인 표기는 아니다. 내부 ANG_WU와 영화 줄거리의 Wu Ting은 이 인물의 표시 이름으로 대체하지 않는다."
+      ]
+    },
+    {
+      "id": "global_en:IDS_PLAYER_ANG_WU_SHORT",
+      "draft_text": "팅"
+    },
+    {
+      "id": "global_en:IDS_NC_TRAIN_1_TITLE",
+      "draft_text": "<0.9>수련의 길:\\n기본\\n콤보",
+      "questions": [
+        "The Way of the를 수련의 길로 옮긴 뒤 콜론을 더해 한국어 제목의 앞부분으로 읽히게 했다. 원문 세 구간의 의미 순서를 유지한 미승인 제목 설계다."
+      ]
+    },
+    {
+      "id": "global_en:TIT_NC_TRAIN_1_TITLE",
+      "draft_text": "수련의 길: 기본 콤보"
+    },
+    {
+      "id": "global_en:IDS_NC_TRAIN_2_TITLE",
+      "draft_text": "<0.9>수련의 길:\\n지독한\\n도발",
+      "questions": [
+        "Terrible의 과장된 수식어를 지독한으로 옮겼다. 도발이 무섭다는 뜻인지 짓궂다는 뜻인지에 대한 어감 검토가 필요하며 새 게임 기능을 주장하지 않는다."
+      ]
+    },
+    {
+      "id": "global_en:TIT_NC_TRAIN_2_TITLE",
+      "draft_text": "수련의 길: 지독한 도발"
+    },
+    {
+      "id": "global_en:IDS_NC_TRAIN_3_TITLE",
+      "draft_text": "<0.9>수련의 길:\\n신속한\\n일격",
+      "questions": [
+        "Swift Strike라는 제목의 의미를 유지했다. 연결 설명은 빠른 반격을 배우는 내용이지만 제목을 특정 빠른 공격 버튼 이름으로 바꾸지 않았다."
+      ]
+    },
+    {
+      "id": "global_en:TIT_NC_TRAIN_3_TITLE",
+      "draft_text": "수련의 길: 신속한 일격"
+    },
+    {
+      "id": "global_en:IDS_NC_TRAIN_4_TITLE",
+      "draft_text": "<0.9>수련의 길:\\n고급\\n콤보",
+      "questions": [
+        "기존 고급 콤보 초안의 용어 후보와 맞춘 제목이다. 사람 승인과 실제 제목 레이아웃 확인은 아직 없다."
+      ]
+    },
+    {
+      "id": "global_en:TIT_NC_TRAIN_4_TITLE",
+      "draft_text": "수련의 길: 고급 콤보"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "authored_by": "parent_localization_worker",
+  "purpose": "New individual alternatives after source artwork established the fictional ship lettering GIGANTIC. These do not silently supersede frozen catalog or save-alias candidates.",
+  "inputs": [
+    {
+      "path": "workspace/text/source/global_en_strings.json",
+      "sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149"
+    },
+    {
+      "path": "workspace/text/reports/draft_worklist_016.json",
+      "sha256": "9fbf0c37ae425df25a5b087102d0d8a3b3b2eb216e28a68dd4d51c34da7d933c"
+    },
+    {
+      "path": "workspace/text/translation/save_alias_authored_001.json",
+      "sha256": "05ff0976b99d94ee467212cfde56cfc916596630e0a363cff50aee10df1e1b97"
+    },
+    {
+      "path": "work/graphics_text_population_003/decoded/100_076_tit_titanic_side.png",
+      "sha256": "94a948d17e3e1747b40a8b11d5c59281fecdc0736fde90de368711721f10f832"
+    },
+    {
+      "path": "work/graphics_text_population_003/REPORT.md",
+      "sha256": "0a8527fdff27b675f357c10bc319fbef9d4f3b133cac8320249afb53891f0dc6"
+    }
+  ],
+  "human_approval": false,
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "entries": [
+    {
+      "id": "global_en:IDS_TITANIC_MAIN_TITLE",
+      "source_record": {
+        "id": "global_en:IDS_TITANIC_MAIN_TITLE",
+        "key": "IDS_TITANIC_MAIN_TITLE",
+        "line_offset": 11938,
+        "line_size": 86,
+        "raw_line_hex": "4900440053005f0054004900540041004e00490043005f004d00410049004e005f005400490054004c00450020003d002000220047006900670061006e00740069006300200043007200610063006b0022000d000a00",
+        "raw_value": "Gigantic Crack",
+        "prefix": "IDS_TITANIC_MAIN_TITLE = \"",
+        "suffix": "\"\r\n"
+      },
+      "source_raw_line_sha256": "356037f6f22421d111dc618f7e35a519db80f8087d672e5ead65e2e6e84164bc",
+      "previous_working_text": "타이타닉",
+      "draft_text": "자이갠틱: 대균열",
+      "context": "Stage-selection title. Retain a fictional ship-name echo and the crack meaning, instead of replacing source with the actual film title alone.",
+      "stage": null,
+      "mode": null,
+      "state": "alternative_individually_authored_unreviewed",
+      "supersession_applied": false,
+      "human_approval": false,
+      "selected_for_build": false
+    },
+    {
+      "id": "global_en:TIT_TITANIC_MAIN_TITLE",
+      "source_record": {
+        "id": "global_en:TIT_TITANIC_MAIN_TITLE",
+        "key": "TIT_TITANIC_MAIN_TITLE",
+        "line_offset": 14908,
+        "line_size": 86,
+        "raw_line_hex": "5400490054005f0054004900540041004e00490043005f004d00410049004e005f005400490054004c00450020003d002000220047006900670061006e00740069006300200043007200610063006b0022000d000a00",
+        "raw_value": "Gigantic Crack",
+        "prefix": "TIT_TITANIC_MAIN_TITLE = \"",
+        "suffix": "\"\r\n"
+      },
+      "source_raw_line_sha256": "b9042d6b4a4019f166c66e227bff07b4e11b329a560172f73f8ff60059c5f1e6",
+      "previous_working_text": "타이타닉",
+      "draft_text": "자이갠틱: 대균열",
+      "context": "Same source movie name in a separate title consumer. Read and authored separately; keep both identities.",
+      "stage": null,
+      "mode": null,
+      "state": "alternative_individually_authored_unreviewed",
+      "supersession_applied": false,
+      "human_approval": false,
+      "selected_for_build": false
+    },
+    {
+      "id": "global_en:IDS_TITANIC_MF_SAVE",
+      "source_record": {
+        "id": "global_en:IDS_TITANIC_MF_SAVE",
+        "key": "IDS_TITANIC_MF_SAVE",
+        "line_offset": 23620,
+        "line_size": 92,
+        "raw_line_hex": "4900440053005f0054004900540041004e00490043005f004d0046005f00530041005600450020003d002000220047006900670061006e00740069006300200043007200610063006b002000530068006f006f00740022000d000a00",
+        "raw_value": "Gigantic Crack Shoot",
+        "prefix": "IDS_TITANIC_MF_SAVE = \"",
+        "suffix": "\"\r\n"
+      },
+      "source_raw_line_sha256": "daa6177727c8c2fd82b8db75b2d730f9c09b9674fefcdfe9c7e3c56acf01754d",
+      "previous_working_text": "타이타닉 촬영",
+      "draft_text": "자이갠틱 대균열 촬영",
+      "context": "Separate optional saved-film suffix candidate for stage3/mode0. Omit title-separator colon in this display-name proposal; original storage identity must remain untouched.",
+      "stage": 3,
+      "mode": 0,
+      "state": "alternative_individually_authored_unreviewed",
+      "supersession_applied": false,
+      "human_approval": false,
+      "selected_for_build": false
+    }
+  ],
+  "evidence_and_tradeoffs": [
+    "Root personally viewed original-derived tit_titanic_side and read the full main-stage descriptions/instructions: sinking ocean liner, sliding cargo, water, final lifeboat, and the source title Gigantic Crack.",
+    "Artwork clearly says GIGANTIC, while TITANIC is an internal filename/key family. A filename is not authority to replace the visible fictional name with the film title Titanic.",
+    "Existing 타이타닉 is an unapproved adaptation that retains the familiar film reference but drops Crack and the distinct source ship wording. New evidence makes that specific semantic loss explicit. Frozen reports/resources remain historical artifacts, not endorsement of the loss.",
+    "자이갠틱 is a proposed Korean sound rendering of Gigantic, not verified official Korean nomenclature. 대균열 retains the great-crack/splitting meaning as a film-title phrase. Colon is an authored title-style separator, not a raw-source control.",
+    "This option makes the original English Titanic rhyme less obvious to Korean readers. Whether to favor literal meaning, a recognizably funny Korean film parody or preserving English ship lettering remains human product judgment. Neither older adaptation nor this new proposal has human approval.",
+    "Do not treat either Korean suffix as shipped history. Any later selection needs the entire original42-name compatibility contract, final alias-table tests, font coverage, consumer capacity and real loader/save validation.",
+    "Ship artwork exact consumer is still unresolved. No pixel edits, masks, layout or runtime claim. The ship-lettering proposal is kept separate from the three INF records."
+  ],
+  "ship_artwork_proposal": {
+    "source_asset": {
+      "container": "titanic.level",
+      "member": "titanic.txd",
+      "member_index": 0,
+      "member_offset": 10240,
+      "iso_offset": 428351488,
+      "size": 4324466,
+      "sha256": "2e06160caef3bbd90f84318831f75f50a81d05c189ac077255f31cdc613d8cdd",
+      "extension": ".txd"
+    },
+    "texture_name": "tit_titanic_side",
+    "native_struct_sha256": "cb2f23568ff3aeffa49ebf6264ff576f48834bb128d9788287438545902952f0",
+    "source_png": "work/graphics_text_population_003/decoded/100_076_tit_titanic_side.png",
+    "source_png_sha256": "94a948d17e3e1747b40a8b11d5c59281fecdc0736fde90de368711721f10f832",
+    "source_text_transcription": "GIGANTIC",
+    "draft_text": "자이갠틱",
+    "state": "unreviewed_name_proposal",
+    "human_approval": false,
+    "selected_for_build": false
+  }
+}

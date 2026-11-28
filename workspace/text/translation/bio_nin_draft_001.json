@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "draft_id": "bio-nin-draft-001",
+  "purpose": "complete_profile_prose_proposals_with_original_physical_row_links_not_reinsertion_input",
+  "source_baseline": "workspace/text/source/frontend_en_longtext_001.json",
+  "source_baseline_sha256": "d69e1fe98619208069358ccc2ac28f4526df8332c21780d7bade09e70d77478f",
+  "source_asset": "specialcasttextnin.inf",
+  "source_asset_sha256": "5f9ccd34ef85f6c59b25577c08dba3e98eb2a0a3d7de69f5df63b041613d1716",
+  "source_context": "work/analysis/character_bio_context_002.json",
+  "source_context_sha256": "645c035605f17126ba6ae0b4b4fffae8f1638724db33b84b94c353d6d267f06f",
+  "name_draft": "workspace/text/translation/character_names_draft_002.json",
+  "name_draft_sha256": "086a0d2027358fb0ff2b1b69e1fdb5f47db2e73059d01a4375574352f0489764",
+  "authored_input": "workspace/text/translation/bio_lam_nin_cho_authored_001.json",
+  "authored_input_sha256": "1b6d061ca31c3c710833ea3e81299a41513452893e398ed8c9793a5d1c56da9a",
+  "entries": [
+    {
+      "context_unit_id": "nin_bio_context_002/display_name",
+      "wording_id": "bio-nin-draft-001:display_name",
+      "original_row_ids": [
+        "front_end_en/specialcasttextnin.inf@000000d2"
+      ],
+      "source_raw_sha256": "ea971932964967422a1845d35db2dc60c740b09eda07e3d7b70de582d7b681a9",
+      "draft_prose": "닌자 푸 히야",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "nin_bio_context_002/age_label",
+      "wording_id": "bio-nin-draft-001:age_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextnin.inf@000000fc"
+      ],
+      "source_raw_sha256": "53a1fe8c4fcc694ef788cb65cb979da2ddb1126e3cb2307d8c36a87a79c0fbf1",
+      "draft_prose": "나이:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "nin_bio_context_002/age_value",
+      "wording_id": "bio-nin-draft-001:age_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextnin.inf@00000110"
+      ],
+      "source_raw_sha256": "7082fe712a0d41a77caa4fe7aad1be7d402d40ea86fff432167c16dfb5dd653a",
+      "draft_prose": "25세.",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "nin_bio_context_002/born_label",
+      "wording_id": "bio-nin-draft-001:born_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextnin.inf@00000126"
+      ],
+      "source_raw_sha256": "0b7d7eeee74580766311d9a3f826037085d958da34394d03899d678a0414147f",
+      "draft_prose": "출생:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "nin_bio_context_002/born_value",
+      "wording_id": "bio-nin-draft-001:born_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextnin.inf@0000013c"
+      ],
+      "source_raw_sha256": "487426584325c1709b55c78b17ff8e3afb88d9dc51d6095278a5f0c1b1bbd69f",
+      "draft_prose": "뱀띠.",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "nin_bio_context_002/sign_label",
+      "wording_id": "bio-nin-draft-001:sign_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextnin.inf@00000170"
+      ],
+      "source_raw_sha256": "ca553a3d63a780fdd9526596cc50c2591574c06a0ab4fa8254e7304b3df1c874",
+      "draft_prose": "별자리:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "nin_bio_context_002/sign_value",
+      "wording_id": "bio-nin-draft-001:sign_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextnin.inf@00000186"
+      ],
+      "source_raw_sha256": "2618f330f20a660b00c212b59a33247f764753d4b00981b02f32266f00010f80",
+      "draft_prose": "양자리.",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "nin_bio_context_002/hobbies_label",
+      "wording_id": "bio-nin-draft-001:hobbies_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextnin.inf@000001a2"
+      ],
+      "source_raw_sha256": "315a0388506eeeb5d4993f7042e8f63db4dc39aeba382d384dfead28019a4b5d",
+      "draft_prose": "취미:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "nin_bio_context_002/hobbies_value",
+      "wording_id": "bio-nin-draft-001:hobbies_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextnin.inf@000001be",
+        "front_end_en/specialcasttextnin.inf@0000020e"
+      ],
+      "source_raw_sha256": "de52d62f239813a453ca611d83e2191d36884749d9bfa0479d155f9bc59743ea",
+      "draft_prose": "닌자에 관한 모든 것, 거울 앞에서 기술 연습하기.",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "nin_bio_context_002/possession_label",
+      "wording_id": "bio-nin-draft-001:possession_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextnin.inf@0000022a"
+      ],
+      "source_raw_sha256": "e801f7707dad968953b3ab60d543bea14168978a0fb4aa18dd3ff1cc17c6e746",
+      "draft_prose": "세상에서 가장 소중한 소유물:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "nin_bio_context_002/possession_value",
+      "wording_id": "bio-nin-draft-001:possession_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextnin.inf@00000278",
+        "front_end_en/specialcasttextnin.inf@000002be"
+      ],
+      "source_raw_sha256": "21958dd5eca49a9b9e62862b9874df40c28ca0be946e8e9f0475ac0f4f28145d",
+      "draft_prose": "쿵푸 영화 수집품, 사인이 담긴 이소룡 포스터.",
+      "questions": [
+        "Bruce Lee는 이소룡으로 옮겼다. 사인이 담긴 포스터라고만 했으며 별도의 인증이나 전달 경위는 추가하지 않았다."
+      ],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "nin_bio_context_002/film_history_label",
+      "wording_id": "bio-nin-draft-001:film_history_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextnin.inf@000002fc"
+      ],
+      "source_raw_sha256": "644d075b0461fe843d57515ead7a4cb6ffe95956dc81cda7474b9480c9c451e2",
+      "draft_prose": "영화 경력:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "nin_bio_context_002/film_history_value",
+      "wording_id": "bio-nin-draft-001:film_history_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextnin.inf@00000322",
+        "front_end_en/specialcasttextnin.inf@0000036c",
+        "front_end_en/specialcasttextnin.inf@000003a0",
+        "front_end_en/specialcasttextnin.inf@000003e4",
+        "front_end_en/specialcasttextnin.inf@0000042a",
+        "front_end_en/specialcasttextnin.inf@0000046a",
+        "front_end_en/specialcasttextnin.inf@000004ac",
+        "front_end_en/specialcasttextnin.inf@000004ea",
+        "front_end_en/specialcasttextnin.inf@00000534",
+        "front_end_en/specialcasttextnin.inf@00000574",
+        "front_end_en/specialcasttextnin.inf@000005b2",
+        "front_end_en/specialcasttextnin.inf@000005f8",
+        "front_end_en/specialcasttextnin.inf@00000630",
+        "front_end_en/specialcasttextnin.inf@00000672",
+        "front_end_en/specialcasttextnin.inf@000006b6",
+        "front_end_en/specialcasttextnin.inf@000006fc",
+        "front_end_en/specialcasttextnin.inf@0000073e"
+      ],
+      "source_raw_sha256": "e5b081c69818594758b2379932cb9adf2676805f39de4ec76c2f18526be523d3",
+      "draft_prose": "닌자 푸 히야는 데뷔작 \"닌자도 운다\"를 시작으로 서양 세계에서 닌자라는 존재를 새롭게 정의해 왔다. \"수녀와 닌자\"에서는 반항적인 수녀가 자선단체에 기부하려고 살타마의 위대한 홀을 훔치려 한다. 닌자는 그녀의 쪼잔한 짓을 막으러 나선다. \"닌자 주문하신 분?\"에서는 탈세범, 무단횡단자, 매트리스 꼬리표를 뜯는 일당과 맞선다. 가슴 따뜻한 연말 영화 \"닌자 가족이 되다\"에서는 결혼으로 닌자 집안의 일원이 되어, 일과 가정을 모두 챙길 수 있음을 보여 준다.",
+      "questions": [
+        "수녀의 절도 목적은 자선이며 닌자는 이를 막는다. 쪼잔한 짓이라는 평가와 선행 목적의 모순은 원문의 풍자라서 지우지 않았다.",
+        "원문 지명은 Saltama다. 사이타마로 고치지 않고 살타마라는 미승인 음역을 썼다. Great Sceptre는 위대한 홀이라는 후보이다.",
+        "매트리스 꼬리표를 뜯는 행위 자체가 농담이다. 절도나 매트리스 파손으로 바꾸지 않았고 실제 법률 설명도 추가하지 않았다.",
+        "Ninja-in-Law는 닌자 가족이 되다라는 의역 후보다. 배우자의 성별이나 사위·며느리 관계를 추가하지 않았지만 제목의 in-law 언어유희는 약해진다.",
+        "Holiday film을 연말 영화로 옮긴 것은 영어권 장르 관용에 따른 후보이며 특정 휴일은 원문에 없다. 반항적인 수녀의 어조와 네 영화 제목도 미승인이다."
+      ],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    }
+  ],
+  "logical_units": 13,
+  "source_physical_rows": 47,
+  "physical_rows_selected_for_product_build": 0,
+  "source_reflow_performed": false,
+  "source_controls_preserved_in_context": true,
+  "prose_contains_runtime_controls": false,
+  "consumer_followup": "work/analysis/character_bio_consumer_001.json",
+  "independent_review": "pending",
+  "human_approval": false,
+  "distribution_eligible": false,
+  "runtime_verified": false,
+  "selected_for_build": false,
+  "known_gates": [
+    "Original bytes, source row IDs, control declarations, blank rows and CRLF remain untouched.",
+    "Logical prose is not a runtime row or insertion input; explicit renderer-aware layout is separate.",
+    "Names of roles and fictional films, wordplay, cultural adaptation and narrator register are unapproved.",
+    "No canonical translation, INF, JAM, font or ISO is changed."
+  ]
+}

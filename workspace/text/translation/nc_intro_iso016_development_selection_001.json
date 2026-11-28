@@ -1,0 +1,65 @@
+{
+  "schema": "kungfu_next_video_scoped_approval_v1",
+  "created_utc": "2026-11-08T11:55:25.013893+00:00",
+  "approved_wording_timing_sha256": "38be9723f39eb6fcb74c142a1847ae22d782e815c27939897546feeb895f72b0",
+  "scope": "replace video/nc_intro_en.wmv only; preserve all 1014 strings/fonts/HUD/assets/code",
+  "payload": {
+    "path": "work/nc_intro_microsoft_tail_dummy_002/nc_intro_microsoft_wmv8_tail7.wmv",
+    "sha256": "68dc6e83cf45b153542a999aaac4f7f2f5d10f81884364a4929adb5ef471d36d",
+    "bytes": 4261025
+  },
+  "authorization_evidence": {
+    "ongoing_user_task": "자 한글화 스킬 절차에 따라서 계속 진행하자. 추가로 쿵푸 카오스 타이틀도 한글로 만들어볼꺼야",
+    "wording_approval_quote": "이걸로 확정할께",
+    "wording_approval_message_id": "Sentinel_798d7d0bfb6c8191a38a1c364b12e83f",
+    "reported_failure_quote": "동영상 재생 중인데 깨지네",
+    "implementation_decision": "Select the independently checked native-encoder tail7 payload for one isolated development ISO016 comparison, preserving existing approved wording/timing and original audio. This is a reversible local implementation step for the ongoing localization and reported playback fault, not a claim of new human approval of native quality or a repaired game."
+  },
+  "allow_build": true,
+  "development_only": true,
+  "release_candidate": false,
+  "native_runtime": "NOT_RUN",
+  "human_native_quality_approved": false,
+  "native_corruption_fix_proven": false,
+  "independent_evidence": {
+    "work/nc_intro_microsoft_independent_verify_001/artifact_manifest.json": "0c70b8220b06ae86806ce37e726a17353c0dc39679091aa5f456fdd6b0e13845",
+    "work/nc_intro_microsoft_independent_verify_001/REPORT.md": "c5ba258bb5bba6656f3fece49090e0170066550d3717328b80677d26dc628666",
+    "work/nc_intro_microsoft_independent_verify_001/TAIL_ADDENDUM.md": "6a75c766215f250676a4b80e37402251b97a70780531b1b1342a4f8464852de5",
+    "work/nc_intro_microsoft_tail_dummy_002/REPORT.md": "46737d6455981b41080f6a247e9aeb6196b9f18ba5deae8e99c89eae690d115b",
+    "work/nc_intro_microsoft_wmv_candidate_001/REPORT.md": "ef99e105c9480e44d12c0a69ca9aa98368d6864eb1d64cd8587eb053d1b5ff1b",
+    "docs/iso015_video_corruption_001.json": "02a136679837df227c91fd75865ab5c275911a65989a6044bfc25f9fb56d70f0",
+    "docs/build_retention_001.json": "ffb01b38e9b512493de338b1af7100af4cc6fd3a2a744952f25108b09f292fd9"
+  },
+  "sample_representation": {
+    "video_packets": 562,
+    "decoded_real_pictures": 555,
+    "terminal_all_skip_packets": 7,
+    "terminal_input_positions": [
+      686,
+      687,
+      688,
+      689,
+      690,
+      691,
+      692
+    ],
+    "middle_omitted_duplicate_positions": 131,
+    "approved_presentation_grid_positions": 693,
+    "real_packets_and_source_audio_unchanged": true,
+    "no_following_prediction_picture_after_terminal_dummy": true,
+    "middle_dummy_insertion_rejected_due_native_rounding_state_uncertainty": true
+  },
+  "required_runtime_checks": [
+    "Same intro entry and formerly corrupt card3a/background",
+    "All9card onset/clearance, especially middle holds and3a/3b",
+    "Last spoken line fully audible; blanktail and automatic character selection",
+    "Skip and ordinaryreentry with no stale caption/audio",
+    "ConfirmexactISO016configuration, preserveactiveHDDandoriginalbackups"
+  ],
+  "not_authorized": [
+    "UI,xemu or config actions without applicable fresh permission",
+    "HDD/EEPROM/saves access or changes",
+    "Deleting015or recreatingretiredISOs",
+    "Release/distribution or changedKoreanwording/timing"
+  ]
+}

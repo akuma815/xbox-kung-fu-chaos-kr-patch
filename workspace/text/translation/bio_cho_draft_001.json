@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "draft_id": "bio-cho-draft-001",
+  "purpose": "complete_profile_prose_proposals_with_original_physical_row_links_not_reinsertion_input",
+  "source_baseline": "workspace/text/source/frontend_en_longtext_001.json",
+  "source_baseline_sha256": "d69e1fe98619208069358ccc2ac28f4526df8332c21780d7bade09e70d77478f",
+  "source_asset": "specialcasttextcho.inf",
+  "source_asset_sha256": "cc80b13fb60bd90b14e86b7eb2e008a2e7cb41853dbb32411937b1e6667767e4",
+  "source_context": "work/analysis/character_bio_context_002.json",
+  "source_context_sha256": "645c035605f17126ba6ae0b4b4fffae8f1638724db33b84b94c353d6d267f06f",
+  "name_draft": "workspace/text/translation/character_names_draft_002.json",
+  "name_draft_sha256": "086a0d2027358fb0ff2b1b69e1fdb5f47db2e73059d01a4375574352f0489764",
+  "authored_input": "workspace/text/translation/bio_lam_nin_cho_authored_001.json",
+  "authored_input_sha256": "1b6d061ca31c3c710833ea3e81299a41513452893e398ed8c9793a5d1c56da9a",
+  "entries": [
+    {
+      "context_unit_id": "cho_bio_context_002/display_name",
+      "wording_id": "bio-cho-draft-001:display_name",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcho.inf@000000d2"
+      ],
+      "source_raw_sha256": "f7c3d1e720cfa4ed75d1f2a95b5930ba6693e690ae1d3903fcb1490a8bee3670",
+      "draft_prose": "촙 & 스틱스",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "cho_bio_context_002/age_label",
+      "wording_id": "bio-cho-draft-001:age_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcho.inf@000000f8"
+      ],
+      "source_raw_sha256": "53a1fe8c4fcc694ef788cb65cb979da2ddb1126e3cb2307d8c36a87a79c0fbf1",
+      "draft_prose": "나이:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "cho_bio_context_002/age_value",
+      "wording_id": "bio-cho-draft-001:age_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcho.inf@0000010c"
+      ],
+      "source_raw_sha256": "fde368881ff4b10349ba0f77ef3021f73737a3943aafe23da6fee87a468daed4",
+      "draft_prose": "50세와 2세.",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "cho_bio_context_002/born_label",
+      "wording_id": "bio-cho-draft-001:born_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcho.inf@0000012e"
+      ],
+      "source_raw_sha256": "0b7d7eeee74580766311d9a3f826037085d958da34394d03899d678a0414147f",
+      "draft_prose": "출생:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "cho_bio_context_002/born_value",
+      "wording_id": "bio-cho-draft-001:born_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcho.inf@00000144"
+      ],
+      "source_raw_sha256": "98e5f618ed6cb8deb8b942a888d083d8f947c0f5f8ef62b7203f03d8500991b5",
+      "draft_prose": "둘 다 토끼띠.",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "cho_bio_context_002/sign_label",
+      "wording_id": "bio-cho-draft-001:sign_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcho.inf@00000188"
+      ],
+      "source_raw_sha256": "ca553a3d63a780fdd9526596cc50c2591574c06a0ab4fa8254e7304b3df1c874",
+      "draft_prose": "별자리:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "cho_bio_context_002/sign_value",
+      "wording_id": "bio-cho-draft-001:sign_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcho.inf@0000019e"
+      ],
+      "source_raw_sha256": "03e9ea15b90013caebb524262dd9ce286dafc3470faaafb6cbb7fc7f36406886",
+      "draft_prose": "둘 다 염소자리.",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "cho_bio_context_002/hobbies_label",
+      "wording_id": "bio-cho-draft-001:hobbies_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcho.inf@000001d0"
+      ],
+      "source_raw_sha256": "315a0388506eeeb5d4993f7042e8f63db4dc39aeba382d384dfead28019a4b5d",
+      "draft_prose": "취미:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "cho_bio_context_002/hobbies_value",
+      "wording_id": "bio-cho-draft-001:hobbies_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcho.inf@000001ec",
+        "front_end_en/specialcasttextcho.inf@00000232"
+      ],
+      "source_raw_sha256": "122f6168d05a8358ff829bf5570d3d4f962b2ecf79d7f0c0d075dcc0c72cf3ac",
+      "draft_prose": "고대의 무혈 사지 절단술 연마.",
+      "questions": [
+        "Bloodless Limb Removal의 피 없는 사지 절단이라는 이름을 살렸다. 실재 의료 기술이나 그 안전성을 주장하는 문구가 아니다."
+      ],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "cho_bio_context_002/possession_label",
+      "wording_id": "bio-cho-draft-001:possession_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcho.inf@00000268"
+      ],
+      "source_raw_sha256": "e801f7707dad968953b3ab60d543bea14168978a0fb4aa18dd3ff1cc17c6e746",
+      "draft_prose": "세상에서 가장 소중한 소유물:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "cho_bio_context_002/possession_value",
+      "wording_id": "bio-cho-draft-001:possession_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcho.inf@000002b6"
+      ],
+      "source_raw_sha256": "67d7c446957edea207d735a7c41420f90f212d96d71d0fce2c4371721b50b029",
+      "draft_prose": "아들, 아빠.",
+      "questions": [
+        "원문의 His son, his dad는 아버지 촙과 아들 스틱스가 서로를 꼽는 답이다. 두 소유물이 모두 촙의 것이라고 읽히지 않는지 화면 문맥에서 검토한다."
+      ],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "cho_bio_context_002/film_history_label",
+      "wording_id": "bio-cho-draft-001:film_history_label",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcho.inf@000002e8"
+      ],
+      "source_raw_sha256": "644d075b0461fe843d57515ead7a4cb6ffe95956dc81cda7474b9480c9c451e2",
+      "draft_prose": "영화 경력:",
+      "questions": [],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    },
+    {
+      "context_unit_id": "cho_bio_context_002/film_history_value",
+      "wording_id": "bio-cho-draft-001:film_history_value",
+      "original_row_ids": [
+        "front_end_en/specialcasttextcho.inf@0000030e",
+        "front_end_en/specialcasttextcho.inf@00000352",
+        "front_end_en/specialcasttextcho.inf@00000388",
+        "front_end_en/specialcasttextcho.inf@000003c8",
+        "front_end_en/specialcasttextcho.inf@00000404",
+        "front_end_en/specialcasttextcho.inf@00000442",
+        "front_end_en/specialcasttextcho.inf@00000482",
+        "front_end_en/specialcasttextcho.inf@000004c8",
+        "front_end_en/specialcasttextcho.inf@0000050c",
+        "front_end_en/specialcasttextcho.inf@00000552",
+        "front_end_en/specialcasttextcho.inf@00000596",
+        "front_end_en/specialcasttextcho.inf@000005d4",
+        "front_end_en/specialcasttextcho.inf@00000618",
+        "front_end_en/specialcasttextcho.inf@0000065a",
+        "front_end_en/specialcasttextcho.inf@00000696"
+      ],
+      "source_raw_sha256": "0f6431c5b769b9031fba61ecf0e8e33b6483f45895238f7e86f4421f4da5728f",
+      "draft_prose": "사무라이 영화의 베테랑 촙은 \"너희들의 장례식\", \"죽음으로 죽다\", \"피 흘리는 상처가 행복을 부른다\", \"분노의 존경\" 등 전설적인 일본 영화에서 주연을 맡았다. 특히 \"분노의 존경\"에서는 마음에 들지 않는 감독들의 작품을 토막 내는 영화 평론가 역으로 평단의 찬사를 받았다. 다른 많은 배우처럼 촙도 생활비를 벌기 위해 광고 일을 했다. 슈거 하이 에너지 음료(\"마셔라!\")와 요카이 국수 한 그릇(\"후루룩 들이켜라!\") 광고 등이 그 예다.",
+      "questions": [
+        "작품을 토막 낸다는 표현은 비평과 절단의 이중성을 남긴 후보다. 목적어는 감독들의 작품이며 감독을 살해했다는 사건을 추가하지 않았다.",
+        "경력의 주어는 촙이다. 스틱스에게 같은 출연 경력을 부여하지 않았으며 네 작품의 주연과 분노의 존경에 대한 찬사를 구별했다.",
+        "Sugar High Energy Drink와 Yokai Bowl of Noodles의 미승인 명칭이다. 두 광고 문구의 마시기와 후루룩 먹기 차이는 보존했다.",
+        "pay the bills를 생활비 마련으로 옮겼다. 파산이나 빚을 단정하지 않았다. 네 영화 제목의 의도적 B급 문체와 상품명 어감은 사람 검토가 필요하다."
+      ],
+      "target_physical_rows": null,
+      "layout_state": "NOT_AUTHORED_OR_APPROVED"
+    }
+  ],
+  "logical_units": 13,
+  "source_physical_rows": 44,
+  "physical_rows_selected_for_product_build": 0,
+  "source_reflow_performed": false,
+  "source_controls_preserved_in_context": true,
+  "prose_contains_runtime_controls": false,
+  "consumer_followup": "work/analysis/character_bio_consumer_001.json",
+  "independent_review": "pending",
+  "human_approval": false,
+  "distribution_eligible": false,
+  "runtime_verified": false,
+  "selected_for_build": false,
+  "known_gates": [
+    "Original bytes, source row IDs, control declarations, blank rows and CRLF remain untouched.",
+    "Logical prose is not a runtime row or insertion input; explicit renderer-aware layout is separate.",
+    "Names of roles and fictional films, wordplay, cultural adaptation and narrator register are unapproved.",
+    "No canonical translation, INF, JAM, font or ISO is changed."
+  ]
+}

@@ -1,0 +1,2070 @@
+{
+ "schema_version": 1,
+ "draft_id": "director-speech-draft-002",
+ "created": "2026-11-11",
+ "scope": "Director (Shao Ting) voice lines auto-confirmed because both ASR models agree (406 lines, excluding intro 66 in draft 001)",
+ "english_source": {
+  "path": "work/director_speech_listen_review_001/data.js (baseline, auto=identical)",
+  "sha256": "bd856dfe2b8453071da63340dd916968187762b39b51aa9ecbace8d23bec696b",
+  "rule": "not anm & agreement==1 & no flags & no 8+ repeats; non-caps else medium.en"
+ },
+ "state": "draft_for_runtime_check",
+ "human_approval": "not_received",
+ "voice": "director-intro-speech-draft-001과 동일: 자기 과시가 강한 코믹 영화감독의 자연스러운 반말, 어눌한 한국어 흉내 없음.",
+ "terminology": {
+  "Captain (Won Ton)": "캡틴(원톤)",
+  "Monkey": "손오공(캐릭터), 동물 농담은 원숭이",
+  "Chop": "촙",
+  "Candi": "캔디",
+  "Lucy": "루시",
+  "Master Sho-Yu": "마스터 쇼-유",
+  "Xui / Sweet and Sour": "쉬탄 / 새콤달콤 쉬탄",
+  "Ninja for hire": "청부 닌자",
+  "teams": "진홍/비취/코발트/황금 팀",
+  "Lights/Camera/Action/Cut": "라이트/카메라/액션/컷"
+ },
+ "review_points": {
+  "ang_outro_4star_advcs_01": "사용자 해석(ADDENDUM_USER_INTERPRETATION_005)의 보수적 후보 그대로 사용.",
+  "ang_outro_4star_01": "global_4star_translation_draft_001의 조건부 초안과 같은 문구.",
+  "ang_outro_critic_fail_candi_02": "undying affliction(affection 말실수) → 영원한 애증.",
+  "ang_cha_statst_tm3": "team/Tim 말장난은 영어 병기로 살림.",
+  "ang_hud_welldone_04": "good like two shoes(goody two-shoes 말실수) 직역.",
+  "ang_bat_statsc_spa_01": "bereave/rot = believe/lot 억양. 의미로 옮김.",
+  "ang_rep_ttg_29": "kick/who(누굴요) 말장난을 의역.",
+  "ang_outro_nolives_32": "Alan Smithee(감독 익명 관용 이름) 음역.",
+  "ang_ui_statsc_chi_05": "Shock the Monkey(노래 제목)는 의미로 옮김.",
+  "ang_ass_tit_10": "break the ice 중의를 \"얼음을 깨서 분위기를 깨\"로."
+ },
+ "lines": [
+  {
+   "id": "ang_ass_adv_01",
+   "en": "You better follow the light, or the fog will swallow you whole!",
+   "ko": "빛을 따라가는 게 좋을 거야. 안 그러면 안개가 널 통째로 삼킨다!"
+  },
+  {
+   "id": "ang_ass_adv_13",
+   "en": "Jump on Switch to do the trap, but don't get poked, okay?",
+   "ko": "스위치를 밟아서 함정을 작동시켜. 하지만 찔리지는 마, 알았지?"
+  },
+  {
+   "id": "ang_ass_adv_15",
+   "en": "Creepy fog look good, huh? Good special effect, huh?",
+   "ko": "으스스한 안개 멋지지? 특수효과 좋지?"
+  },
+  {
+   "id": "ang_ass_adv_18",
+   "en": "Watch out, stupid! Watch out for spiking ledges! You're gonna go smack!",
+   "ko": "조심해, 멍청아! 가시 튀어나오는 턱 조심해! 퍽 하고 부딪힌다!"
+  },
+  {
+   "id": "ang_ass_adv_18x",
+   "en": "What? You stupid or something? Throw poisonous pots at each other to make each other go dizzy! Duh!",
+   "ko": "뭐야? 너 바보야? 독 항아리를 서로 던져서 어지럽게 만들라고! 어휴!"
+  },
+  {
+   "id": "ang_ass_adv_20",
+   "en": "Crazy Chinese Vampire will throw you like Limp Chicken!",
+   "ko": "미친 강시가 널 축 늘어진 닭처럼 내던질 거야!"
+  },
+  {
+   "id": "ang_ass_adv_state_02",
+   "en": "Now that's some bad gas, huh?",
+   "ko": "와, 이거 지독한 방귀인데?"
+  },
+  {
+   "id": "ang_ass_din_10",
+   "en": "Get on Raft! Raft is your friend!",
+   "ko": "뗏목에 타! 뗏목은 네 친구야!"
+  },
+  {
+   "id": "ang_ass_din_14",
+   "en": "FALLING ROCKS ABOVE YOU, HEADS UP OR HEADS OFF!",
+   "ko": "머리 위에 낙석! 머리 조심 안 하면 머리 날아간다!"
+  },
+  {
+   "id": "ang_ass_din_16",
+   "en": "Jump on froggy head! JUMP ON FROGGY HEAD!",
+   "ko": "개구리 머리를 밟아! 개구리 머리를 밟으라고!"
+  },
+  {
+   "id": "ang_ass_din_state_02",
+   "en": "Just a surface wound and some broken torsos! You'll be fine!",
+   "ko": "살짝 긁히고 몸통 좀 부러진 거야! 괜찮을 거야!"
+  },
+  {
+   "id": "ang_ass_for_02",
+   "en": "Listen now! After flying ninja smashes door, run to right side of falling bridge! On that platform, silly!",
+   "ko": "잘 들어! 날아다니는 닌자가 문을 부수면 무너지는 다리 오른쪽으로 달려! 저 발판 위로, 이 바보야!"
+  },
+  {
+   "id": "ang_ass_for_05",
+   "en": "Throw something at door to smash it open!",
+   "ko": "문에 뭘 던져서 부숴 열어!"
+  },
+  {
+   "id": "ang_ass_for_10",
+   "en": "My ninja cannon go bang bang like crazy! Watch out for flying ninjas!",
+   "ko": "내 닌자 대포가 미친 듯이 펑펑 쏜다! 날아오는 닌자 조심해!"
+  },
+  {
+   "id": "ang_ass_for_16",
+   "en": "Smash, open the door! Don't make me backstab you later!",
+   "ko": "문을 부숴서 열어! 나중에 내가 뒤통수치게 만들지 마!"
+  },
+  {
+   "id": "ang_ass_for_16x",
+   "en": "You fall on head as baby or something? Keep trying, dim witness!",
+   "ko": "어릴 때 머리라도 찧었어? 계속 해 봐, 이 멍청아!"
+  },
+  {
+   "id": "ang_ass_for_20",
+   "en": "Pee-yew! What's that smell? WAH! Room filling with poison! Run up!",
+   "ko": "으, 이게 무슨 냄새야? 으악! 방에 독이 차고 있어! 위로 뛰어!"
+  },
+  {
+   "id": "ang_ass_kun_10",
+   "en": "Make a big action fight stunt! Throw everything!",
+   "ko": "화끈한 액션 스턴트를 보여 줘! 전부 던져 버려!"
+  },
+  {
+   "id": "ang_ass_kun_11",
+   "en": "Jump on canopies! Oh, by the way, they is closing sometimes!",
+   "ko": "차양 위로 뛰어! 아, 그런데 그거 가끔 닫혀!"
+  },
+  {
+   "id": "ang_ass_kun_15",
+   "en": "Head too big, it's gonna fall! Watch out! Watch out!",
+   "ko": "머리가 너무 커서 떨어진다! 조심해! 조심해!"
+  },
+  {
+   "id": "ang_ass_kunds_state_01",
+   "en": "If you press attack, you can knock the pole back!",
+   "ko": "공격 버튼을 누르면 장대를 되받아칠 수 있어!"
+  },
+  {
+   "id": "ang_ass_ninchall_01",
+   "en": "Attack him while he's dizzy! It's your only hope!",
+   "ko": "어지러워할 때 공격해! 그게 유일한 희망이야!"
+  },
+  {
+   "id": "ang_ass_ninchall_03",
+   "en": "Uh-oh! Look at this one! This very expensive ninja gonna mop floor with your carcass! Easy!",
+   "ko": "어이쿠! 이놈 좀 봐! 이 비싼 닌자가 네 시체로 바닥을 닦을 거야! 살살 해!"
+  },
+  {
+   "id": "ang_ass_ninchall_04",
+   "en": "This ninja comes straight out of prep school! Use some of that skill stuff you got!",
+   "ko": "이 닌자는 갓 졸업한 신참이야! 네가 가진 기술 좀 써 봐!"
+  },
+  {
+   "id": "ang_ass_ninchall_05",
+   "en": "These ninjas are duck-sitting! I pay them cheaply to let you beat them up!",
+   "ko": "이 닌자들은 손쉬운 먹잇감이야! 맞아 주라고 싸게 고용했지!"
+  },
+  {
+   "id": "ang_ass_ninchall_06",
+   "en": "STAY AWAY WHEN THEY ATTACK AND ATTACK WHEN THEY STAY AWAY!",
+   "ko": "놈들이 공격하면 피하고, 놈들이 피하면 공격해!"
+  },
+  {
+   "id": "ang_ass_ninchall_07",
+   "en": "This ninja is so good and so cool, but his blinds will get a cheap shot in quick.",
+   "ko": "이 닌자는 아주 잘하고 멋지지만, 금방 비겁한 한 방을 먹일 거야."
+  },
+  {
+   "id": "ang_ass_ninchall_stardown_02",
+   "en": "Hey, idiot! Slap yourself and let's go!",
+   "ko": "야, 멍청아! 정신 차리고 가자!"
+  },
+  {
+   "id": "ang_ass_ninchall_stardown_05",
+   "en": "YOU'RE LOSING NOW! KILL MORE NINJAS! KILL! KILL!",
+   "ko": "지고 있잖아! 닌자를 더 죽여! 죽여! 죽여!"
+  },
+  {
+   "id": "ang_ass_ninchall_stardown_06",
+   "en": "You are dropping in my estimations! Get another star, and maybe I forgive you!",
+   "ko": "내 평가가 떨어지고 있어! 별 하나 더 따면 용서해 줄지도 몰라!"
+  },
+  {
+   "id": "ang_ass_ninchall_stardown_07",
+   "en": "WHAT ARE YOU DOING?! LOSING STARS IS WHAT YOU'RE DOING!",
+   "ko": "뭐 하는 거야?! 별을 잃고 있잖아!"
+  },
+  {
+   "id": "ang_ass_ninchall_stardown_08",
+   "en": "You are hired to make my film better, not rubbish! Fight better! You've lost a star!",
+   "ko": "내 영화를 망치라고 고용한 게 아니야! 더 잘 싸워! 별 하나 잃었어!"
+  },
+  {
+   "id": "ang_ass_ninchall_stardown_10",
+   "en": "You allergic to stars or something?",
+   "ko": "너 별 알레르기라도 있어?"
+  },
+  {
+   "id": "ang_ass_ninchall_starup_02",
+   "en": "You my big star with action like that!",
+   "ko": "그런 액션이면 넌 내 빅 스타야!"
+  },
+  {
+   "id": "ang_ass_ninchall_starup_05",
+   "en": "Yes, yes, yes! I'm gonna win many awards thanks to you!",
+   "ko": "그래, 그래, 그래! 네 덕분에 상을 왕창 받겠어!"
+  },
+  {
+   "id": "ang_ass_ninchall_starup_06",
+   "en": "You get better looking with each star!",
+   "ko": "별 하나 딸 때마다 더 잘생겨지는군!"
+  },
+  {
+   "id": "ang_ass_ninchall_starup_07",
+   "en": "Another star! There's gonna be one hot movie!",
+   "ko": "별 하나 더! 화끈한 영화가 되겠어!"
+  },
+  {
+   "id": "ang_ass_ninchall_starup_08",
+   "en": "Another star make me love you more!",
+   "ko": "별 하나 더 따니까 네가 더 좋아지는군!"
+  },
+  {
+   "id": "ang_ass_ninchall_starup_09",
+   "en": "World love you baby, work it!",
+   "ko": "세상이 널 사랑해, 자기! 보여 줘!"
+  },
+  {
+   "id": "ang_ass_sci_03",
+   "en": "Laser beam cut you like hot butter through knife. Jump!",
+   "ko": "레이저 빔이 버터 써는 칼처럼 널 썰어 버린다. 뛰어!"
+  },
+  {
+   "id": "ang_ass_sci_06",
+   "en": "You stop jumping, you done for!",
+   "ko": "점프 멈추면 끝장이야!"
+  },
+  {
+   "id": "ang_ass_sci_10",
+   "en": "BIG BOMB GONNA GO POW PICK UP AND THROW PICK UP AND THROW",
+   "ko": "큰 폭탄이 펑 터진다! 집어서 던져! 집어서 던져!"
+  },
+  {
+   "id": "ang_ass_sci_13",
+   "en": "GET INTO THE LIFT, OR YOU'RE GONNA GET SHAFTED?!",
+   "ko": "승강기에 타! 안 그러면 승강로에 처박힌다?!"
+  },
+  {
+   "id": "ang_ass_sci_15",
+   "en": "JUMP! JUMP! YOU STOP JUMPING YOU DONE FOR!",
+   "ko": "뛰어! 뛰어! 점프 멈추면 끝장이야!"
+  },
+  {
+   "id": "ang_ass_sci_17",
+   "en": "GET ONTO EXPENSIVE HELICOPTER, RENTED BY THE HOUR!",
+   "ko": "시간당 대여료 나가는 비싼 헬리콥터에 타!"
+  },
+  {
+   "id": "ang_ass_sci_state_01",
+   "en": "You got fried! Oh well, save money on catering I guess!",
+   "ko": "튀겨졌군! 뭐, 케이터링 비용은 아꼈네!"
+  },
+  {
+   "id": "ang_ass_sci_state_02",
+   "en": "Next time, I remember to get safety netting. Sorry.",
+   "ko": "다음엔 안전망 꼭 챙길게. 미안."
+  },
+  {
+   "id": "ang_ass_suddendeath_01",
+   "en": "Next one wins!",
+   "ko": "다음 한 판으로 승부!"
+  },
+  {
+   "id": "ang_ass_suddendeath_02",
+   "en": "OH NO SUDDEN DEATH!",
+   "ko": "이런! 서든 데스다!"
+  },
+  {
+   "id": "ang_ass_tit_10",
+   "en": "Break the ice by breaking the ice over their heads!",
+   "ko": "놈들 머리에 얼음을 깨서 분위기를 깨 버려!"
+  },
+  {
+   "id": "ang_ass_tit_15",
+   "en": "Okay, time for gigantic ship crack! Jump to rail! Jump to rail!",
+   "ko": "좋아, 거대한 배가 쩍 갈라질 시간이야! 난간으로 뛰어! 난간으로 뛰어!"
+  },
+  {
+   "id": "ang_ass_tit_state_01",
+   "en": "Get up the stairs! The stairs!",
+   "ko": "계단으로 올라가! 계단!"
+  },
+  {
+   "id": "ang_audition_counter_02",
+   "en": "You need instruction. When I say now, press button immediately.",
+   "ko": "설명이 필요하겠군. 내가 '지금' 하면 바로 버튼을 눌러."
+  },
+  {
+   "id": "ang_audition_counter_03",
+   "en": "Timing is critical! Try again!",
+   "ko": "타이밍이 중요해! 다시 해 봐!"
+  },
+  {
+   "id": "ang_audition_taunt_01",
+   "en": "No! Taunt while doing the attack!",
+   "ko": "아니! 공격하면서 도발해!"
+  },
+  {
+   "id": "ang_audition_taunt_02",
+   "en": "No, no, no! Start the attack, then pull the trigger!",
+   "ko": "아니, 아니, 아니! 공격을 시작한 다음에 트리거를 당겨!"
+  },
+  {
+   "id": "ang_audition_taunt_05",
+   "en": "I shall tell you when to taunt! Listen carefully!",
+   "ko": "도발할 때는 내가 알려 주지! 잘 들어!"
+  },
+  {
+   "id": "ang_audition_taunt_06",
+   "en": "Taunt!",
+   "ko": "도발!"
+  },
+  {
+   "id": "ang_audition_taunt_06_alt",
+   "en": "NOW!",
+   "ko": "지금!"
+  },
+  {
+   "id": "ang_bat_statsc_cho_01",
+   "en": "Excellent victory chop, but still I no pay for babysitter",
+   "ko": "훌륭한 승리야, 촙. 그래도 애 보는 값은 못 줘."
+  },
+  {
+   "id": "ang_bat_statsc_lam_03",
+   "en": "Master, show you! Show you why I call him Master!",
+   "ko": "마스터 쇼-유! 왜 마스터라고 부르는지 쇼를 보여 줘!"
+  },
+  {
+   "id": "ang_bat_statsc_luc_01",
+   "en": "Whatever I say behind your back, I take it back right now, Lucy!",
+   "ko": "내가 뒤에서 뭐라고 했든 지금 다 취소할게, 루시!"
+  },
+  {
+   "id": "ang_bat_statsc_luc_02",
+   "en": "Wowee, Lucy! You really got good guns!",
+   "ko": "와우, 루시! 팔뚝 총 하나는 끝내주는구나!"
+  },
+  {
+   "id": "ang_bat_statsc_luc_03",
+   "en": "Lucy is tough as overcooked rat!",
+   "ko": "루시는 바싹 익힌 쥐고기만큼 질겨!"
+  },
+  {
+   "id": "ang_bat_statsc_nin_01",
+   "en": "YOU OBEDIENT ACTOR NINJA! THAT'S WHY YOU WIN!",
+   "ko": "말 잘 듣는 배우 닌자! 그래서 이긴 거야!"
+  },
+  {
+   "id": "ang_bat_statsc_nin_03",
+   "en": "You move like cat ninja! Like cat with knives in his paws!",
+   "ko": "고양이 닌자처럼 움직이는군! 발에 칼 찬 고양이처럼!"
+  },
+  {
+   "id": "ang_bat_statsc_spa_01",
+   "en": "Can you bereave that little firecracker candy? I bereave it a rot.",
+   "ko": "저 작은 폭죽 캔디 믿어져? 난 완전 믿어."
+  },
+  {
+   "id": "ang_bat_statsc_ste_01",
+   "en": "I am good! I told you! I told you all!",
+   "ko": "나 잘하지! 내가 말했잖아! 다들 들었지!"
+  },
+  {
+   "id": "ang_bat_statsc_ste_02",
+   "en": "Without me directing me, I could never be this good!",
+   "ko": "내가 나를 연출하지 않았으면 이렇게 잘할 수 없었을 거야!"
+  },
+  {
+   "id": "ang_bat_statst_tm1",
+   "en": "Nice jobbing team! Now go clean up the mess you just made!",
+   "ko": "수고했어, 팀! 이제 가서 너희가 어질러 놓은 거 치워!"
+  },
+  {
+   "id": "ang_bat_statst_tm3",
+   "en": "This team's so strong, they could lift me on their shoulders! Maybe.",
+   "ko": "이 팀은 날 어깨에 태울 만큼 힘이 세! 아마도."
+  },
+  {
+   "id": "ang_boss_alternate_01",
+   "en": "Evil stunt double gonna kick you in the butt!",
+   "ko": "사악한 스턴트 대역이 네 엉덩이를 걷어찰 거야!"
+  },
+  {
+   "id": "ang_boss_chi_01",
+   "en": "Watch out for Monkey! He a little firecracker!",
+   "ko": "손오공 조심해! 작은 폭죽 같은 녀석이야!"
+  },
+  {
+   "id": "ang_boss_luc_01",
+   "en": "Looks like Lucy Cannon! Oh yeah!",
+   "ko": "루시 캐논 같은데! 오, 좋아!"
+  },
+  {
+   "id": "ang_boss_luc_02",
+   "en": "Haha! Sleek stunt double plays your evil twin, and is gonna kick your butt!",
+   "ko": "하하! 날렵한 스턴트 대역이 네 사악한 쌍둥이를 연기한다. 네 엉덩이를 걷어찰 거야!"
+  },
+  {
+   "id": "ang_cha_statsc_cap",
+   "en": "Very well done, Captain. Just like I planned, because I'm the director.",
+   "ko": "아주 잘했어, 캡틴. 내 계획대로야. 내가 감독이니까."
+  },
+  {
+   "id": "ang_cha_statsc_cho",
+   "en": "You bringing home so many bacon chop, the whole pig, the whole thing, all four legs and everything, snout too, the whole pig, and his little sister too.",
+   "ko": "촙, 베이컨을 엄청 벌어 왔구나. 돼지 한 마리, 다리 넷 몽땅, 코까지, 돼지 통째로, 걔 여동생까지."
+  },
+  {
+   "id": "ang_cha_statsc_luc",
+   "en": "Hahaha! I told you that the hotter they are, the bigger they fall! Right, Lucy?",
+   "ko": "하하하! 뜨거울수록 크게 쓰러진다고 했지! 그렇지, 루시?"
+  },
+  {
+   "id": "ang_cha_statsc_spa",
+   "en": "That is so my candy! You did it Candy! You did it! Let's hug soon! Let's hug often! Let's hug right now! Right over here!",
+   "ko": "역시 내 캔디야! 해냈어, 캔디! 해냈어! 곧 안아 주자! 자주 안아 주자! 지금 바로 안아 주자! 바로 여기서!"
+  },
+  {
+   "id": "ang_cha_statst_tm1",
+   "en": "That team is hotter than a whorehouse! A whorehouse with gas heating!",
+   "ko": "이 팀은 사창가보다 뜨거워! 가스 난방 들어오는 사창가보다!"
+  },
+  {
+   "id": "ang_cha_statst_tm2",
+   "en": "When you have teamwork like that, your team really works like a team! Yes!",
+   "ko": "그런 팀워크면 팀이 정말 팀처럼 돌아가지! 좋아!"
+  },
+  {
+   "id": "ang_cha_statst_tm3",
+   "en": "There's no I in team, but there is in Tim! Good job, Tims!",
+   "ko": "팀(team)엔 I가 없지만 팀(Tim)엔 있지! 잘했어, 팀들!"
+  },
+  {
+   "id": "ang_cha_statst_tm4",
+   "en": "You guys move like some evil synchronized swimmers!",
+   "ko": "너희 사악한 수중발레 선수들처럼 움직이는구나!"
+  },
+  {
+   "id": "ang_hud_rubbish_01",
+   "en": "Your talons touch me! I feel dirty!",
+   "ko": "네 발톱이 날 건드렸어! 더러워진 기분이야!"
+  },
+  {
+   "id": "ang_hud_rubbish_04",
+   "en": "You don't take my direction very good!",
+   "ko": "내 연출을 영 안 따르는군!"
+  },
+  {
+   "id": "ang_hud_rubbish_05",
+   "en": "If you suck anymore, you turn yourself inside out!",
+   "ko": "여기서 더 못하면 몸이 뒤집히겠다!"
+  },
+  {
+   "id": "ang_hud_rubbish_06",
+   "en": "You fight like dogs bum!",
+   "ko": "개 엉덩이처럼 싸우는군!"
+  },
+  {
+   "id": "ang_hud_rubbish_09",
+   "en": "My underwear fight better than you!",
+   "ko": "내 속옷도 너보다 잘 싸워!"
+  },
+  {
+   "id": "ang_hud_rubbish_10",
+   "en": "Terrible and horrific don't make you terrific!",
+   "ko": "끔찍하고 소름 끼쳐 봤자 끝내주진 않아!"
+  },
+  {
+   "id": "ang_hud_rubbish_11",
+   "en": "STUPID ACTOR!",
+   "ko": "멍청한 배우!"
+  },
+  {
+   "id": "ang_hud_rubbish_13",
+   "en": "GO TO YOUR TRAILER!",
+   "ko": "트레일러로 꺼져!"
+  },
+  {
+   "id": "ang_hud_rubbish_14",
+   "en": "Don't call me, I call you!",
+   "ko": "연락하지 마, 내가 할게!"
+  },
+  {
+   "id": "ang_hud_rubbish_15",
+   "en": "No, no, no, no, no, no, no!",
+   "ko": "아니, 아니, 아니, 아니, 아니, 아니, 아니!"
+  },
+  {
+   "id": "ang_hud_rubbish_17",
+   "en": "Who hired this goose?",
+   "ko": "누가 이 거위를 고용했어?"
+  },
+  {
+   "id": "ang_hud_rubbish_19",
+   "en": "You want to be fired?",
+   "ko": "잘리고 싶어?"
+  },
+  {
+   "id": "ang_hud_rubbish_20",
+   "en": "YOU DESPICABLE!",
+   "ko": "비열한 놈!"
+  },
+  {
+   "id": "ang_hud_welldone_03",
+   "en": "Well done! You did well in very well way!",
+   "ko": "잘했어! 아주 잘하게 잘했어!"
+  },
+  {
+   "id": "ang_hud_welldone_04",
+   "en": "You're good like two shoes!",
+   "ko": "구두 두 짝처럼 잘하는군!"
+  },
+  {
+   "id": "ang_hud_welldone_05",
+   "en": "I think you're better than I thought!",
+   "ko": "생각보다 잘하는데!"
+  },
+  {
+   "id": "ang_hud_welldone_06",
+   "en": "You rule with an ironing fist, a shiny one!",
+   "ko": "다리미 같은 철권으로 휘어잡는군. 반짝반짝하는 걸로!"
+  },
+  {
+   "id": "ang_hud_welldone_07",
+   "en": "You like steak that's well done!",
+   "ko": "웰던 스테이크 같아! 잘 익었어!"
+  },
+  {
+   "id": "ang_hud_welldone_09",
+   "en": "Don't make me love you for all your goodness!",
+   "ko": "너무 잘해서 널 사랑하게 만들지 마!"
+  },
+  {
+   "id": "ang_hud_welldone_10",
+   "en": "Grow your arms to pat yourself on some of your back!",
+   "ko": "팔을 늘려서 네 등 좀 토닥여 줘!"
+  },
+  {
+   "id": "ang_hud_welldone_11",
+   "en": "You're pulling my heart strings!",
+   "ko": "내 심금을 울리는군!"
+  },
+  {
+   "id": "ang_hud_welldone_12",
+   "en": "I like your styling!",
+   "ko": "네 스타일 마음에 들어!"
+  },
+  {
+   "id": "ang_hud_welldone_14",
+   "en": "Let's make love! Uh, I mean good job!",
+   "ko": "사랑을 나누자! 어, 아니, 잘했다고!"
+  },
+  {
+   "id": "ang_hud_welldone_16",
+   "en": "NICE STUFF ACTOR!",
+   "ko": "멋지다, 배우!"
+  },
+  {
+   "id": "ang_hud_welldone_18",
+   "en": "FABULOUS!",
+   "ko": "끝내준다!"
+  },
+  {
+   "id": "ang_hud_welldone_19",
+   "en": "Great!",
+   "ko": "좋아!"
+  },
+  {
+   "id": "ang_hud_welldone_20",
+   "en": "You so special!",
+   "ko": "넌 정말 특별해!"
+  },
+  {
+   "id": "ang_lastround_01",
+   "en": "Look who's winning!",
+   "ko": "누가 이기고 있나 봐!"
+  },
+  {
+   "id": "ang_lastround_03",
+   "en": "This match getting real close! See who win next round!",
+   "ko": "승부가 아주 박빙이야! 다음 라운드 누가 이기나 보자!"
+  },
+  {
+   "id": "ang_lastround_04",
+   "en": "Hey! Your co-stars could be winning any minute now!",
+   "ko": "야! 네 동료 배우들이 당장이라도 이길 수 있어!"
+  },
+  {
+   "id": "ang_lastround_06",
+   "en": "Last person to lose is a moose! Hehe! Wait! That not funny!",
+   "ko": "꼴찌로 지는 놈은 무스다! 헤헤! 잠깐! 안 웃기잖아!"
+  },
+  {
+   "id": "ang_outro_1star_01",
+   "en": "My movie! My beautiful, beautiful movie!",
+   "ko": "내 영화! 아름답고 아름다운 내 영화!"
+  },
+  {
+   "id": "ang_outro_1star_02",
+   "en": "Oh no, I can't look! My movie is turning into a flop!",
+   "ko": "안 돼, 못 보겠어! 내 영화가 망작이 되고 있어!"
+  },
+  {
+   "id": "ang_outro_1star_04",
+   "en": "Oh, shame on you! Now you're gonna film all over again!",
+   "ko": "아이고, 부끄러운 줄 알아! 이제 처음부터 다시 찍어야 하잖아!"
+  },
+  {
+   "id": "ang_outro_1star_06",
+   "en": "I never be so humiliated in my life",
+   "ko": "살면서 이렇게 창피한 적은 처음이야."
+  },
+  {
+   "id": "ang_outro_1star_08",
+   "en": "How could you do this to me, after all I've done to you?",
+   "ko": "내가 해 준 게 얼만데, 나한테 어떻게 이럴 수 있어?"
+  },
+  {
+   "id": "ang_outro_1star_09",
+   "en": "This is devastating! I'll be the laughing stock of Hollywood!",
+   "ko": "이건 재앙이야! 난 할리우드의 웃음거리가 될 거야!"
+  },
+  {
+   "id": "ang_outro_1star_10",
+   "en": "How, how, how can you call yourself a thespian?",
+   "ko": "어떻게, 어떻게, 어떻게 그러고도 배우라고 할 수 있어?"
+  },
+  {
+   "id": "ang_outro_1star_12",
+   "en": "Sweet mother of Elvis, you never told me you were so untalented!",
+   "ko": "세상에 맙소사, 이렇게 재능이 없다고는 말 안 했잖아!"
+  },
+  {
+   "id": "ang_outro_2star_01",
+   "en": "Gah! That not what I told you to do! You don't follow my directions!",
+   "ko": "으악! 그렇게 하라고 안 했잖아! 내 연출을 안 따르는군!"
+  },
+  {
+   "id": "ang_outro_2star_02",
+   "en": "That was terrible! Listen, if you want to be a star, you better act like star!",
+   "ko": "끔찍했어! 잘 들어, 스타가 되고 싶으면 스타처럼 연기해!"
+  },
+  {
+   "id": "ang_outro_2star_03",
+   "en": "Keep this up, I'll make you wish you'll never work in this town again!",
+   "ko": "계속 이러면 이 바닥에서 다시는 일 못 하게 해 주겠어!"
+  },
+  {
+   "id": "ang_outro_2star_04",
+   "en": "If I wanted to see such bad acting, I would have hired a waiter!",
+   "ko": "이런 엉터리 연기를 보려 했으면 웨이터를 고용했지!"
+  },
+  {
+   "id": "ang_outro_2star_05",
+   "en": "You waste my precious film! It's only good for toilet paper now!",
+   "ko": "내 귀한 필름을 낭비했어! 이제 화장지로밖에 못 써!"
+  },
+  {
+   "id": "ang_outro_2star_06",
+   "en": "Hey! I have some acting advice for you! Look for another line of work!",
+   "ko": "야! 연기 조언 하나 해 주지! 다른 직업을 알아봐!"
+  },
+  {
+   "id": "ang_outro_2star_07",
+   "en": "You call yourself an actor? You're always crying! And you can't take a punch!",
+   "ko": "그러고도 배우야? 맨날 울기나 하고! 주먹 한 방도 못 버티잖아!"
+  },
+  {
+   "id": "ang_outro_2star_08",
+   "en": "If you keep messing up the making of my movie, I'm gonna mess up with you!",
+   "ko": "계속 내 영화 촬영을 망치면, 나도 널 가만 안 둔다!"
+  },
+  {
+   "id": "ang_outro_2star_10",
+   "en": "Listen, I've got a movie to make here, and you're only making it worse!",
+   "ko": "잘 들어, 난 영화를 찍어야 하는데 넌 망치기만 하고 있어!"
+  },
+  {
+   "id": "ang_outro_2star_12",
+   "en": "Step aside and let a professional show you how it could have been perfect!",
+   "ko": "비켜 봐, 완벽하게 하는 법을 프로가 보여 주지!"
+  },
+  {
+   "id": "ang_outro_2star_13",
+   "en": "You're not too good on your feets, and next time, you gotta do better on your fists!",
+   "ko": "발놀림도 별로고, 다음엔 주먹질도 더 잘해야겠어!"
+  },
+  {
+   "id": "ang_outro_2star_14",
+   "en": "Quick! Let's hurry up and film that scene again before I decide to fire you!",
+   "ko": "빨리! 내가 널 자르기로 마음먹기 전에 그 장면 다시 찍자!"
+  },
+  {
+   "id": "ang_outro_2star_15",
+   "en": "You call that acting? You should apologize for making me watch!",
+   "ko": "그걸 연기라고 해? 날 보게 한 걸 사과해!"
+  },
+  {
+   "id": "ang_outro_2star_16",
+   "en": "That was wonderful! If by wonderful you mean really lousy!",
+   "ko": "훌륭했어! 훌륭하다는 게 진짜 형편없다는 뜻이라면 말이야!"
+  },
+  {
+   "id": "ang_outro_2star_17",
+   "en": "No, no, no, no! Until you do better, I can't let you film the next scene!",
+   "ko": "아니, 아니, 아니, 아니! 더 잘할 때까진 다음 장면 못 찍어!"
+  },
+  {
+   "id": "ang_outro_2star_18",
+   "en": "I can't believe that you would ever show your face around here after that one!",
+   "ko": "그러고도 여기 얼굴을 내밀다니 믿을 수가 없군!"
+  },
+  {
+   "id": "ang_outro_2star_19",
+   "en": "Oh my gosh, that was so terrible, it was almost good!",
+   "ko": "세상에, 너무 끔찍해서 거의 좋을 지경이었어!"
+  },
+  {
+   "id": "ang_outro_2star_20",
+   "en": "Listen, I've got a movie to make here, and you're only making it worse!",
+   "ko": "잘 들어, 난 영화를 찍어야 하는데 넌 망치기만 하고 있어!"
+  },
+  {
+   "id": "ang_outro_3star_04",
+   "en": "That was pretty good, but it could have been perfect, like I showed you! Whoa!",
+   "ko": "꽤 좋았지만 내가 보여 준 대로 했으면 완벽했을 거야! 으악!"
+  },
+  {
+   "id": "ang_outro_3star_09",
+   "en": "That was very nice! Now watch how I want you to fall down! Whoa! See?",
+   "ko": "아주 좋았어! 이제 넘어지는 법을 잘 봐! 으악! 봤지?"
+  },
+  {
+   "id": "ang_outro_3star_10",
+   "en": "Almost perfect! But not quite! Next time, do it like this!",
+   "ko": "거의 완벽해! 하지만 조금 모자라! 다음엔 이렇게 해 봐!"
+  },
+  {
+   "id": "ang_outro_3star_13",
+   "en": "Excellent! Of course, it's like I always say, WAAH!",
+   "ko": "훌륭해! 물론 내가 늘 말하듯이, 으악!"
+  },
+  {
+   "id": "ang_outro_3star_14",
+   "en": "Left, right, left! I told you to-",
+   "ko": "왼쪽, 오른쪽, 왼쪽! 내가 하라고 했잖..."
+  },
+  {
+   "id": "ang_outro_3star_15",
+   "en": "Not bad! It'd be even better if it was not bad at all! Whoa!",
+   "ko": "나쁘지 않아! 전혀 나쁘지 않았으면 더 좋았겠지만! 으악!"
+  },
+  {
+   "id": "ang_outro_3star_advcs_01",
+   "en": "You're pretty quick, but those vampires almost sucked you dry! Whoops!",
+   "ko": "꽤 빨랐지만 흡혈귀들한테 피를 몽땅 빨릴 뻔했군! 어이쿠!"
+  },
+  {
+   "id": "ang_outro_3star_advcs_02",
+   "en": "Run, run, run! Oh phew, you made it out there alive! Whoa!",
+   "ko": "뛰어, 뛰어, 뛰어! 휴, 살아서 나왔구나! 으악!"
+  },
+  {
+   "id": "ang_outro_3star_dincs_01",
+   "en": "Good thing you showed that fish who's boss, or he would eat you!",
+   "ko": "그 물고기한테 누가 대장인지 보여 줬으니 다행이야. 안 그랬으면 잡아먹혔을걸!"
+  },
+  {
+   "id": "ang_outro_3star_forcs_01",
+   "en": "You did pretty great, but that's no way to treat a princess! Whoa!",
+   "ko": "꽤 잘했지만 공주를 그렇게 대하면 안 되지! 으악!"
+  },
+  {
+   "id": "ang_outro_3star_kuncs_01",
+   "en": "That was pretty darn good, but we almost run out of stuntmen! Whoa!",
+   "ko": "꽤 괜찮았지만 스턴트맨이 거의 바닥날 뻔했어! 으악!"
+  },
+  {
+   "id": "ang_outro_3star_kunds_02",
+   "en": "Jump! Jump! Jump! Phew! That was some close shaving!",
+   "ko": "뛰어! 뛰어! 뛰어! 휴! 아슬아슬했다!"
+  },
+  {
+   "id": "ang_outro_3star_sci_01",
+   "en": "Great! I thought the UFOs would fry your butt for sure!",
+   "ko": "좋아! UFO가 네 엉덩이를 확실히 구워 버릴 줄 알았는데!"
+  },
+  {
+   "id": "ang_outro_3star_scics_01",
+   "en": "That was some good brain-catching, but some of your brains are getting away!",
+   "ko": "뇌 잡기는 꽤 잘했지만, 네 뇌 몇 개가 도망가고 있어!"
+  },
+  {
+   "id": "ang_outro_3star_scids_01",
+   "en": "Outstandable! I thought you'd fall off that UFO for good!",
+   "ko": "끝내준다! UFO에서 영영 떨어지는 줄 알았어!"
+  },
+  {
+   "id": "ang_outro_3star_scids_02",
+   "en": "BOOM BANG POW! YOU INVADED THEIR SPACES! WOAH!",
+   "ko": "쾅! 펑! 퍽! 놈들의 공간을 침략했군! 으악!"
+  },
+  {
+   "id": "ang_outro_3star_titcs_02",
+   "en": "You throw good, like me! You should be a life guardian! Whoa!",
+   "ko": "나처럼 잘 던지는군! 인명 구조원이나 해! 으악!"
+  },
+  {
+   "id": "ang_outro_3star_titds_02",
+   "en": "Suck it to him! That iceberg sure is slippery, huh?",
+   "ko": "한 방 먹였어! 저 빙산 정말 미끄럽지?"
+  },
+  {
+   "id": "ang_outro_4star_01",
+   "en": "My greatness must be rubbing off on you, so keep up the good rubbing!",
+   "ko": "내 위대함이 네게 묻어나나 보군! 그러니 계속 잘 비벼 봐!"
+  },
+  {
+   "id": "ang_outro_4star_02",
+   "en": "I predict you're gonna be famous! Too bad you're never gonna be as famous as me!",
+   "ko": "넌 유명해질 거야! 안됐지만 나만큼은 절대 못 되겠지만!"
+  },
+  {
+   "id": "ang_outro_4star_03",
+   "en": "Holy beef! You're gonna be some kind of big movie star!",
+   "ko": "세상에! 넌 대단한 영화배우가 될 거야!"
+  },
+  {
+   "id": "ang_outro_4star_04",
+   "en": "You're gonna win many awards, but without me, you're an award-winning nobody!",
+   "ko": "넌 상을 많이 받겠지만, 내가 없으면 상 받은 무명일 뿐이야!"
+  },
+  {
+   "id": "ang_outro_4star_05",
+   "en": "Guess what? I can see your name in lights! What's your name again?",
+   "ko": "있잖아! 네 이름이 간판에 빛나는 게 보여! 그런데 이름이 뭐였더라?"
+  },
+  {
+   "id": "ang_outro_4star_06",
+   "en": "Excellent feats of actorship I deserve an award just for discovering you",
+   "ko": "훌륭한 연기 솜씨야. 널 발굴한 것만으로도 난 상을 받아야 해."
+  },
+  {
+   "id": "ang_outro_4star_07",
+   "en": "Hey, this is your finest minute! Lucky for you, there was film in the camera!",
+   "ko": "야, 지금이 네 최고의 순간이야! 다행히 카메라에 필름이 들어 있었지!"
+  },
+  {
+   "id": "ang_outro_4star_08",
+   "en": "Woohoo! Did you see what I see? We make beautiful movies together!",
+   "ko": "우후! 봤어? 우린 함께 멋진 영화를 만든다고!"
+  },
+  {
+   "id": "ang_outro_4star_09",
+   "en": "Your performance was stupendous! I'm so glad I told you how to do it!",
+   "ko": "연기가 엄청났어! 하는 법을 내가 알려 줘서 정말 다행이야!"
+  },
+  {
+   "id": "ang_outro_4star_10",
+   "en": "That was incredible acting! If you were me, I would kiss you!",
+   "ko": "믿을 수 없는 연기였어! 네가 나였다면 키스해 줬을 거야!"
+  },
+  {
+   "id": "ang_outro_4star_13",
+   "en": "You couldn't have done that any better unless I had done it better myself.",
+   "ko": "내가 직접 더 잘하지 않는 이상, 그보다 잘할 순 없었을 거야."
+  },
+  {
+   "id": "ang_outro_4star_14",
+   "en": "Hey, you're still not dead! That must mean you're doing great!",
+   "ko": "야, 아직 안 죽었네! 아주 잘하고 있단 뜻이지!"
+  },
+  {
+   "id": "ang_outro_4star_adv_01",
+   "en": "Scared? I wasn't scared! I always wet myself when I film a great scene!",
+   "ko": "무서웠냐고? 안 무서웠어! 멋진 장면 찍을 때면 늘 바지에 지리거든!"
+  },
+  {
+   "id": "ang_outro_4star_advcs_01",
+   "en": "That was amazing! Get it? AMAZING!",
+   "ko": "끝내줬어! 알겠어? 정말 끝내줬다고!"
+  },
+  {
+   "id": "ang_outro_4star_advcs_02",
+   "en": "You took almost all the gold! Now give it back! It's mine!",
+   "ko": "황금을 거의 다 가져왔구나! 이제 돌려줘! 내 거야!"
+  },
+  {
+   "id": "ang_outro_4star_advds_01",
+   "en": "What's that? Smells like fried ninja! You really cooking now?",
+   "ko": "이게 무슨 냄새지? 닌자 튀김 냄새야! 제대로 요리하는데?"
+  },
+  {
+   "id": "ang_outro_4star_din_01",
+   "en": "Wow! Your acting was so good! I almost thought it was a special effect!",
+   "ko": "와! 연기가 너무 좋아서 특수효과인 줄 알았어!"
+  },
+  {
+   "id": "ang_outro_4star_dincs_01",
+   "en": "That fish will think twice before he acts in another scene with you!",
+   "ko": "그 물고기는 이제 너랑 같은 장면에 나오기 전에 두 번 생각하겠군!"
+  },
+  {
+   "id": "ang_outro_4star_dincs_02",
+   "en": "Wowee! You gave that giant fish a giant headache!",
+   "ko": "와우! 그 거대한 물고기한테 거대한 두통을 안겨 줬어!"
+  },
+  {
+   "id": "ang_outro_4star_dinds_01",
+   "en": "The fishes eat the bad guys, and the bad guys sleep with the fishes!",
+   "ko": "물고기는 악당을 먹고, 악당은 물고기 밥이 됐지!"
+  },
+  {
+   "id": "ang_outro_4star_for_01",
+   "en": "You saved the ninja! And the princess took a licking! Or is it the other way around?",
+   "ko": "닌자를 구했고! 공주는 얻어맞았어! 아니, 반대였나?"
+  },
+  {
+   "id": "ang_outro_4star_forcs_01",
+   "en": "Though I do not condone the throwing of ladies, I condone your performance immensely!",
+   "ko": "여자를 던지는 건 찬성하지 않지만, 네 연기는 대찬성이야!"
+  },
+  {
+   "id": "ang_outro_4star_forcs_02",
+   "en": "When it comes to throwing ladies, you got what it takes! You're a natural!",
+   "ko": "여자 던지기라면 넌 타고났구나! 천생 재능이야!"
+  },
+  {
+   "id": "ang_outro_4star_fords_01",
+   "en": "Our poor princess came to a tragic end, but you were so good, who cares?",
+   "ko": "가엾은 공주는 비극적 최후를 맞았지만, 넌 너무 잘했으니 상관없지?"
+  },
+  {
+   "id": "ang_outro_4star_fords_02",
+   "en": "The princess was too ugly to be in my movie, and you're almost too good!",
+   "ko": "공주는 내 영화에 나오기엔 너무 못생겼고, 넌 거의 너무 잘했어!"
+  },
+  {
+   "id": "ang_outro_4star_kuncs_02",
+   "en": "Thanks to you, only a few people died during the filming of that last scene!",
+   "ko": "네 덕분에 마지막 장면 촬영 중엔 몇 명만 죽었어!"
+  },
+  {
+   "id": "ang_outro_4star_kunds_02",
+   "en": "You have no idea how many actors I had to go through to get that shot!",
+   "ko": "이 장면 하나 찍느라 배우를 몇 명이나 갈아치웠는지 넌 모를 거야!"
+  },
+  {
+   "id": "ang_outro_4star_scics_01",
+   "en": "Oh boy, you're really using your brains now? You're thinking inside the box!",
+   "ko": "이야, 이제 머리를 제대로 쓰는군? 상자 안에서 생각하고 있어!"
+  },
+  {
+   "id": "ang_outro_4star_scics_02",
+   "en": "You saved the world from the attack of the pathetic harmless brain creatures!",
+   "ko": "넌 한심하고 무해한 뇌 괴물들의 습격에서 세상을 구했어!"
+  },
+  {
+   "id": "ang_outro_4star_scids_02",
+   "en": "Are you some kind of alien? Because your fighting is out of this world!",
+   "ko": "너 외계인이야? 싸움 솜씨가 이 세상 것이 아니잖아!"
+  },
+  {
+   "id": "ang_outro_4star_tit_01",
+   "en": "That was the most magnificent waste of money I've ever witnessed before!",
+   "ko": "내가 본 것 중에 가장 웅장한 돈 낭비였어!"
+  },
+  {
+   "id": "ang_outro_4star_titds_01",
+   "en": "Hey, who's the king of the iceberg now? That's right, I am!",
+   "ko": "야, 이제 빙산의 왕은 누구지? 그래, 바로 나야!"
+  },
+  {
+   "id": "ang_outro_5star_02",
+   "en": "Did you see what I told you to do? If you were any better, you would be me!",
+   "ko": "내가 하라는 거 봤지? 네가 조금만 더 잘했으면 나였을 거야!"
+  },
+  {
+   "id": "ang_outro_5star_03",
+   "en": "I liking your styling! You make this very great director a very proud man!",
+   "ko": "네 스타일 마음에 들어! 이 위대한 감독을 아주 뿌듯하게 해 주는군!"
+  },
+  {
+   "id": "ang_outro_5star_05",
+   "en": "Oh joy! This is making my bank manager, I mean me, so happy!",
+   "ko": "아, 기뻐라! 내 은행 담당자가, 아니 내가 아주 행복해!"
+  },
+  {
+   "id": "ang_outro_5star_advcs_01",
+   "en": "Fearless tomb robbing! Now I don't have to pay those stupid vampires anymore!",
+   "ko": "겁 없는 도굴이야! 이제 멍청한 흡혈귀들한테 돈 안 줘도 돼!"
+  },
+  {
+   "id": "ang_outro_5star_advds_01",
+   "en": "I smell an excellent performance! That scene was perfectly cooked!",
+   "ko": "훌륭한 연기 냄새가 나! 장면이 완벽하게 익었어!"
+  },
+  {
+   "id": "ang_outro_5star_din_01",
+   "en": "Oh thank goody! You survived the attack of the dino! You are my hero!",
+   "ko": "아, 다행이다! 공룡의 습격에서 살아남았어! 넌 내 영웅이야!"
+  },
+  {
+   "id": "ang_outro_5star_dincs_01",
+   "en": "Oh my gosh! Way to throw a turtle! That fish is history thanks to you!",
+   "ko": "세상에! 거북이 잘 던졌어! 네 덕분에 그 물고기는 끝장이야!"
+  },
+  {
+   "id": "ang_outro_5star_dinds_01",
+   "en": "That was the best beating yet? You made fish food out of those bad guys!",
+   "ko": "이게 최고의 한판이었나? 악당들을 물고기 밥으로 만들었어!"
+  },
+  {
+   "id": "ang_outro_5star_for_01",
+   "en": "You saved the princess to perfection! If you weren't so sweaty, I'd kiss you!",
+   "ko": "공주를 완벽하게 구했어! 땀범벅만 아니면 키스해 줬을 거야!"
+  },
+  {
+   "id": "ang_outro_5star_forcs_01",
+   "en": "PERFECTITUDE! You and the princess sure gave those ninja a royal beating!",
+   "ko": "완벽 그 자체! 너랑 공주가 닌자들을 왕실답게 두들겨 팼어!"
+  },
+  {
+   "id": "ang_outro_5star_fords_01",
+   "en": "Oh well, the princess is out of the picture, but you're so wonderful, who needs her anyhow?",
+   "ko": "뭐, 공주는 영화에서 빠졌지만 네가 너무 멋지니 공주가 무슨 소용이야?"
+  },
+  {
+   "id": "ang_outro_5star_kun_01",
+   "en": "Look at how I inspire you! You are the master of the drunken bastards now!",
+   "ko": "내가 너한테 얼마나 영감을 줬는지 봐! 이제 넌 주정뱅이들의 대가야!"
+  },
+  {
+   "id": "ang_outro_5star_kuncs_01",
+   "en": "Great! Practically nobody died! You are the patron saint of all stuntmen!",
+   "ko": "좋아! 죽은 사람이 거의 없어! 넌 모든 스턴트맨의 수호성인이야!"
+  },
+  {
+   "id": "ang_outro_5star_sci_01",
+   "en": "Aliens try to conquer the world, but you conquer my heart with your fabulous acting!",
+   "ko": "외계인은 세상을 정복하려 하지만, 넌 멋진 연기로 내 마음을 정복했어!"
+  },
+  {
+   "id": "ang_outro_5star_scids_01",
+   "en": "Hey, you got some mighty fine acting chops! Good karate chops, too!",
+   "ko": "야, 연기 솜씨가 아주 끝내주는데! 가라테 솜씨도 끝내주고!"
+  },
+  {
+   "id": "ang_outro_5star_titcs_01",
+   "en": "Did you see what I just filmed? You saved almost every ninja! Woohoo!",
+   "ko": "내가 방금 찍은 거 봤어? 닌자를 거의 다 구했어! 우후!"
+  },
+  {
+   "id": "ang_outro_5star_titds_01",
+   "en": "You're king of the iceberg! If you keep staying alive, you're gonna be famous!",
+   "ko": "넌 빙산의 왕이야! 계속 살아남으면 유명해질 거야!"
+  },
+  {
+   "id": "ang_outro_bigend_fail_candi_02",
+   "en": "My dear sweet candy, this hurts me more than it hurts you, but it hurts so good!",
+   "ko": "사랑스러운 캔디, 이건 너보다 내가 더 아프지만, 기분 좋게 아파!"
+  },
+  {
+   "id": "ang_outro_bigend_fail_chop_02",
+   "en": "Silly Chop, just because you're carrying a child doesn't mean I won't hurt you!",
+   "ko": "바보 같은 촙, 애를 업고 있다고 내가 안 때릴 줄 알았어?"
+  },
+  {
+   "id": "ang_outro_bigend_fail_lucy_01",
+   "en": "Who's bad? That's right, Lucy! I'm bad! So shoot me with your best shot!",
+   "ko": "누가 나쁜 놈이지? 그래, 루시! 나야! 그러니 최고의 한 방을 쏴 봐!"
+  },
+  {
+   "id": "ang_outro_bigend_fail_master_01",
+   "en": "Hey master, I just knocked your lights out, so where's your enlightenment now?",
+   "ko": "야, 마스터, 방금 내가 네 불을 꺼 버렸는데, 이제 깨달음은 어디 갔지?"
+  },
+  {
+   "id": "ang_outro_bigend_fail_monkey_02",
+   "en": "Only one animal was harmed during the making of this film, monkey, and that animal was you!",
+   "ko": "이 영화를 찍으면서 다친 동물은 하나뿐이야, 손오공. 바로 너지!"
+  },
+  {
+   "id": "ang_outro_bigend_fail_ninja_02",
+   "en": "Stupid ninja! You were so busy sneaking around, you didn't see me sneak up on you!",
+   "ko": "멍청한 닌자! 몰래 다니느라 바빠서 내가 몰래 다가가는 걸 못 봤지!"
+  },
+  {
+   "id": "ang_outro_bigend_fail_ting_01",
+   "en": "Woohoo! How you like me now? Wait a minute, who am I talking to?",
+   "ko": "우후! 이제 어때? 잠깐, 내가 누구한테 말하는 거지?"
+  },
+  {
+   "id": "ang_outro_bigend_pass_candi",
+   "en": "Oh, Candy, don't hurt me anymore! Our movie is perfect! Oh...",
+   "ko": "아, 캔디, 이제 그만 때려! 우리 영화는 완벽해! 아..."
+  },
+  {
+   "id": "ang_outro_bigend_pass_chop",
+   "en": "Hey, Chop! Together we have made motion picture history! Oh!",
+   "ko": "야, 촙! 우리 함께 영화사에 남을 작품을 만들었어! 아!"
+  },
+  {
+   "id": "ang_outro_critic_fail_candi_02",
+   "en": "Don't be sad about losing Candy! You'll always have my undying affliction!",
+   "ko": "졌다고 슬퍼하지 마, 캔디! 넌 언제나 내 영원한 애증을 받을 거야!"
+  },
+  {
+   "id": "ang_outro_critic_fail_cap_01",
+   "en": "You sure got your butt kicked, Captain! And you've got a whole lot of butt to be kicking!",
+   "ko": "제대로 엉덩이를 걷어차였군, 캡틴! 걷어찰 엉덩이도 엄청 많고 말이야!"
+  },
+  {
+   "id": "ang_outro_critic_fail_lucy_02",
+   "en": "Hey, Lucy! I think you better reload your shotgun, because you're shooting blanks!",
+   "ko": "야, 루시! 총알 다시 장전하는 게 좋겠어. 공포탄만 쏘고 있잖아!"
+  },
+  {
+   "id": "ang_outro_critic_fail_master_01",
+   "en": "You act all wise and powerful, master, but you're a pampered little actor who can't take a punch!",
+   "ko": "현명하고 강한 척하지만, 마스터, 넌 주먹 한 방도 못 버티는 응석받이 배우야!"
+  },
+  {
+   "id": "ang_outro_critic_fail_master_02",
+   "en": "You might be old and respected, master, but I can still fire you whenever I want!",
+   "ko": "늙고 존경받는다 해도, 마스터, 난 언제든 널 자를 수 있어!"
+  },
+  {
+   "id": "ang_outro_critic_fail_monkey_02",
+   "en": "You better get hopping monkey, or you're gonna end up like the missing link!",
+   "ko": "깡충깡충 서두르는 게 좋을 거야, 손오공. 안 그러면 잃어버린 고리 신세가 될걸!"
+  },
+  {
+   "id": "ang_outro_critic_fail_ninja_01",
+   "en": "Answer me this, ninja. If you're so stealthy, then how did they manage to beat you up?",
+   "ko": "대답해 봐, 닌자. 그렇게 은밀하다면서 어떻게 두들겨 맞은 거지?"
+  },
+  {
+   "id": "ang_outro_critic_fail_ninja_02",
+   "en": "You might think you don't make any noise, Ninja, but I can clearly hear your bones breaking!",
+   "ko": "소리 하나 안 낸다고 생각하겠지만, 닌자, 네 뼈 부러지는 소리는 똑똑히 들려!"
+  },
+  {
+   "id": "ang_outro_critic_fail_ting_02",
+   "en": "I never knew directing actors could be such bruising work! They showed me a thing or two!",
+   "ko": "배우 연출이 이렇게 멍드는 일인 줄 몰랐어! 녀석들한테 한 수 배웠군!"
+  },
+  {
+   "id": "ang_outro_critic_fail_xui_01",
+   "en": "Poor Sweet and Sour! Your fans are fast, but their fists are a little bit faster!",
+   "ko": "가엾은 새콤달콤 쉬탄! 네 부채는 빠르지만, 저놈들 주먹이 조금 더 빨라!"
+  },
+  {
+   "id": "ang_outro_critic_pass_ting",
+   "en": "My dreams come true! I eliminated all the actors! The director is the star!",
+   "ko": "꿈이 이루어졌다! 배우들을 다 없앴어! 감독이 스타다!"
+  },
+  {
+   "id": "ang_outro_flashback_01",
+   "en": "That's why I will never use a public toilet again!",
+   "ko": "그래서 다시는 공중화장실을 안 쓴다니까!"
+  },
+  {
+   "id": "ang_outro_flashback_02",
+   "en": "And so I told him, not without my pants I won't!",
+   "ko": "그래서 내가 말했지, 바지 없이는 절대 안 한다고!"
+  },
+  {
+   "id": "ang_outro_flashback_03",
+   "en": "They never let me into a museum again!",
+   "ko": "그 뒤로 박물관에 다시는 못 들어갔어!"
+  },
+  {
+   "id": "ang_outro_flashback_04",
+   "en": "If I ever need a mule, I'm all set!",
+   "ko": "혹시 노새가 필요하면 난 준비 끝이야!"
+  },
+  {
+   "id": "ang_outro_nolives_04",
+   "en": "Oh no, millions and millions of dollars down the drain! What am I gonna do now?!",
+   "ko": "안 돼, 수백만 달러가 하수구로! 이제 어떡하지?!"
+  },
+  {
+   "id": "ang_outro_nolives_05",
+   "en": "No, no, no! This can't be happening! Please tell me it's not happening!",
+   "ko": "안 돼, 안 돼, 안 돼! 이럴 순 없어! 제발 아니라고 해 줘!"
+  },
+  {
+   "id": "ang_outro_nolives_08",
+   "en": "Help me! Help me! Help me! You helpless idiot!",
+   "ko": "살려 줘! 살려 줘! 살려 줘! 이 무능한 멍청아!"
+  },
+  {
+   "id": "ang_outro_nolives_10",
+   "en": "No, no, no! This is terrible! This is too much to believe!",
+   "ko": "안 돼, 안 돼, 안 돼! 끔찍해! 도저히 믿을 수가 없어!"
+  },
+  {
+   "id": "ang_outro_nolives_11",
+   "en": "Oh my, what the heck do you call that? Words fail me! I'm speechless!",
+   "ko": "세상에, 이걸 대체 뭐라고 해야 해? 말이 안 나와! 할 말을 잃었어!"
+  },
+  {
+   "id": "ang_outro_nolives_12",
+   "en": "That's just pathetical! How could this happen? How?",
+   "ko": "한심하기 짝이 없어! 어떻게 이럴 수가? 어떻게?"
+  },
+  {
+   "id": "ang_outro_nolives_13",
+   "en": "That's about the worst! What in the world were you thinking?!",
+   "ko": "최악 중의 최악이야! 대체 무슨 생각이었어?!"
+  },
+  {
+   "id": "ang_outro_nolives_14",
+   "en": "Just put me out of my misery! I'm no good for anything anymore!",
+   "ko": "그냥 날 이 고통에서 끝내 줘! 난 이제 아무짝에도 쓸모없어!"
+  },
+  {
+   "id": "ang_outro_nolives_16",
+   "en": "Things have gone from best to worst! There's a big dark cloud over my movie!",
+   "ko": "최고에서 최악으로 떨어졌어! 내 영화에 먹구름이 잔뜩 꼈어!"
+  },
+  {
+   "id": "ang_outro_nolives_17",
+   "en": "I can't believe you blew it so bad! Do you have any idea how much it cost to film that scene?",
+   "ko": "이렇게 망치다니 믿을 수가 없어! 그 장면 찍는 데 얼마 든 줄 알아?"
+  },
+  {
+   "id": "ang_outro_nolives_18",
+   "en": "This is very disturbing! I don't know whether to have a nervous breakdown or a heart attack!",
+   "ko": "정말 심란해! 신경쇠약에 걸려야 할지 심장마비가 와야 할지 모르겠어!"
+  },
+  {
+   "id": "ang_outro_nolives_19",
+   "en": "Oh, this is too much! I can't grin! I can't bear it either!",
+   "ko": "아, 이건 너무해! 웃을 수도 없고! 참을 수도 없어!"
+  },
+  {
+   "id": "ang_outro_nolives_21",
+   "en": "I can't breathe! I feel dizzy! Quick! Somebody call a doctor!",
+   "ko": "숨을 못 쉬겠어! 어지러워! 빨리! 누가 의사 좀 불러 줘!"
+  },
+  {
+   "id": "ang_outro_nolives_23",
+   "en": "My greatest film is turning out to be my greatest flop!",
+   "ko": "내 최고의 영화가 최악의 망작이 되고 있어!"
+  },
+  {
+   "id": "ang_outro_nolives_24",
+   "en": "No, no, no, not this, not here, not now, not with my movie!",
+   "ko": "안 돼, 안 돼, 안 돼, 이건 아니야. 여기서, 지금, 내 영화로는 안 돼!"
+  },
+  {
+   "id": "ang_outro_nolives_25",
+   "en": "I'm perturbed to the heights of perturbitude! In fact, I'm very constipated!",
+   "ko": "불안이 하늘을 찌른다! 아니, 사실 지독한 변비야!"
+  },
+  {
+   "id": "ang_outro_nolives_26",
+   "en": "The horror! The horror! THE HORROR!",
+   "ko": "공포다! 공포다! 공포다!"
+  },
+  {
+   "id": "ang_outro_nolives_27",
+   "en": "What can I say? I'm doomed.",
+   "ko": "뭐라 하겠어? 난 끝장이야."
+  },
+  {
+   "id": "ang_outro_nolives_28",
+   "en": "Boy oh boy, I'm so screwed, it's not even funny!",
+   "ko": "이런 이런, 완전히 망했어. 웃기지도 않아!"
+  },
+  {
+   "id": "ang_outro_nolives_29",
+   "en": "You're supposed to deliver lethal blows to your enemies, not to my motion picture!",
+   "ko": "치명타는 적한테 날려야지, 내 영화에 날리면 어떡해!"
+  },
+  {
+   "id": "ang_outro_nolives_31",
+   "en": "I don't know what is worse, your performance or the scene you just massacred!",
+   "ko": "네 연기랑 네가 방금 학살한 장면 중 뭐가 더 끔찍한지 모르겠어!"
+  },
+  {
+   "id": "ang_outro_nolives_32",
+   "en": "If this keeps up, they're gonna fire me and turn the picture over to Alan Smithy!",
+   "ko": "계속 이러면 날 자르고 영화를 앨런 스미시한테 넘길 거야!"
+  },
+  {
+   "id": "ang_outro_nolives_33",
+   "en": "Not again! You were supposed to make it to the end of that scene!",
+   "ko": "또야! 그 장면 끝까지 살아남았어야지!"
+  },
+  {
+   "id": "ang_outro_nolives_36",
+   "en": "Instead, I'm crawling through the sewers of cinematic shame!",
+   "ko": "그 대신 난 영화계 수치의 하수구를 기어다니고 있어!"
+  },
+  {
+   "id": "ang_outro_nolives_39",
+   "en": "Oh, I'm here! See how I suffer for my art?",
+   "ko": "아, 나 여기 있어! 내가 예술을 위해 얼마나 고생하는지 봐!"
+  },
+  {
+   "id": "ang_outro_survival_4stars_01",
+   "en": "Hey, you can really put away the ninjas, as well as the free coffee!",
+   "ko": "야, 공짜 커피만큼이나 닌자도 잘 해치우는구나!"
+  },
+  {
+   "id": "ang_outro_survival_4stars_02",
+   "en": "Hey, you really got some moves! Now get on the set! We got movie to make!",
+   "ko": "야, 제법 움직일 줄 아는군! 이제 촬영장으로 가! 영화 찍어야지!"
+  },
+  {
+   "id": "ang_outro_survival_5stars_01",
+   "en": "You really showing your stuff beating up those ninjas?",
+   "ko": "닌자들을 두들겨 패면서 실력을 제대로 보여 주는군?"
+  },
+  {
+   "id": "ang_outro_survival_5stars_02",
+   "en": "Yowie! Now that's how you beat up some ninjas!",
+   "ko": "우와! 닌자는 그렇게 패는 거야!"
+  },
+  {
+   "id": "ang_outro_survival_less3_01",
+   "en": "Even after relieving bladder, that's the best you can do?",
+   "ko": "화장실까지 다녀와 놓고 그게 최선이야?"
+  },
+  {
+   "id": "ang_outro_survival_less3_02",
+   "en": "We're not even on the set, and that's all you got?",
+   "ko": "아직 촬영장에 가지도 않았는데 그게 다야?"
+  },
+  {
+   "id": "ang_pl_action",
+   "en": "Action!",
+   "ko": "액션!"
+  },
+  {
+   "id": "ang_pl_camera",
+   "en": "Camera!",
+   "ko": "카메라!"
+  },
+  {
+   "id": "ang_pl_cut",
+   "en": "CUT!",
+   "ko": "컷!"
+  },
+  {
+   "id": "ang_pl_cut_02",
+   "en": "Cut! You must try harder!",
+   "ko": "컷! 더 열심히 해!"
+  },
+  {
+   "id": "ang_pl_cut_03",
+   "en": "Cut! Rubbish!",
+   "ko": "컷! 엉망이야!"
+  },
+  {
+   "id": "ang_pl_cut_04",
+   "en": "Cut! You failed me for last time!",
+   "ko": "컷! 넌 마지막으로 날 실망시켰어!"
+  },
+  {
+   "id": "ang_pl_cut_06",
+   "en": "Cut! You wasting my film!",
+   "ko": "컷! 내 필름을 낭비하잖아!"
+  },
+  {
+   "id": "ang_pl_gen_10sec_01",
+   "en": "MOVE YOUR FAT ASS, YOU ONLY HAVE TEN SECONDS LEFT!",
+   "ko": "그 무거운 엉덩이 좀 움직여, 10초 남았어!"
+  },
+  {
+   "id": "ang_pl_gen_30sec_01",
+   "en": "Hurry up fast! I'd run out of film in 30 seconds!",
+   "ko": "빨리 서둘러! 30초 뒤면 필름이 바닥나!"
+  },
+  {
+   "id": "ang_pl_gen_30sec_02",
+   "en": "I'M RUNNING OUT OF FILM IN 30 SECONDS!",
+   "ko": "30초 뒤면 필름이 바닥난다고!"
+  },
+  {
+   "id": "ang_rep_ttc_cap_01",
+   "en": "Big Boy Captain has big heart and big body wrapped around it!",
+   "ko": "덩치 큰 캡틴은 마음도 크고, 그걸 감싼 몸도 커!"
+  },
+  {
+   "id": "ang_rep_ttc_cap_03",
+   "en": "Oh, Captain, you super! I'd hug you, but my arms just not long enough!",
+   "ko": "아, 캡틴, 최고야! 안아 주고 싶은데 팔이 안 닿아!"
+  },
+  {
+   "id": "ang_rep_ttc_chi_01",
+   "en": "That monkey killed me! Oh goodness!",
+   "ko": "저 원숭이 때문에 웃겨 죽겠어! 세상에!"
+  },
+  {
+   "id": "ang_rep_ttc_chi_03",
+   "en": "Oh, you mystery monkey keep up my good work",
+   "ko": "오, 수수께끼의 손오공, 내 훌륭한 연출 계속 이어 가!"
+  },
+  {
+   "id": "ang_rep_ttc_cho_01",
+   "en": "This guy is good. We're not paying that baby, are we? Hello? Hello?",
+   "ko": "이 녀석 잘하는군. 저 아기한테는 출연료 안 주는 거 맞지? 여보세요? 여보세요?"
+  },
+  {
+   "id": "ang_rep_ttc_cho_03",
+   "en": "See how good Chop is? He like mold in my hands.",
+   "ko": "촙이 얼마나 잘하는지 봤지? 내 손 안의 찰흙 같아."
+  },
+  {
+   "id": "ang_rep_ttc_luc_01",
+   "en": "Make me your hot potato, Lucy! Make it now!",
+   "ko": "날 네 뜨거운 감자로 삼아 줘, 루시! 지금 당장!"
+  },
+  {
+   "id": "ang_rep_ttc_luc_02",
+   "en": "Lucy be big star with action like that! Big, big star!",
+   "ko": "그런 액션이면 루시는 빅 스타가 될 거야! 아주 빅 스타!"
+  },
+  {
+   "id": "ang_rep_ttc_nin_01",
+   "en": "When Ninja and I practice this scene, I ask him, who is Ninja? Why is Ninja? Yes.",
+   "ko": "닌자랑 이 장면 연습할 때 내가 물었지. 닌자는 누구인가? 닌자는 왜인가? 그렇지."
+  },
+  {
+   "id": "ang_rep_ttc_nin_02",
+   "en": "When we practice this scene, Ninja's so good I don't see him!",
+   "ko": "이 장면 연습할 때 닌자가 너무 잘해서 보이지도 않았어!"
+  },
+  {
+   "id": "ang_rep_ttc_spa_02",
+   "en": "Can you believe every part of her? I wish I had more eyes.",
+   "ko": "저 몸매 믿어져? 눈이 더 있었으면 좋겠어."
+  },
+  {
+   "id": "ang_rep_ttc_spa_03",
+   "en": "Please don't forget me when you big star candy! Please? Pretty please?",
+   "ko": "빅 스타가 돼도 날 잊지 마, 캔디! 응? 제발?"
+  },
+  {
+   "id": "ang_rep_ttc_ste_02",
+   "en": "Look at me go! I move like electrocuted ferret!",
+   "ko": "내 움직임 봐! 감전된 족제비처럼 움직여!"
+  },
+  {
+   "id": "ang_rep_ttc_ste_03",
+   "en": "What girl no want me after they watch this? Only dead ones!",
+   "ko": "이걸 보고 날 안 원할 여자가 있을까? 죽은 여자뿐이지!"
+  },
+  {
+   "id": "ang_rep_ttc_xui_03",
+   "en": "Haha, that's my girl! As long as she keep winning.",
+   "ko": "하하, 역시 내 사람이야! 계속 이기는 한은 말이지."
+  },
+  {
+   "id": "ang_rep_ttg_02",
+   "en": "See that move they do? I told them to do that!",
+   "ko": "저 동작 봤어? 내가 하라고 한 거야!"
+  },
+  {
+   "id": "ang_rep_ttg_06",
+   "en": "Hey! I never said to do that! I did? Then it's so perfect!",
+   "ko": "야! 그렇게 하라고 한 적 없어! 내가 했어? 그럼 완벽하지!"
+  },
+  {
+   "id": "ang_rep_ttg_07",
+   "en": "Do what you are doing right now! See? They listen to everything I say!",
+   "ko": "지금 하는 거 그대로 해! 봤지? 내 말이라면 다 들어!"
+  },
+  {
+   "id": "ang_rep_ttg_09",
+   "en": "No, no, no! I cannot work with conditioners like this! Who do you think you know what you are doing here?",
+   "ko": "아니, 아니, 아니! 이런 조건에선 일 못 해! 다들 뭘 하는지 알기나 해?"
+  },
+  {
+   "id": "ang_rep_ttg_11",
+   "en": "Oh! Ow! Yes! Look out! Ouch! Stupid idiot.",
+   "ko": "오! 아! 그래! 조심해! 아야! 멍청이."
+  },
+  {
+   "id": "ang_rep_ttg_12",
+   "en": "Whatever you're doing, you did it! Uh, we did it! No, I did it! I did it all!",
+   "ko": "뭘 하든 네가 해냈어! 어, 우리가 해냈어! 아니, 내가 해냈어! 내가 다 했어!"
+  },
+  {
+   "id": "ang_rep_ttg_14",
+   "en": "She's like this poor water from my very, very talented eye. Makeup!",
+   "ko": "아주 아주 재능 있는 내 눈에서 이 가엾은 눈물이... 분장팀!"
+  },
+  {
+   "id": "ang_rep_ttg_16",
+   "en": "WOW! That actor knows his stuff! They are good! What's his name?",
+   "ko": "와! 저 배우 실력 좋은데! 잘하네! 이름이 뭐였지?"
+  },
+  {
+   "id": "ang_rep_ttg_17",
+   "en": "Did I say to do that?! Oh yes, yes I did! You want autograph?",
+   "ko": "내가 그렇게 하라고 했나?! 아, 그래, 했지! 사인해 줄까?"
+  },
+  {
+   "id": "ang_rep_ttg_20",
+   "en": "Good, good! But something missing, I think. Something naked.",
+   "ko": "좋아, 좋아! 그런데 뭔가 빠진 것 같아. 뭔가 벗은 거."
+  },
+  {
+   "id": "ang_rep_ttg_21",
+   "en": "Okay, this important scene because I hear me talk all over it!",
+   "ko": "좋아, 이건 중요한 장면이야. 내 목소리가 잔뜩 들어가거든!"
+  },
+  {
+   "id": "ang_rep_ttg_22",
+   "en": "I refuse to say anything until someone BRING ME MY COFFEE! Um... I'll be right back.",
+   "ko": "누가 내 커피를 가져오기 전엔 아무 말도 안 해! 음... 금방 올게."
+  },
+  {
+   "id": "ang_rep_ttg_23",
+   "en": "I'd like to thank all the following people for making this scene possible! Me! And the actor people, I guess.",
+   "ko": "이 장면을 가능하게 해 준 다음 분들께 감사드립니다! 저! 그리고 배우 분들도, 뭐."
+  },
+  {
+   "id": "ang_rep_ttg_26",
+   "en": "I'd like to dedicate this action sequence to any girl who want me! This one for you.",
+   "ko": "이 액션 장면을 날 원하는 모든 여자에게 바칩니다! 너를 위한 거야."
+  },
+  {
+   "id": "ang_rep_ttg_28",
+   "en": "This part of movie, he does that, and she does that, and they finish! Can I nap now?",
+   "ko": "이 부분은 그가 저걸 하고, 그녀가 저걸 하고, 끝나. 나 낮잠 자도 돼?"
+  },
+  {
+   "id": "ang_rep_ttg_29",
+   "en": "See how good the action is? Because when I say kick, they say who?",
+   "ko": "액션 좋지? 내가 '차!' 하면 다들 '누굴요?' 하거든!"
+  },
+  {
+   "id": "ang_rep_ttl_adv_01",
+   "en": "I remember being born, and the first thought I had was this scene here, and that it was very bright all of a sudden.",
+   "ko": "태어나던 순간이 기억나. 처음 든 생각이 바로 이 장면이었지. 갑자기 엄청 밝아졌거든."
+  },
+  {
+   "id": "ang_rep_ttl_adv_02",
+   "en": "I'm supposed to talk here, but I don't have anything to say. Nope. Nothing. Yep, nothing comes to mind. Hello?",
+   "ko": "여기서 말해야 하는데 할 말이 없어. 아니. 없어. 그래, 아무 생각도 안 나. 여보세요?"
+  },
+  {
+   "id": "ang_rep_ttl_din_02",
+   "en": "This scene went much better than last time, probably because he got full from eating those extras!",
+   "ko": "지난번보다 훨씬 잘됐어. 아마 그 녀석이 엑스트라를 먹고 배불러서겠지!"
+  },
+  {
+   "id": "ang_rep_ttl_for_01",
+   "en": "The trees in this scene signify power, the water signifies life, and the people signify overpaid actors who never listen to me!",
+   "ko": "이 장면의 나무는 힘, 물은 생명, 사람은 내 말을 절대 안 듣는 몸값 비싼 배우들을 뜻하지!"
+  },
+  {
+   "id": "ang_rep_ttl_kun_01",
+   "en": "This has nothing to do with the scene, but... I like ponies. No, I love ponies. Yeah.",
+   "ko": "장면이랑은 상관없는데... 난 조랑말이 좋아. 아니, 조랑말을 사랑해. 그래."
+  },
+  {
+   "id": "ang_rep_ttl_kun_02",
+   "en": "I make everyone drink lots and lots to make more realistic fighting!",
+   "ko": "더 실감 나는 싸움을 위해 다들 술을 엄청 마시게 했지!"
+  },
+  {
+   "id": "ang_rep_ttl_sci_01",
+   "en": "I hate directing robots! They never listen! And they lie!",
+   "ko": "로봇 연출은 정말 싫어! 말도 안 듣고! 거짓말도 해!"
+  },
+  {
+   "id": "ang_rep_ttl_sci_02",
+   "en": "You think this scene from the future, but it's only a replay, you idiot!",
+   "ko": "미래 장면인 줄 알았지? 그냥 리플레이야, 이 멍청아!"
+  },
+  {
+   "id": "ang_rep_ttl_sci_03",
+   "en": "One time, I was abducted by aliens! I still sit funny!",
+   "ko": "한번은 외계인한테 납치당했어! 아직도 앉는 게 불편해!"
+  },
+  {
+   "id": "ang_rep_ttl_tit_01",
+   "en": "These dummies look so real! And good actors too!",
+   "ko": "이 마네킹들 진짜 같아! 연기도 잘하고!"
+  },
+  {
+   "id": "ang_rep_ttl_tit_02",
+   "en": "I need long-armed lover so I can stand on front of boat while she holds my hips!",
+   "ko": "뱃머리에 서 있을 때 내 엉덩이를 잡아 줄 팔 긴 애인이 필요해!"
+  },
+  {
+   "id": "ang_rep_ttl_tit_03",
+   "en": "All that punching and kicking and maiming is just so romantic!",
+   "ko": "주먹질에 발길질에 팔다리 부러뜨리기까지, 정말 낭만적이야!"
+  },
+  {
+   "id": "ang_sto_statsc_lam_generic",
+   "en": "Oh, stupid round stomach! I hate you!",
+   "ko": "아, 이 멍청한 둥근 배! 정말 싫어!"
+  },
+  {
+   "id": "ang_sto_statsc_nin_generic_01",
+   "en": "Huh?",
+   "ko": "응?"
+  },
+  {
+   "id": "ang_sto_statsc_nin_generic_03",
+   "en": "I wish I had more eyes!",
+   "ko": "눈이 더 있었으면 좋겠어!"
+  },
+  {
+   "id": "ang_sto_statsc_spa_5star",
+   "en": "I've been a bad boy who needs spanking!",
+   "ko": "난 엉덩이 맞아야 하는 나쁜 아이였어!"
+  },
+  {
+   "id": "ang_sto_statsc_spa_generic_03",
+   "en": "I love you!",
+   "ko": "사랑해!"
+  },
+  {
+   "id": "ang_sto_statsc_ste_5star",
+   "en": "All good things come to those who get five stars! For instance, this muscular sausage!",
+   "ko": "좋은 건 다 별 다섯 개 받은 사람한테 오지! 예를 들면 이 근육질 소시지처럼!"
+  },
+  {
+   "id": "ang_sto_statsc_xui_01",
+   "en": "Yoo-hoo!",
+   "ko": "여기요!"
+  },
+  {
+   "id": "ang_ui_statsc_cap_02",
+   "en": "Oh, you like Big Man and Spandex, yes? I think I already know too much.",
+   "ko": "오, 덩치 큰 남자랑 쫄쫄이를 좋아하는구나? 이미 너무 많이 안 것 같군."
+  },
+  {
+   "id": "ang_ui_statsc_cap_03",
+   "en": "One ton captain, big star! I think I need a wide angle here.",
+   "ko": "원톤 캡틴, 빅 스타! 여긴 광각 렌즈가 필요하겠군."
+  },
+  {
+   "id": "ang_ui_statsc_cap_05",
+   "en": "You are now the fire in Captain's belly! Well, you and the beans.",
+   "ko": "이제 넌 캡틴 뱃속의 불꽃이야! 뭐, 너랑 콩이지."
+  },
+  {
+   "id": "ang_ui_statsc_chi_02",
+   "en": "Good choice in monkey, but check yourself for fleas afterwards, okay?",
+   "ko": "손오공을 고르다니 좋은 선택이야. 끝나면 벼룩 있는지 확인해, 알았지?"
+  },
+  {
+   "id": "ang_ui_statsc_chi_03",
+   "en": "Okay, Monkey, I let you act now, but no more practical jokes, okay? Why my coffee tastes like pee?",
+   "ko": "좋아, 손오공, 이제 연기하게 해 주지. 하지만 장난은 그만, 알았지? 내 커피에서 왜 오줌 맛이 나지?"
+  },
+  {
+   "id": "ang_ui_statsc_chi_05",
+   "en": "We'll see if any of the opponents can shock the monkey! SHOCK THE MONKEY!",
+   "ko": "누가 이 원숭이를 놀라게 할 수 있나 보자! 원숭이를 놀라게 해!"
+  },
+  {
+   "id": "ang_ui_statsc_chi_06",
+   "en": "MONKEY AROUND WITH MONKEY NOW!",
+   "ko": "이제 손오공이랑 원숭이 짓 해 봐!"
+  },
+  {
+   "id": "ang_ui_statsc_cho_01",
+   "en": "My brain tells me that was very respectable choice of chop!",
+   "ko": "내 두뇌가 말하길, 촙은 아주 훌륭한 선택이야!"
+  },
+  {
+   "id": "ang_ui_statsc_cho_04",
+   "en": "Make the world bow to chop till they grow hunch!",
+   "ko": "온 세상이 허리가 굽을 때까지 촙에게 절하게 만들어!"
+  },
+  {
+   "id": "ang_ui_statsc_cho_06",
+   "en": "Make Chop suey out of them, Chop! What's suey?",
+   "ko": "놈들을 촙수이로 만들어 버려, 촙! 근데 수이가 뭐야?"
+  },
+  {
+   "id": "ang_ui_statsc_lam_04",
+   "en": "He may be old, but he's not young!",
+   "ko": "늙었을지는 몰라도 젊지는 않아!"
+  },
+  {
+   "id": "ang_ui_statsc_luc_01",
+   "en": "Lucy come to me before scene and say, what my motivation, Ting? And I say, try not to bleed.",
+   "ko": "촬영 전에 루시가 와서 묻더군. '내 연기 동기가 뭐야, 팅?' 그래서 말했지. '피 흘리지 않기.'"
+  },
+  {
+   "id": "ang_ui_statsc_luc_03",
+   "en": "Lucy is the cream of many crops!",
+   "ko": "루시는 최고 중의 최고야!"
+  },
+  {
+   "id": "ang_ui_statsc_luc_04",
+   "en": "Ooh, Lucy will break all others like Grandfather's hip!",
+   "ko": "오, 루시가 다른 놈들을 할아버지 엉덩이뼈처럼 부숴 버릴 거야!"
+  },
+  {
+   "id": "ang_ui_statsc_luc_05",
+   "en": "You lucky you picked Lucy, or she would have blocked your knockoff!",
+   "ko": "루시를 골라서 다행이야. 안 그랬으면 루시가 널 때려눕혔을걸!"
+  },
+  {
+   "id": "ang_ui_statsc_luc_06",
+   "en": "Lucy gonna show everyone that Iron is part of Unhealthy Diet! So is tripe!",
+   "ko": "루시가 쇠가 건강에 나쁜 식단이라는 걸 보여 줄 거야! 곱창도!"
+  },
+  {
+   "id": "ang_ui_statsc_nin_01",
+   "en": "Oh, Ninja! I'm gonna make you one big famous person!",
+   "ko": "오, 닌자! 널 아주 유명한 사람으로 만들어 주지!"
+  },
+  {
+   "id": "ang_ui_statsc_nin_02",
+   "en": "That ninja is going to win Best Ninja Award! I just know it!",
+   "ko": "저 닌자는 최우수 닌자상을 탈 거야! 딱 보면 알아!"
+  },
+  {
+   "id": "ang_ui_statsc_nin_03",
+   "en": "Ninja for hire is hired!",
+   "ko": "청부 닌자, 고용 완료!"
+  },
+  {
+   "id": "ang_ui_statsc_nin_04",
+   "en": "This ninja brought to you by Ninja Deodorant, because ninjas sweat too!",
+   "ko": "이 닌자는 닌자 데오드란트가 협찬합니다. 닌자도 땀을 흘리니까요!"
+  },
+  {
+   "id": "ang_ui_statsc_nin_05",
+   "en": "Who cares about the dragon? Enter the ninja!",
+   "ko": "용이 무슨 상관이야? 닌자가 나가신다!"
+  },
+  {
+   "id": "ang_ui_statsc_spa_02",
+   "en": "Thank you, Candy! Oh, thank you!",
+   "ko": "고마워, 캔디! 아, 고마워!"
+  },
+  {
+   "id": "ang_ui_statsc_spa_05",
+   "en": "You pick candy, you deserve handfuls of my love!",
+   "ko": "캔디를 고르다니, 내 사랑을 한 아름 받을 자격이 있어!"
+  },
+  {
+   "id": "ang_ui_statsc_ste_02",
+   "en": "Bestest actor award smell is in my air!",
+   "ko": "최우수 배우상 냄새가 내 공기 중에 퍼진다!"
+  },
+  {
+   "id": "ang_ui_statsc_ste_04",
+   "en": "I would have picked me too!",
+   "ko": "나라도 날 골랐을 거야!"
+  },
+  {
+   "id": "ang_ui_statsc_ste_05",
+   "en": "From now on, everything I do wrong is your fault! Let's go!",
+   "ko": "이제부터 내가 실수하는 건 다 네 탓이야! 가자!"
+  },
+  {
+   "id": "ang_ui_statsc_xui_03",
+   "en": "Your choice of sweet and sour is chosen!",
+   "ko": "새콤달콤 쉬탄을 선택했군!"
+  },
+  {
+   "id": "ang_ui_statsc_xui_04",
+   "en": "All hail the Princess of Punchy! You grow, girl!",
+   "ko": "펀치의 공주님 만세! 멋지다, 아가씨!"
+  },
+  {
+   "id": "ang_ui_statst_tm1_01",
+   "en": "Jade team like a flock of bird, with weapons, and arms, and no beaks either!",
+   "ko": "비취 팀은 새 떼 같아. 무기도 있고, 팔도 있고, 부리는 없지만!"
+  },
+  {
+   "id": "ang_ui_statst_tm2_01",
+   "en": "Crimson Team, you just wet my whistle!",
+   "ko": "진홍 팀, 내 목을 축여 주는군!"
+  },
+  {
+   "id": "ang_ui_statst_tm2_02",
+   "en": "Get ready and quick now! Here comes Crimson Team 100%!",
+   "ko": "준비해, 빨리! 진홍 팀이 100% 나가신다!"
+  },
+  {
+   "id": "ang_ui_statst_tm2_03",
+   "en": "Crimson Team gonna mess you up and leave you made-less!",
+   "ko": "진홍 팀이 널 엉망으로 만들어서 만신창이로 남겨 줄 거야!"
+  },
+  {
+   "id": "ang_ui_statst_tm3_01",
+   "en": "The Golden Team has won! Every one of them!",
+   "ko": "황금 팀이 이겼다! 전원 다!"
+  },
+  {
+   "id": "ang_ui_statst_tm3_02",
+   "en": "Golden team gonna fight good and help clean up after right?",
+   "ko": "황금 팀은 잘 싸우고 끝나면 정리도 도와줄 거지?"
+  },
+  {
+   "id": "ang_ui_statst_tm3_03",
+   "en": "And now, one pack of deadly thespians! The Golden Team!",
+   "ko": "자, 이제 치명적인 배우 군단! 황금 팀이다!"
+  },
+  {
+   "id": "ang_ui_ttg_01",
+   "en": "Why are you so important that you keep me waiting?",
+   "ko": "네가 얼마나 대단하길래 날 기다리게 해?"
+  },
+  {
+   "id": "ang_ui_ttg_02",
+   "en": "Hey you molasses, why so slow?",
+   "ko": "야, 이 굼벵이야, 왜 이렇게 느려?"
+  },
+  {
+   "id": "ang_ui_ttg_03",
+   "en": "Hello? You still there? Or maybe you're just not so bright.",
+   "ko": "여보세요? 아직 거기 있어? 아니면 머리가 좀 나쁜 건가."
+  },
+  {
+   "id": "ang_ui_ttg_04",
+   "en": "Hey, idiot! Slap yourself on me and let's go!",
+   "ko": "야, 멍청아! 정신 좀 차리고 가자!"
+  },
+  {
+   "id": "ang_ui_ttg_08",
+   "en": "Anybody home there? Yoo-hoo!",
+   "ko": "거기 아무도 없어? 여기요!"
+  },
+  {
+   "id": "ang_ui_ttg_09",
+   "en": "We make action movie here, not boring silent drama for dead people!",
+   "ko": "우린 액션 영화를 찍는 거야, 죽은 사람용 지루한 무성 드라마가 아니라고!"
+  },
+  {
+   "id": "ang_ui_ttg_10",
+   "en": "This is no waiting game, stupid!",
+   "ko": "이건 기다리는 게임이 아니야, 멍청아!"
+  },
+  {
+   "id": "ang_ui_ttg_11",
+   "en": "You waiting for the cow to come home or something?",
+   "ko": "소가 집에 올 때까지 기다리는 거야, 뭐야?"
+  },
+  {
+   "id": "ang_ui_ttg_12",
+   "en": "You think I got all day or something? What makes you so special?",
+   "ko": "내가 하루 종일 시간이 있는 줄 알아? 네가 뭐 그리 특별한데?"
+  },
+  {
+   "id": "ang_ui_ttg_14",
+   "en": "Yeah, you're definitely stupid or something. Just hurry up, okay?",
+   "ko": "그래, 넌 확실히 멍청하거나 뭐 그런가 봐. 빨리 좀 해, 알았지?"
+  },
+  {
+   "id": "ang_ui_ttg_15",
+   "en": "Maybe they fell asleep or something!",
+   "ko": "잠들었나 보지!"
+  },
+  {
+   "id": "ang_ui_ttg_16",
+   "en": "How hard is it to push a button? Oh my gosh!",
+   "ko": "버튼 하나 누르는 게 그렇게 어려워? 세상에!"
+  },
+  {
+   "id": "ang_ui_ttg_17",
+   "en": "Don't make me hire someone to punch you!",
+   "ko": "누굴 고용해서 널 때리게 만들지 마!"
+  },
+  {
+   "id": "ang_ui_ttg_18",
+   "en": "Where you take me, White Turtle?",
+   "ko": "날 어디로 데려가는 거야, 하얀 거북아?"
+  },
+  {
+   "id": "ang_ui_ttg_20",
+   "en": "I think I'm talking to myself here!",
+   "ko": "나 혼자 떠들고 있는 것 같군!"
+  },
+  {
+   "id": "ang_ui_ttg_selectc_01",
+   "en": "That's what I was going to pick, but I'm still smarter!",
+   "ko": "나도 그거 고르려고 했는데! 그래도 내가 더 똑똑해!"
+  },
+  {
+   "id": "ang_ui_ttg_selectc_03",
+   "en": "Good pick, but just remember who the director is here.",
+   "ko": "좋은 선택이야. 하지만 여기 감독이 누군지는 잊지 마."
+  },
+  {
+   "id": "ang_ui_ttg_selectc_04",
+   "en": "Oh, I got goosebumps about this one! Oh wait, that's just a rash!",
+   "ko": "오, 이거 소름 돋는데! 아, 잠깐, 그냥 두드러기네!"
+  },
+  {
+   "id": "ang_ui_ttg_selectc_05",
+   "en": "Now is the time to make movie history, for sure!",
+   "ko": "지금이야말로 영화사에 남을 때야, 확실히!"
+  },
+  {
+   "id": "ang_unlock_cap_01",
+   "en": "You now get to play with one ton of fighting power!",
+   "ko": "이제 1톤짜리 전투력을 쓸 수 있어!"
+  },
+  {
+   "id": "ang_unlock_gen_01",
+   "en": "Woohoo! Unlock city!",
+   "ko": "우후! 해제 대잔치!"
+  },
+  {
+   "id": "ang_unlock_gen_02",
+   "en": "You an unlocking fool!",
+   "ko": "해제에 미쳤구나!"
+  },
+  {
+   "id": "ang_unlock_gen_03",
+   "en": "THAT'S SOME SWEET UNLOCKING!",
+   "ko": "아주 달콤한 해제야!"
+  },
+  {
+   "id": "ang_unlock_gen_05",
+   "en": "unlocked",
+   "ko": "해제됐다"
+  },
+  {
+   "id": "ang_unlock_gen_06",
+   "en": "mysteries of the unlocked",
+   "ko": "해제의 신비"
+  },
+  {
+   "id": "ang_unlock_gen_07",
+   "en": "Up, up, and unlock!",
+   "ko": "위로, 위로, 해제!"
+  },
+  {
+   "id": "ang_unlock_gen_10",
+   "en": "That's awesome!",
+   "ko": "끝내준다!"
+  },
+  {
+   "id": "ang_unlock_gen_11",
+   "en": "Great!",
+   "ko": "좋아!"
+  },
+  {
+   "id": "ang_unlock_gen_12",
+   "en": "FANTASTICAL!",
+   "ko": "환상적이야!"
+  },
+  {
+   "id": "ang_unlock_gen_15",
+   "en": "You're the best in the whole world!",
+   "ko": "넌 세상에서 최고야!"
+  },
+  {
+   "id": "ang_unlock_gen_16",
+   "en": "You as good as me!",
+   "ko": "나만큼 잘하는군!"
+  },
+  {
+   "id": "ang_unlock_gen_17",
+   "en": "UNBELIEVABLE!",
+   "ko": "믿을 수 없어!"
+  },
+  {
+   "id": "ang_unlock_gen_18",
+   "en": "unconventional",
+   "ko": "파격적이야"
+  },
+  {
+   "id": "ang_unlock_spa_01",
+   "en": "Now I get to play with candy! I mean, you do!",
+   "ko": "이제 캔디랑 놀 수 있다! 아니, 네가 말이야!"
+  },
+  {
+   "id": "ang_unlock_ste_03",
+   "en": "Now you get to play with me! We all excited!",
+   "ko": "이제 나랑 놀 수 있어! 다들 신났지!"
+  },
+  {
+   "id": "ang_unlock_var_01",
+   "en": "VARIETY!",
+   "ko": "버라이어티!"
+  },
+  {
+   "id": "ang_unlock_var_02",
+   "en": "That's me, boy!",
+   "ko": "그게 나야!"
+  },
+  {
+   "id": "ang_unlock_var_05",
+   "en": "Yeah, baby!",
+   "ko": "좋았어, 자기!"
+  },
+  {
+   "id": "ang_unlock_var_06",
+   "en": "WORK IT!",
+   "ko": "보여 줘!"
+  },
+  {
+   "id": "ang_unlock_var_08",
+   "en": "ULTIMATE BATTLE!",
+   "ko": "최후의 결전!"
+  },
+  {
+   "id": "ang_unlock_var_09",
+   "en": "OH SEXY!",
+   "ko": "오, 섹시해!"
+  },
+  {
+   "id": "ang_unlock_var_10",
+   "en": "All about you!",
+   "ko": "너만을 위한 거야!"
+  },
+  {
+   "id": "ang_unlock_var_11",
+   "en": "YOU GO!",
+   "ko": "가 보자고!"
+  },
+  {
+   "id": "ang_unlock_var_13",
+   "en": "FILMATRATION!",
+   "ko": "필름 대잔치!"
+  },
+  {
+   "id": "ang_var_statsc_chi_01",
+   "en": "You good, monkey, but with a little waxing, you could be teen heart-throbbing! Hello? Who there?",
+   "ko": "잘하는구나, 손오공. 털만 좀 밀면 십 대들의 우상이 되겠어! 여보세요? 누구야?"
+  },
+  {
+   "id": "ang_var_statsc_chi_03",
+   "en": "What is going on around here, Monkey? Can you tell me that? What? Again? Oh, why don't they just leave me alone?",
+   "ko": "여기서 대체 무슨 일이야, 손오공? 말 좀 해 봐! 뭐? 또야? 아, 날 좀 내버려 두면 안 돼?"
+  },
+  {
+   "id": "ang_var_statsc_luc",
+   "en": "Whatever you're bending, I be looking and loving and looking and thinking and dreaming and doing all the things and I'm just talking.",
+   "ko": "네가 뭘 구부리든 난 보고, 좋아하고, 보고, 생각하고, 꿈꾸고, 온갖 걸 다 하면서... 그냥 말만 하는 거야."
+  },
+  {
+   "id": "ang_var_statsc_nin",
+   "en": "Oh Ninja, you make me feel like woman.",
+   "ko": "오, 닌자, 네 덕분에 여자가 된 기분이야."
+  },
+  {
+   "id": "ang_var_statsc_ste",
+   "en": "YOU FIGHT ALMOST AS GOOD AS ME AND MY GIGAMUS SAUSAGE OF ENVY!",
+   "ko": "나랑 내 거대한 질투의 소시지만큼 잘 싸우는구나!"
+  }
+ ]
+}

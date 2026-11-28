@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "authored_by": "parent_localization_worker",
+  "purpose": "Three distinct generic score-category wording proposals, including one intentional source-label retention. No image edit.",
+  "inputs": [
+    {
+      "path": "work/hud_graphics_consumer_context_001/context.json",
+      "sha256": "60cab62dd25de77e8d2f27e7bda6cb1125560c6d2ae778f45a169a8681b8bbe4"
+    },
+    {
+      "path": "work/hud_graphics_consumer_context_addendum_001/evidence.json",
+      "sha256": "8f3dc89ce476d01b201c568b03e746e5b4026af761ea550243dbb7d1f7e0737d"
+    },
+    {
+      "path": "work/hud_graphics_consumer_context_addendum_002/evidence.json",
+      "sha256": "978feb243cf43d1a77f2e9465f75b7067da6589bd948135997f04e19eb9786fb"
+    },
+    {
+      "path": "work/ko_kill_semantics_context_001/evidence.json",
+      "sha256": "36ff5b134cdda9744bc3760802c86ef530f344e989507106b3d504c47c7cf295"
+    },
+    {
+      "path": "work/ko_kill_semantics_context_001/REPORT.md",
+      "sha256": "37e98e5cda2cd66dfc745cc6e91b1a6b602e6a4199ff6b23519dc18e398455c0"
+    },
+    {
+      "path": "workspace/text/reports/draft_worklist_017.json",
+      "sha256": "85298eac111c6227e3f2066fbfb5e56ac615aacf2efd721006f47755bee70ec8"
+    },
+    {
+      "path": "workspace/text/translation/hud_action_score_authored_001.json",
+      "sha256": "67d9bc0373fb319948cad997823a7245b16e13c82e3f23975ff1aa0ebc53fc45"
+    }
+  ],
+  "entries": [
+    {
+      "id": "hud-ko-kill-001:hud_ko",
+      "texture_name": "hud_ko",
+      "source_text_transcription": "KO",
+      "draft_text": "KO",
+      "text_changed": false,
+      "context": "Retain the recognizable source category. It is an action-score grouping, not a proven lost-life or permanent-elimination count. Current STAT_NUM_KNOCKDOWN_POINTS uses K.O. 점수; punctuation is not copied into the graphic. Source text is intentionally unchanged, so this row is not counted as a newly Koreanized pixel asset.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 70,
+        "name": "hud_ko",
+        "struct_offset": 1702708,
+        "struct_size": 2140,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 64,
+        "height": 32,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 2048,
+        "struct_sha256": "4ccee1ff5a7c5f870ddebefe917b0477fbeb912147b7820e90d5acd114b8d912",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_070_hud_ko.png",
+        "pixel_sha256": "2b3a3f7f7f8ef600fefba8df42e4fbc6757e6530368a3c9373cd9e37b9d38b28",
+        "rgba_sha256": "05c0be8b8e2c77cc4aab685f9c20a6579f8fe822994307d28209c04cd10c1d51"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_070_hud_ko.png",
+      "source_png_sha256": "1763e8625fb450939c01018a24ab6d60e4b3ddf1403c3a8572aa9072828a35f5",
+      "source_visual_review": "Parent localization worker individually viewed the exact decoded source PNG during this resumed phase, not a runtime image.",
+      "selection_records": [
+        {
+          "table": "alphabet47",
+          "record": {
+            "index": 30,
+            "token": "k",
+            "texture": "hud_ko",
+            "evidence": {
+              "va": "0x35d788",
+              "file_offset": 3470792,
+              "size": 40,
+              "raw_hex": "6b000000ac492e00000000400000803f00000000000000000000803f0000803f0000000000000000",
+              "sha256": "5f2836aa07ec8b6c8d224da158116ec85a3ba711f7d3cccf12d834ee393a1cb6"
+            },
+            "width_units": 2.0,
+            "height_units": 1.0
+          }
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-ko-kill-001:hud_kill",
+      "texture_name": "hud_kill",
+      "source_text_transcription": "KILL",
+      "draft_text": "킬",
+      "text_changed": true,
+      "context": "Short arcade-category transliteration, kept distinct from KO. Events11 and12 share this graphic despite the unnamed indirect-credit subtype. Do not add a specific life-loss, final elimination or victim-count definition. Current statistics use 처치 점수 and 죽인 수; this is a reviewable label-style candidate, not an approved global terminology change.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 36,
+        "name": "hud_kill",
+        "struct_offset": 772660,
+        "struct_size": 4188,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 128,
+        "height": 32,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 4096,
+        "struct_sha256": "521d086b8f75aad4a25d4e173419fb75da56127bd1f75406ee0fd13c7c576bf0",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_036_hud_kill.png",
+        "pixel_sha256": "874ee8dc9050c33da3ff3ef8549aa94ad7358ca77977ceec101e2a0ff32ca133",
+        "rgba_sha256": "29f586a27b48c3441c09783e304a74e7d958b8bff8e1952e7ea645ebf88a3792"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_036_hud_kill.png",
+      "source_png_sha256": "f543ba314cc846294f295f6680f8cb5a193b10327ee8b4d0b109b14f0613d7b0",
+      "source_visual_review": "Parent localization worker individually viewed the exact decoded source PNG during this resumed phase, not a runtime image.",
+      "selection_records": [
+        {
+          "table": "alphabet47",
+          "record": {
+            "index": 31,
+            "token": "K",
+            "texture": "hud_kill",
+            "evidence": {
+              "va": "0x35d7b0",
+              "file_offset": 3470832,
+              "size": 40,
+              "raw_hex": "4b000000a0492e00000080400000803f00000000000000000000803f0000803f0000000000000000",
+              "sha256": "6530535d5ce5713b811893c914cbdf40588319527b7d0a1df729facde6fe1a4a"
+            },
+            "width_units": 4.0,
+            "height_units": 1.0
+          }
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    },
+    {
+      "id": "hud-ko-kill-001:hud_super_kill",
+      "texture_name": "hud_super_kill",
+      "source_text_transcription": "SUPER KILL!!!",
+      "draft_text": "슈퍼 킬!!!",
+      "text_changed": true,
+      "context": "Retain the special outcome name and emphasis, distinct from KILL and from the manual player-command term 필살기. Do not claim every popup requires a Super Attack, zero energy, fixed double points or an exact recipient identity.",
+      "source_asset": {
+        "container": "global_en.group",
+        "member": "global_en.txd",
+        "member_index": 0,
+        "member_offset": 4096,
+        "iso_offset": 230107136,
+        "size": 1772712,
+        "sha256": "07b06f2876aa6841adcbc7c6dca2e8a4d0fd49870b3385ba1590d8cf414fb194",
+        "extension": ".txd"
+      },
+      "texture": {
+        "asset_index": 58,
+        "texture_ordinal": 37,
+        "name": "hud_super_kill",
+        "struct_offset": 776884,
+        "struct_size": 8284,
+        "platform": 5,
+        "rw_format": 1280,
+        "has_alpha": 1,
+        "unknown": 0,
+        "width": 256,
+        "height": 32,
+        "depth": 32,
+        "mip_levels": 1,
+        "type": 4,
+        "xbox_format": 15,
+        "pixel_size": 8192,
+        "struct_sha256": "4b68015951b0a5fba2cc087fd04fa36171a5fa93b74edc5be6c130f5235c4fe2",
+        "status": "decoded_not_visually_inspected",
+        "png": "decoded/058_037_hud_super_kill.png",
+        "pixel_sha256": "51dc55a37d4c3a86ac30f349934f284870ad311a81fd3ce37afc6ead4081e93d",
+        "rgba_sha256": "80fb49ad840f08805de6059471d840dbc9f07ee34f125e05296eec2b57dd082e"
+      },
+      "source_png": "work/graphics_text_population_002/decoded/058_037_hud_super_kill.png",
+      "source_png_sha256": "6e85a1e3a48fa73887912964db5dc2c1e03b291635d71aa8ef56776649c05d0f",
+      "source_visual_review": "Parent localization worker individually viewed the exact decoded source PNG during this resumed phase, not a runtime image.",
+      "selection_records": [
+        {
+          "table": "alphabet47",
+          "record": {
+            "index": 27,
+            "token": "S",
+            "texture": "hud_super_kill",
+            "evidence": {
+              "va": "0x35d710",
+              "file_offset": 3470672,
+              "size": 40,
+              "raw_hex": "53000000b44a2e00000000410000803f00000000000000000000803f0000803f0000000000000000",
+              "sha256": "dac9b8812e3634532f107ef06e683ce9caf58aeddd78c0be48a58db593dee5ad"
+            },
+            "width_units": 8.0,
+            "height_units": 1.0
+          }
+        },
+        {
+          "table": "feedback7",
+          "record": {
+            "enum": 6,
+            "texture": "hud_super_kill",
+            "evidence": {
+              "va": "0x2d8368",
+              "file_offset": 2922216,
+              "size": 12,
+              "raw_hex": "b44a2e000000c04300004042",
+              "sha256": "b5da917a839d6b4865ab8b91b6d194d7732d57795f353fb08d69a0552ddc97cc"
+            }
+          }
+        }
+      ],
+      "state": "individually_authored_unreviewed_working_proposal",
+      "human_approval": false,
+      "selected_for_build": false,
+      "distribution_eligible": false
+    }
+  ],
+  "human_approval": false,
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "limits": [
+    "TRIPLE is a source capped category for count greater than two, not a guarantee of exactly three simultaneous victims.",
+    "Numbered KO COMBO is a separate cumulative five-step counter, not recent action-history combo.",
+    "SUPER KILL appears in both alphabet score-popup and feedback tables; shared-source pixel change affects both.",
+    "Corrected source branch: energy-depletion check in198850 applies to the special target branch, not universally to ordinary SUPER KILL feedback.",
+    "킬/슈퍼 킬 are proposed arcade-label loanwords; existing statistics wording is retained unchanged and human term/style judgment remains open.",
+    "No named credit subtype, final elimination rule, fixed points, specific controller input, rendering, replacement, runtime or release approval is inferred."
+  ]
+}

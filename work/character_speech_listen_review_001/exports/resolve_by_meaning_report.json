@@ -1,0 +1,36 @@
+{
+ "changed": [
+  "cap_bat_statsc_09",
+  "chi_cha_statsc_01",
+  "cho_bat_statsc_03",
+  "cho_bat_statsc_06",
+  "cho_bat_statsc_08",
+  "cho_bat_statst_03",
+  "cho_bat_statst_05",
+  "cho_cha_statsc_04",
+  "cho_cha_statst_04",
+  "cho_shorttaunt_01",
+  "cho_shorttaunt_07",
+  "lam_bat_statst_05",
+  "lam_cha_statst_03",
+  "lam_shorttaunt_06",
+  "luc_cha_statst_04",
+  "luc_sto_statsc_4star_02",
+  "nin_shorttaunt_05",
+  "nin_ui_bio",
+  "spa_bat_statst_10",
+  "spa_longtaunt_01",
+  "ste_bat_statsc_02",
+  "ste_bat_statst_09",
+  "xui_bat_statsc_02",
+  "xui_bat_statsc_04",
+  "xui_bat_statst_08",
+  "xui_longtaunt_01"
+ ],
+ "confirmed": [],
+ "counts": {
+  "changed": 26,
+  "confirmed": 0,
+  "check_left": 0
+ }
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "draft_id": "compact-ui-draft-001",
+  "purpose": "28_compact_UI_wording_proposals",
+  "source_baseline": "workspace/text/source/global_en_strings.json",
+  "source_baseline_sha256": "96b91e6ff7ed23badcce6ec275e83284fa0bd3517dae1e3662432cbdcc5ea149",
+  "context_package": "workspace/text/reports/compact_ui_001/context.json",
+  "entries": [
+    {
+      "id": "global_en:IDS_BUTTON_START",
+      "draft_text": "시작"
+    },
+    {
+      "id": "global_en:IDS_BUTTON_PLAY",
+      "draft_text": "플레이"
+    },
+    {
+      "id": "global_en:IDS_BUTTON_PLAY_FILM",
+      "draft_text": "영상 재생"
+    },
+    {
+      "id": "global_en:IDS_CHAR_TITLE_SINGLE",
+      "draft_text": "캐릭터 선택"
+    },
+    {
+      "id": "global_en:IDS_CHAR_TITLE_CPU",
+      "draft_text": "CPU 선택"
+    },
+    {
+      "id": "global_en:IDS_BOOL_TRUE",
+      "draft_text": "예"
+    },
+    {
+      "id": "global_en:IDS_BOOL_FALSE",
+      "draft_text": "아니요"
+    },
+    {
+      "id": "global_en:COMBAT_RULE_SCORE",
+      "draft_text": "죽인 수"
+    },
+    {
+      "id": "global_en:COMBAT_RULE_TAKES",
+      "draft_text": "생명 뺏기"
+    },
+    {
+      "id": "global_en:COMBAT_RULE_MOJO",
+      "draft_text": "모조"
+    },
+    {
+      "id": "global_en:COMBAT_RULE_POINTS",
+      "draft_text": "멋진 장면"
+    },
+    {
+      "id": "global_en:COMBAT_RULE_WOODEN_MAN",
+      "draft_text": "목각 인형"
+    },
+    {
+      "id": "global_en:COMBAT_RULE_SUDDEN_DEATH",
+      "draft_text": "서든 데스"
+    },
+    {
+      "id": "global_en:GAME_SPEED_VV_SLOW",
+      "draft_text": "매우 느림"
+    },
+    {
+      "id": "global_en:GAME_SPEED_V_SLOW",
+      "draft_text": "느림"
+    },
+    {
+      "id": "global_en:GAME_SPEED_SLOW",
+      "draft_text": "조금 느림"
+    },
+    {
+      "id": "global_en:GAME_SPEED_NORMAL",
+      "draft_text": "보통"
+    },
+    {
+      "id": "global_en:GAME_SPEED_FAST",
+      "draft_text": "조금 빠름"
+    },
+    {
+      "id": "global_en:GAME_SPEED_V_FAST",
+      "draft_text": "빠름"
+    },
+    {
+      "id": "global_en:GAME_SPEED_VV_FAST",
+      "draft_text": "매우 빠름"
+    },
+    {
+      "id": "global_en:PLAYER_DIFFICULTY_EASY",
+      "draft_text": "<0.8>쉬움"
+    },
+    {
+      "id": "global_en:PLAYER_DIFFICULTY_MEDIUM",
+      "draft_text": "<0.8>보통"
+    },
+    {
+      "id": "global_en:PLAYER_DIFFICULTY_HARD",
+      "draft_text": "<0.8>어려움"
+    },
+    {
+      "id": "global_en:IDS_LOADING",
+      "draft_text": "불러오는 중, 준비해라"
+    },
+    {
+      "id": "global_en:IDS_LOADING_READY",
+      "draft_text": "준비 끝, 싸워라"
+    },
+    {
+      "id": "global_en:IDS_LOADING_READY_REPLAY",
+      "draft_text": "준비 끝, 싸움을 감상해라"
+    },
+    {
+      "id": "global_en:IDS_LOADING_UNLOAD",
+      "draft_text": "정리하는 중, 준비 풀어라"
+    },
+    {
+      "id": "global_en:IDS_LOADING_TITLE",
+      "draft_text": "준비해라"
+    }
+  ],
+  "state": "in_progress_unapproved",
+  "human_approval": "not_received",
+  "independent_review": "pending",
+  "selected_for_build": false,
+  "distribution_eligible": false,
+  "runtime_verified": false
+}

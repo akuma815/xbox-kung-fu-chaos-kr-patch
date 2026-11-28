@@ -1,0 +1,330 @@
+"""Independent file-only ORNATE003 verifier. Never imports/runs the candidate builder.
+Pillow is used only for PNG reading, pixel regions, and the declared FreeType rasterizer.
+BC3, ABC, RW chunk, byte-allowlist and normalized support checks are implemented here.
+"""
+from pathlib import Path
+from fractions import Fraction
+import argparse, bisect, hashlib, io, json, math, struct, sys, time
+sys.dont_write_bytecode = True
+from PIL import Image, ImageDraw, ImageFont
+from fontTools.ttLib import TTFont
+HERE=Path(__file__).resolve().parent
+ROOT=HERE.parents[1]
+ASSET=ROOT/'work/ornate_expanded_candidate_003/assets'
+BASE=ROOT/'work/font_expanded_candidates_002/ornate'
+AUDIT_SHA='75f1b5bfcb8018eb3c34deccdc0f16329eec223a3f4a75e574783c98312a3900'
+checks=[]
+def check(condition,label):
+    if not condition: raise AssertionError(label)
+    checks.append(label)
+def digest(b): return hashlib.sha256(b).hexdigest()
+def hashfile(p):
+    h=hashlib.sha256()
+    with p.open('rb') as f:
+        for b in iter(lambda:f.read(8*1024*1024),b''):h.update(b)
+    return h.hexdigest()
+def readjson(p):return json.loads(p.read_text(encoding='utf-8'))
+def unpack(fmt,b,o=0):return struct.unpack_from(fmt,b,o)
+def reject(f,label):
+    try:f()
+    except (ValueError,AssertionError,struct.error):checks.append(label);return
+    raise AssertionError('Did not reject '+label)
+def rw_chunks(b,start,end):
+    if not 0<=start<=end<=len(b):raise ValueError('Invalid chunk container')
+    result=[]
+    while start<end:
+        if end-start<12:raise ValueError('Truncated RW header')
+        k,n,v=unpack('<III',b,start);stop=start+12+n
+        if stop>end:raise ValueError('RW chunk exceeds parent')
+        result.append((k,start,stop,v));start=stop
+    return result
+def dictionary(b):
+    top=rw_chunks(b,0,len(b))
+    if len(top)!=1 or top[0][0]!=22:raise ValueError('Not a single TXD dictionary')
+    children=rw_chunks(b,12,len(b))
+    if children[0][0]!=1 or children[0][2]-children[0][1]!=16 or children[-1][0]!=3:raise ValueError('TXD children')
+    n=unpack('<H',b,24)[0]
+    tex=[b[a:z] for k,a,z,v in children if k==21]
+    if n!=len(tex):raise ValueError('Texture count disagreement')
+    return tex,children,top[0][3]
+def native(b):
+    top=rw_chunks(b,0,len(b))
+    if len(top)!=1 or top[0][0]!=21:raise ValueError('Native outer chunk')
+    children=rw_chunks(b,12,len(b))
+    if [k for k,a,z,v in children]!=[1,3]:raise ValueError('Native children')
+    if children[0][1]!=12 or children[-1][2]-children[-1][1]!=12:raise ValueError('Native extension')
+    platform=unpack('<I',b,24)[0]
+    name=b[32:64].split(b'\0')[0]
+    fmt,one,zero,w,h,depth,mips,kind,compression,n=unpack('<IHHHHBBBBI',b,96)
+    if (platform,fmt,one,zero,depth,mips,kind,compression)!=(5,1280,1,0,32,1,4,15):raise ValueError('Xbox BC3 profile')
+    if w<=0 or h<=0 or w%4 or h%4 or n!=w*h or len(b)!=n+128 or children[0][2]!=116+n:raise ValueError('Native geometry/length')
+    return name,w,h,b[116:116+n]
+def abc(b):
+    if len(b)<28:raise ValueError('Short ABC')
+    flags,metric,w,h,unk,mn,mx,n=unpack('<IIIIIHHI',b)
+    if not 1<=n<=65536 or len(b)!=28+24*n:raise ValueError('ABC size')
+    rr=[b[28+24*i:52+24*i] for i in range(n)]
+    cc=[unpack('<H',r,22)[0] for r in rr[1:]]
+    if cc!=sorted(set(cc)):raise ValueError('ABC duplicate/order')
+    if cc and (mn!=min(cc) or mx!=max(cc)):raise ValueError('ABC min/max')
+    for r in rr:
+        u0,v0,u1,v1=unpack('<4f',r)
+        if not all(math.isfinite(z) and 0<=z<=1 for z in (u0,v0,u1,v1)) or not(u0<u1 and v0<v1):raise ValueError('UV bounds')
+    return (flags,metric,w,h,unk,mn,mx,n),rr,cc
+
+def rgb565(c):
+    r=(c>>11)&31;g=(c>>5)&63;b=c&31
+    return ((r<<3)|(r>>2),(g<<2)|(g>>4),(b<<3)|(b>>2))
+def bc3_block(block):
+    if len(block)!=16:raise ValueError('BC3 block length')
+    a,b=block[:2]
+    if a>b:alpha=[a,b]+[((7-i)*a+i*b)//7 for i in range(1,7)]
+    else:alpha=[a,b]+[((5-i)*a+i*b)//5 for i in range(1,5)]+[0,255]
+    abits=int.from_bytes(block[2:8],'little')
+    c0,c1,bits=unpack('<HHI',block,8)
+    p,q=rgb565(c0),rgb565(c1)
+    # BC3 uses all four RGB entries regardless of the endpoint ordering.
+    palette=[p,q,tuple((2*x+y)//3 for x,y in zip(p,q)),tuple((x+2*y)//3 for x,y in zip(p,q))]
+    return [(*palette[(bits>>(2*i))&3],alpha[(abits>>(3*i))&7]) for i in range(16)]
+def decode_bc3(data,w,h):
+    if w<=0 or h<=0 or w%4 or h%4 or len(data)!=(w//4)*(h//4)*16:raise ValueError('BC3 image size')
+    pixels=bytearray(w*h*4)
+    for y in range(0,h,4):
+        for x in range(0,w,4):
+            offset=((y//4)*(w//4)+x//4)*16
+            block=bc3_block(data[offset:offset+16])
+            for row in range(4):
+                start=((y+row)*w+x)*4
+                pixels[start:start+16]=bytes(v for rgba in block[row*4:row*4+4] for v in rgba)
+    return Image.frombytes('RGBA',(w,h),bytes(pixels))
+def decoder_vectors():
+    # These expectations are literal, not generated by the decoder formula.
+    ix=sum((i%8)<<(3*i) for i in range(16));ci=sum((i%4)<<(2*i) for i in range(16))
+    b=bytes([240,30])+ix.to_bytes(6,'little')+struct.pack('<HHI',0xF800,0x001F,ci)
+    got=bc3_block(b)
+    check([p[3] for p in got]==[240,30,210,180,150,120,90,60]*2,'Independent BC3 alpha 8-entry known vector')
+    check([p[:3] for p in got[:4]]==[(255,0,0),(0,0,255),(170,0,85),(85,0,170)],'Independent BC3 RGB known vector')
+    b=bytes([10,210])+ix.to_bytes(6,'little')+struct.pack('<HHI',0x001F,0xF800,ci)
+    got=bc3_block(b)
+    check([p[3] for p in got]==[10,210,50,90,130,170,0,255]*2,'Independent BC3 alpha 6-entry known vector')
+    check([p[:3] for p in got[:4]]==[(0,0,255),(255,0,0),(85,0,170),(170,0,85)],'BC3 four-color mode with reversed endpoints')
+    check(rgb565(0xFFFF)==(255,255,255) and rgb565(0)==(0,0,0),'565 endpoint expansion')
+    reject(lambda:decode_bc3(b'',512,2048),'Decoder rejects payload size mismatch')
+
+def support(record,w,h):
+    u0,v0,u1,v1=map(Fraction,unpack('<4f',record))
+    # Actual normalized texel-center coordinates, NEVER dimension-minus-one.
+    endpoints=[u0*w,v0*h,u1*w,v1*h]
+    s=(max(0,math.floor(endpoints[0]-Fraction(1,2))),max(0,math.floor(endpoints[1]-Fraction(1,2))),
+       min(w,math.floor(endpoints[2]-Fraction(1,2))+2),min(h,math.floor(endpoints[3]-Fraction(1,2))+2))
+    return s,endpoints
+
+def source_paths(manifest):
+    paths={ROOT/p for p in manifest['source_hashes_before_and_after']}
+    # Hash all present disc/container/texture files; these are read-only evidence.
+    paths.update(p for p in ROOT.rglob('*') if p.is_file() and p.suffix.lower() in ('.iso','.group','.jam','.txd') and not p.is_relative_to(ASSET.parent) and not p.is_relative_to(HERE))
+    for folder in ['workspace/text/translation','workspace/text/source','workspace/text/sources']:
+        paths.update(p for p in (ROOT/folder).rglob('*') if p.is_file())
+    return sorted(paths,key=str)
+def snapshot(paths):return {p.relative_to(ROOT).as_posix():{'bytes':p.stat().st_size,'sha256':hashfile(p)} for p in paths}
+
+def main():
+    pa=argparse.ArgumentParser();pa.add_argument('--manifest-sha256',required=True);args=pa.parse_args()
+    started=time.time();rawmanifest=(ASSET/'manifest.json').read_bytes()
+    check(digest(rawmanifest)==args.manifest_sha256,'Frozen candidate manifest SHA256')
+    manifest=json.loads(rawmanifest)
+    assets={p.name:p.read_bytes() for p in ASSET.iterdir() if p.is_file()}
+    check(set(assets)==set(manifest['expected_outputs']),'Exact candidate output inventory')
+    for name,h in manifest['payload_hashes'].items():
+        check(digest(assets[name])==h and len(assets[name])==manifest['payload_sizes'][name],'Frozen payload '+name)
+    check(hashfile(ASSET.parent/'build_candidate.py')==manifest['builder_sha256'],'Frozen builder identity')
+    paths=source_paths(manifest)
+    print('Hashing protected before inventory',len(paths),'files',flush=True)
+    before=snapshot(paths)
+    for name,h in manifest['source_hashes_before_and_after'].items():check(before[name]['sha256']==h,'Pinned input '+name)
+    auditbytes=(ROOT/'work/analysis/ui_font_requirements_010.json').read_bytes()
+    check(digest(auditbytes)==AUDIT_SHA==manifest['audit_sha256'],'Audit010 independent hash binding')
+    audit=json.loads(auditbytes)
+    entries=[e for e in audit['entries'] if 'FONT_ORNATE' in e['required_font_families']]
+    demand=set()
+    for e in entries:
+        repertoire=e['rendered_glyph_repertoire'];cp={ord(c) for c in repertoire['characters']}
+        check(cp=={int(c[2:],16) for c in repertoire['codepoints']},'Demand characters/codepoints '+e['wording_id'])
+        demand|=cp
+    check(len(entries)==219 and len(demand)==300,'Independent demand denominator 219 records and 300 codepoints')
+    summary=audit['per_font_requirements']['FONT_ORNATE']
+    check(demand==set(map(ord,summary['demand']['characters'])),'Independent demand union agrees with audit summary')
+    oh,orr,oc=abc((ROOT/'extracted/jam/global_en/fe_font_ornate.abc').read_bytes())
+    bh,brr,bc=abc((BASE/'fe_font_ornate.abc').read_bytes())
+    nh,nrr,nc=abc(assets['fe_font_ornate.abc'])
+    check((oh[1:4],bh[1:4],nh[1:4])==((31,512,512),(31,512,1024),(31,512,2048)),'ABC metric and atlas dimensions')
+    check(len(orr)==225 and oc==list(range(32,256)) and len(brr)==368 and len(nrr)==512,'Original inherited final record counts')
+    check(nh[:3]==bh[:3] and nh[4:6]==bh[4:6],'ABC unaffected header fields preserved')
+    missing=sorted(demand-set(bc))
+    check(len(missing)==144 and missing==[int(c[2:],16) for c in summary['missing_from_current']['codepoints']],'Independent missing144 membership')
+    check(set(nc)==set(bc)|set(missing) and nc==sorted(set(nc)),'Only requested new codepoints, final strict searchable order')
+    check(not demand-set(nc),'Zero missing required codepoints')
+    nmap=dict(zip(nc,nrr[1:]));bmap=dict(zip(bc,brr[1:]))
+    # Exhaustive lower-bound search, independent of builder binary search.
+    outcomes={'present':0,'absent_rejected':0}
+    for code in range(65536):
+        pos=bisect.bisect_left(nc,code)
+        found=nrr[pos+1] if pos<len(nc) and nc[pos]==code else None
+        if code in nmap:
+            if found!=nmap[code]:raise AssertionError('Lookup mismatch')
+            outcomes['present']+=1
+        else:
+            if found is not None:raise AssertionError('Unexpected lookup fallback')
+            outcomes['absent_rejected']+=1
+    check(outcomes=={'present':511,'absent_rejected':65025},'All65536 code values: exact present matches and absent rejection')
+    tex,children,version=dictionary((ROOT/'extracted/jam/global_en/global_en.txd').read_bytes())
+    source_native=[b for b in tex if b[32:64].split(b'\0')[0]==b'fe_font_ornate']
+    check(len(source_native)==1,'Unique original ORNATE native texture')
+    source_native=source_native[0]
+    _,sw,sh,sp=native(source_native);_,bw,bh2,bp=native((BASE/'fe_font_ornate.native_texture.bin').read_bytes())
+    _,nw,nh2,np=native(assets['fe_font_ornate.native_texture.bin'])
+    check((sw,sh,bw,bh2,nw,nh2)==(512,512,512,1024,512,2048),'Native geometry progression')
+    check(np==assets['atlas.bc3'] and bp==(BASE/'atlas.bc3').read_bytes(),'Native payload and raw BC3 equivalence')
+    check(np[:len(sp)]==sp==bp[:len(sp)],'262144 source BC3 bytes unchanged')
+    headerallowed=set(range(4,8))|set(range(16,20))|set(range(106,108))|set(range(112,116))
+    check(all(a==b for i,(a,b) in enumerate(zip(source_native[:116],assets['fe_font_ornate.native_texture.bin'][:116])) if i not in headerallowed),'Native immutable header bytes outside size/height allowlist')
+    check(source_native[-12:]==assets['fe_font_ornate.native_texture.bin'][-12:],'Native extension unchanged')
+    one,ch,v=dictionary(assets['fe_font_ornate.txd'])
+    check(one==[assets['fe_font_ornate.native_texture.bin']] and len(tex)>1,'Standalone one-texture dictionary is not full source TXD')
+    source_txd=(ROOT/'extracted/jam/global_en/global_en.txd').read_bytes()
+    check(v==version and assets['fe_font_ornate.txd'][26:28]==source_txd[26:28] and assets['fe_font_ornate.txd'][ch[-1][1]:ch[-1][2]]==source_txd[children[-1][1]:children[-1][2]],'Standalone dictionary version, device and extension preserved')
+    corrupt=bytearray(assets['fe_font_ornate.txd']);struct.pack_into('<I',corrupt,4,len(corrupt))
+    reject(lambda:dictionary(bytes(corrupt)),'Parser rejects TXD size overflow')
+    corrupt=bytearray(assets['fe_font_ornate.native_texture.bin']);struct.pack_into('<I',corrupt,112,1048575)
+    reject(lambda:native(bytes(corrupt)),'Parser rejects native length disagreement')
+    reject(lambda:abc(assets['fe_font_ornate.abc'][:-1]),'Parser rejects truncated ABC')
+    corrupt=bytearray(assets['fe_font_ornate.abc']);corrupt[28+24:28+48]=corrupt[28+48:28+72]
+    reject(lambda:abc(bytes(corrupt)),'Parser rejects duplicate ABC records')
+    decoder_vectors()
+    print('Independently decoding BC3',flush=True)
+    oi=decode_bc3(sp,sw,sh);bi=decode_bc3(bp,bw,bh2);ni=decode_bc3(np,nw,nh2)
+    check(ni.crop((0,0,sw,sh)).tobytes()==oi.tobytes(),'Independent decoded source pixels unchanged')
+    preview=Image.open(io.BytesIO(assets['atlas_decoded.png'])).convert('RGBA')
+    check(preview.size==(512,2048),'Preview geometry')
+    pixel_diffs=[abs(a-b) for a,b in zip(ni.tobytes(),preview.tobytes())]
+    # RGB decoder rounding may legitimately differ by one across implementations.
+    check(ni.getchannel('A').tobytes()==preview.getchannel('A').tobytes(),'Independent alpha decode agrees exactly with PNG')
+    check(max(pixel_diffs)<=1,'Independent RGBA decode differs from PNG by at most one RGB level')
+    preservation=[]
+    for label,header,records,img in [('immutable_original',oh,orr,oi),('inherited002',bh,brr,bi)]:
+        for idx,r in enumerate(records):
+            code=unpack('<H',r,22)[0];nr=nrr[0] if idx==0 else nmap[code]
+            expected=bytearray(r)
+            for offset in (4,12):
+                oldv=unpack('<f',r,offset)[0];newv=unpack('<f',nr,offset)[0]
+                if Fraction(oldv)*header[3]!=Fraction(newv)*2048:raise AssertionError('Exact H*V mismatch')
+                struct.pack_into('<f',expected,offset,oldv*header[3]/2048)
+                if struct.pack('<f',oldv*header[3])!=struct.pack('<f',newv*2048):raise AssertionError('binary32 H*V mismatch')
+            if bytes(expected)!=nr:raise AssertionError('Preserved record mutation')
+            s,e=support(r,512,header[3]);ns,ne=support(nr,512,2048)
+            if s!=ns or e!=ne:raise AssertionError('Sampling support changed')
+            if img.crop(s).tobytes()!=ni.crop(ns).tobytes():raise AssertionError('Inherited sampled pixels changed')
+        preservation.append({'source':label,'records':len(records),'exact_endpoints':len(records)*4,'support_pixels_equal':len(records)})
+    check(True,'Exact W*U/H*V, preserved record bytes and decoded support for all original/inherited records including fallback')
+    gm=json.loads(assets['glyph_map.json']);bg=readjson(BASE/'glyph_map.json')
+    check(len(bg)==143 and len(gm)==287,'Fixed inherited143 plus appended144 cells')
+    check([{k:v for k,v in g.items() if k not in ('slot','provenance')} for g in gm[:143]]==bg,'Inherited glyph-map records preserved exactly')
+    check([g['codepoint'] for g in gm[143:]]==missing,'New slot order matches sorted audit missing set')
+    capacity=(512//28)*((2048-512)//36)
+    check(capacity==756 and 287<=capacity and capacity-287==469,'Independent geometric cell capacity756 and free469')
+    def cell(slot):
+        if not isinstance(slot,int) or not 0<=slot<capacity:raise ValueError('Atlas capacity overflow')
+        return (slot%18*28,512+slot//18*36,28,36)
+    reject(lambda:cell(756),'Independent placement rejects first overflow cell')
+    reject(lambda:cell(-1),'Independent placement rejects negative cell')
+    check(cell(755)==(476,1988,28,36),'Last legal cell ends at2024 with24 bottom rows unused')
+    fontpath=Path(manifest['font']['path_hint']);fontbytes=fontpath.read_bytes()
+    check(digest(fontbytes)==manifest['font']['sha256']=='2c709890595668f7bdb6df408420fda957dde0288e95b31a1cc17a2ab98b4b4f','Pinned Galmuri11 source')
+    tt=TTFont(io.BytesIO(fontbytes));cmap=tt.getBestCmap();font=ImageFont.truetype(io.BytesIO(fontbytes),24)
+    template=bp+bytes(512*(2048-1024));writemask=bytearray(len(np));glyphrows=[]
+    for slot,g in enumerate(gm):
+        x,y,w,h=cell(slot)
+        if g['slot']!=slot or g['allocation']!=[x,y,w,h] or g['sample']!=[x,y,28,33]:raise AssertionError('Cell placement mismatch')
+        if not(x%4==y%4==w%4==h%4==0 and x+w<=512 and y+h<=2048):raise AssertionError('Cell bounds')
+        if slot<143:continue
+        c=g['codepoint'];record=nmap[c]
+        expected=struct.pack('<4f3hH',x/511,y/2047,(x+27)/511,(y+32)/2047,0,26,26,c)
+        if record!=expected:raise AssertionError('Declared historical new UV profile mismatch')
+        if c not in cmap or cmap[c]=='.notdef':raise AssertionError('Missing font source glyph')
+        # Oversized raster catches clipping that rendering straight into a cell hides.
+        canvas=Image.new('RGBA',(84,108),(255,255,255,0));ImageDraw.Draw(canvas).text((30,41),chr(c),font=font,fill='white')
+        box=canvas.getchannel('A').getbbox()
+        if box is None:raise AssertionError('Empty source raster')
+        local=[box[0]-28,box[1]-36,box[2]-28,box[3]-36]
+        if not(0<local[0]<local[2]<28 and 0<local[1]<local[3]<33):raise AssertionError('Source raster clips')
+        tile=ni.crop((x,y,x+w,y+h));alpha=tile.getchannel('A');decodedbox=alpha.getbbox()
+        if list(decodedbox)!=local or local!=g['ink_bbox']:raise AssertionError('Decoded ink bbox differs')
+        reference=canvas.crop((28,36,56,72)).getchannel('A')
+        errors=[abs(a-b) for a,b in zip(alpha.tobytes(),reference.tobytes())]
+        if alpha.tobytes()!=reference.tobytes():raise AssertionError('Independent decoded raster alpha not exact')
+        ss,ep=support(record,512,2048)
+        if not(ss[0]<=x+local[0] and ss[1]<=y+local[1] and ss[2]>=x+local[2] and ss[3]>=y+local[3]):raise AssertionError('Support excludes ink')
+        supported=ni.crop(ss).getchannel('A');mask=ImageDraw.Draw(supported)
+        mask.rectangle((max(0,x-ss[0]),max(0,y-ss[1]),min(supported.width-1,x+w-1-ss[0]),min(supported.height-1,y+h-1-ss[1])),fill=0)
+        if supported.getbbox() is not None:raise AssertionError('Neighbor ink enters actual support')
+        for by in range(y//4,(y+h)//4):
+            start=(by*128+x//4)*16;length=w//4*16
+            if any(writemask[start:start+length]):raise AssertionError('Overlapping cell writers')
+            writemask[start:start+length]=bytes([1])*length
+        glyphrows.append({'codepoint':c,'slot':slot,'allocation':[x,y,w,h],'decoded_bbox':list(decodedbox),'texel_endpoints':[float(v) for v in ep],
+                          'linear_support_exclusive':ss,'outside_cell_ink_pixels':0,'alpha_max_error':max(errors)})
+    check(all(a==b for a,b,m in zip(np,template,writemask) if not m),'All bytes outside144 new cell block writers unchanged')
+    check(sum(writemask)==144*28*36 and len(glyphrows)==144,'Exactly144 independent new writers cover145152 byte region')
+    writes=json.loads(assets['bc3_expected_writes.json']);expected=[]
+    for g in gm[143:]:
+        x,y,w,h=g['allocation']
+        for by in range(y//4,(y+h)//4):
+            o=(by*128+x//4)*16;n=w//4*16
+            expected.append({'offset':o,'length':n,'codepoint':g['codepoint'],'expected_sha256':digest(template[o:o+n]),'final_sha256':digest(np[o:o+n])})
+    check(writes==expected and len(writes)==1296,'1296 final byte-write hashes independently reconstructed')
+    check(ni.crop((0,1088,512,2048)).getchannel('A').getbbox() is None,'Rows1088..2047 remain empty and unprobed')
+    check(max(g['allocation'][1]+g['allocation'][3] for g in gm)==1088,'Dense allocated glyphs end at row1087')
+    check(sum(g['allocation'][1]>=1024 for g in gm)==17,'Only17 allocated cells start below1024')
+    originaliso=ROOT/'original/ Kung Fu Chaos (USA, Asia) (En,Fr,De).iso'
+    originalname='original/Kung Fu Chaos (USA, Asia) (En,Fr,De).iso'
+    check(before[originalname]['sha256']==readjson(ROOT/'work/analysis/disc_inventory.json')['source_sha256'],'Original ISO matches historical survey SHA256')
+    known_isos=[]
+    for folder in (ROOT/'build').iterdir():
+        vf=folder/'verification.json'
+        if not vf.is_file():continue
+        vm=readjson(vf)
+        for p in folder.glob('*.iso'):
+            if vm.get('output_sha256'):
+                check(before[p.relative_to(ROOT).as_posix()]['sha256']==vm['output_sha256'],'Historical ISO hash '+p.parent.name)
+                known_isos.append(p.relative_to(ROOT).as_posix())
+    groupmanifest=readjson(ROOT/'work/menu_resource_candidate_003/verification.json')
+    check(before['extracted/disc/global_en.group']['sha256']==groupmanifest['source_group_sha256'],'Original JAM group matches prior manifest')
+    check(before['work/menu_resource_candidate_003/global_en.group']['sha256']==groupmanifest['candidate_sha256'],'Existing sequential JAM003 unchanged')
+    print('Hashing protected after inventory',flush=True)
+    after=snapshot(paths)
+    check(before==after and source_paths(manifest)==paths,'Protected source/prose/fullTXD/JAM/ISO inventory and hashes unchanged during verification')
+    check(assets=={p.name:p.read_bytes() for p in ASSET.iterdir() if p.is_file()},'Candidate assets unchanged during independent verification')
+    report={'status':'PASS_STATIC_ONLY','runtime_verified':False,'design_approved':False,'distribution_eligible':False,
+      'candidate_manifest_sha256':args.manifest_sha256,'verifier_sha256':hashfile(Path(__file__)), 'audit_sha256':AUDIT_SHA,
+      'coverage':{'ornate_records':219,'required_codepoints':300,'missing_before':144,'missing_after':0,'records_including_fallback':512,'lookup':outcomes},
+      'native':{'original_dictionary_textures':len(tex),'standalone_textures':len(one),'bc3_bytes':len(np),'native_bytes':len(assets['fe_font_ornate.native_texture.bin']),'standalone_txd_bytes':len(assets['fe_font_ornate.txd'])},
+      'preservation':preservation,'bc3_decode':{'independent':True,'alpha_PNG_exact':True,'RGBA_max_diff_from_PNG':max(pixel_diffs),'RGBA_differing_channels':sum(v!=0 for v in pixel_diffs),'new144_raster_alpha_exact':True},
+      'geometry':{'capacity':capacity,'used':287,'free':469,'last_used_cell':list(cell(286)),'last_legal_cell':list(cell(755)),'dense_bottom_exclusive':1088,'new_cells_starting_below1024':17},
+      'new_glyph_support_checks':glyphrows,'checks_passed':checks,'protected_files_before_and_after':before,
+      'candidate_files':{n:{'sha256':digest(b),'bytes':len(b)} for n,b in assets.items()},
+      'historical_iso_hashes_verified':known_isos,'elapsed_seconds':round(time.time()-started,2),
+      'limits':['Independent verifier did not import or execute the builder. Reproduction/guard testing is a separate harness.',
+        'Historical new-glyph endpoint-denominator profile is reproduced, not approved. Support uses actual W*U/H*V, never H-1.',
+        'Continuous normalized linear/clamp support bounds are static setup-model evidence, not observed GPU fragments/filter state.',
+        'Exact inherited sample preservation and static new-glyph ink support are distinct claims.',
+        'Only dense allocations through row1087; deep lower half and atlas bottom remain unprobed.',
+        'One-texture standalone TXD must not directly replace full global_en.txd.',
+        'No UI/emulator/process/window/input operations. No source, prose, full TXD, JAM or ISO write.',
+        'No proof of native2048 runtime acceptance, GPU upload, residency/peak memory, layout, readability or human style approval.',
+        'Demand applies only to pinned audit010 FONT_ORNATE conditional routes; unresolved families/dynamic text/future/full game remain out of scope.']}
+    output=HERE/'independent_verification.json'
+    if output.exists():raise FileExistsError('Refusing existing report')
+    output.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    print('PASS',len(checks),'checks',output,flush=True)
+if __name__=='__main__':main()
+
