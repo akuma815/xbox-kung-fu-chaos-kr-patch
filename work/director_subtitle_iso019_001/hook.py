@@ -13,6 +13,9 @@ Game facts (ISO017 XBE, by disassembly):
   0x170230 render(ESI=obj); string table [[0x38D6E0]+0x68] = {entries*, count}, entry {u32 hash, u16* text},
            hash = h*0x81 + (signed char), sorted unsigned
 
+v8 (2026-12-01, after 019h test): each slot also has a minimum hold time (0.8 s + 0.08 s/char, decayed by the
+  game dt [[0x38DA84]+0x38] every frame); a line leaves only when its sound has ended AND its hold has run out.
+  Header: slots stride 0x14 {id, text*, prio, seq, hold} at +0x0C/+0x20, saved mode-0 key at +0x34, size 0x54.
 v7 design (user request 2026-11-28: overlapping voice lines must stay readable)
   * Two reserved strings.inf keys: kfc_sub_mix (720 '.' = a writable 1440-byte buffer inside the loaded string table)
     and kfc_sub_sep (the newline token). The mix buffer holds the composite UTF-16 text at +0 and our state header
@@ -62,6 +65,7 @@ def h129(s):
 
 
 K = dict(MIXHASH=h129(MIX_KEY), SEPHASH=h129(SEP_KEY), HOFF=HOFF, MAGIC=MAGIC,
+         HOLD_BASE=struct.unpack('<I', struct.pack('<f', 0.8))[0], HOLD_PER=struct.unpack('<I', struct.pack('<f', 0.08))[0],
          MIXKEY=', '.join('0x%02x' % c for c in MIX_KEY.encode() + b'\0'))
 
 # chunks: name -> asm. Cross-chunk references are written @label@ and only used as call/push targets
@@ -134,7 +138,7 @@ hdr:
     mov  edi, eax
     push eax
     xor  eax, eax
-    mov  ecx, 0x13
+    mov  ecx, 0x15
     rep stosd
     pop  eax
     pop  edi
@@ -154,7 +158,7 @@ rebuild:
     mov  ebx, dword ptr [esp+4]
     lea  edi, [ebx-{HOFF}]
     lea  esi, [ebx+0x0C]
-    lea  edx, [ebx+0x1C]
+    lea  edx, [ebx+0x20]
     mov  eax, dword ptr [esi+0x0C]
     cmp  eax, dword ptr [edx+0x0C]
     jbe  rb_ord
@@ -239,6 +243,8 @@ pr_lp:
     lea  eax, [ebx+eax]
     cmp  dword ptr [eax+4], 0
     je   pr_nx
+    cmp  dword ptr [eax+0x10], 0
+    jg   pr_nx
     mov  edx, dword ptr [eax]
     push eax
     call active
@@ -248,8 +254,8 @@ pr_lp:
     mov  dword ptr [eax+4], 0
     inc  edi
 pr_nx:
-    add  dword ptr [esp], 0x10
-    cmp  dword ptr [esp], 0x2C
+    add  dword ptr [esp], 0x14
+    cmp  dword ptr [esp], 0x34
     jb   pr_lp
     add  esp, 4
     mov  eax, edi
@@ -357,19 +363,19 @@ p_done:
     lea  ecx, [esi+0x0C]
     cmp  dword ptr [ecx+4], 0
     je   c_have
-    lea  ecx, [esi+0x1C]
+    lea  ecx, [esi+0x20]
     cmp  dword ptr [ecx+4], 0
     je   c_have
     lea  ecx, [esi+0x0C]
-    mov  ebx, dword ptr [esi+0x24]
+    mov  ebx, dword ptr [esi+0x28]
     cmp  ebx, dword ptr [esi+0x14]
     jb   c_pick1
     ja   c_chk
-    mov  ebx, dword ptr [esi+0x28]
+    mov  ebx, dword ptr [esi+0x2C]
     cmp  ebx, dword ptr [esi+0x18]
     jae  c_chk
 c_pick1:
-    lea  ecx, [esi+0x1C]
+    lea  ecx, [esi+0x20]
 c_chk:
     cmp  edx, dword ptr [ecx+8]
     jb   s_done
@@ -382,6 +388,20 @@ c_have:
     inc  dword ptr [esi+4]
     mov  eax, dword ptr [esi+4]
     mov  dword ptr [ecx+0x0C], eax
+    xor  eax, eax
+hl_lp:
+    cmp  word ptr [ebp+eax*2], 0
+    je   hl_end
+    inc  eax
+    cmp  eax, 0x200
+    jb   hl_lp
+hl_end:
+    push eax
+    fild dword ptr [esp]
+    fmul dword ptr [hold_per]
+    fadd dword ptr [hold_base]
+    fstp dword ptr [ecx+0x10]
+    pop  eax
     cmp  dword ptr [edi+0x54], 2
     je   s_build
     xor  eax, eax
@@ -396,23 +416,45 @@ s_build:
     call @mixshow@
 s_done:
     ret
+hold_per:
+    .long {HOLD_PER}
+hold_base:
+    .long {HOLD_BASE}
 """
 CHUNKS['stubU'] = r"""
 stubU:
     test eax, eax
     jz   u_go
-    cmp  dword ptr [eax+0x54], 2
-    jne  u_go
     pushad
     mov  edi, eax
     call @hdr@
     test eax, eax
     jz   u_out
     mov  ebx, eax
+    mov  eax, dword ptr [0x38DA84]
+    test eax, eax
+    jz   u_mode
+    fld  dword ptr [eax+0x38]
+    cmp  dword ptr [ebx+0x10], 0
+    je   u_d1
+    fld  dword ptr [ebx+0x1C]
+    fsub st(0), st(1)
+    fstp dword ptr [ebx+0x1C]
+u_d1:
+    cmp  dword ptr [ebx+0x24], 0
+    je   u_d2
+    fld  dword ptr [ebx+0x30]
+    fsub st(0), st(1)
+    fstp dword ptr [ebx+0x30]
+u_d2:
+    fstp st(0)
+u_mode:
+    cmp  dword ptr [edi+0x54], 2
+    jne  u_out
     call @prune@
     mov  ebp, eax
     mov  eax, dword ptr [ebx+0x10]
-    or   eax, dword ptr [ebx+0x20]
+    or   eax, dword ptr [ebx+0x24]
     jz   u_empty
     test ebp, ebp
     jz   u_out
@@ -425,10 +467,10 @@ stubU:
 u_empty:
     cmp  byte ptr [ebx+8], 0
     je   u_fade
-    cmp  byte ptr [ebx+0x2C], 0
+    cmp  byte ptr [ebx+0x34], 0
     je   u_fade
     mov  byte ptr [ebx+8], 0
-    lea  esi, [ebx+0x2C]
+    lea  esi, [ebx+0x34]
     xor  ebp, ebp
     call @swap@
     jmp  u_out
@@ -459,13 +501,13 @@ stubS:
     xor  ecx, ecx
 ss_cp:
     mov  dl, byte ptr [esi+ecx]
-    mov  byte ptr [eax+ecx+0x2C], dl
+    mov  byte ptr [eax+ecx+0x34], dl
     test dl, dl
     jz   ss_pop
     inc  ecx
     cmp  ecx, 0x1F
     jb   ss_cp
-    mov  byte ptr [eax+0x2C], 0
+    mov  byte ptr [eax+0x34], 0
 ss_pop:
     popad
 ss_orig:
@@ -651,7 +693,7 @@ def main():
     for n, (a, code) in sorted(chunks.items(), key=lambda kv: kv[1][0]):
         listing += ['; ---- %s @ %X (%d bytes)' % (n, a, len(code))] + xo.dis(a, len(code))
     (HERE / 'out/hook_listing.txt').write_text('\n'.join(listing) + '\n', encoding='utf-8')
-    rep = dict(version=7, xbe_sha256=hashlib.sha256(out).hexdigest(), base_017_sha256=X17_SHA,
+    rep = dict(version=8, xbe_sha256=hashlib.sha256(out).hexdigest(), base_017_sha256=X17_SHA,
                chunks={n: dict(at=hex(a), bytes=len(c)) for n, (a, c) in chunks.items()},
                code_bytes=sum(len(c) for _, c in chunks.values()), mix_key=MIX_KEY, sep_key=SEP_KEY,
                mix_hash=hex(K['MIXHASH']), sep_hash=hex(K['SEPHASH']), header_offset=hex(HOFF),
