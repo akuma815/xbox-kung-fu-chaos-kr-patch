@@ -13,6 +13,13 @@ Game facts (ISO017 XBE, by disassembly):
   0x170230 render(ESI=obj); string table [[0x38D6E0]+0x68] = {entries*, count}, entry {u32 hash, u16* text},
            hash = h*0x81 + (signed char), sorted unsigned
 
+v11 (2026-12-01, after 019k test: menu subtitle overlapped the results-screen description line; during Final Cut playback
+  the line was hidden under the movie and only seen back on the results screen):
+  * FO is drawn near the top (box top y = FO_TOP): layout rect is (0,284)-(640,484) at text+0x3C..0x48 (y at +0x40/+0x48),
+    box geometry [[obj]+0x50] {x,y,..,w,h} centre (320,384) rewritten by every render. fotx moves a freshly created text
+    (rect top still > 200) by dy = FO_TOP + h/2 - 384; fobx moves the box by the same dy after each render.
+  * stubT (movie/replay draw 0x12CDD6): with no HUD, flush + render FO on top of the movie. It updates FO only when
+    stubF did not run this frame (header +0x7C flag set by stubF, consumed by stubT). Header size 0x80.
 v10 (2026-12-01, after 019j OK; user: character bio screen next): menu screens (no HUD) get their own subtitle object.
   * sobj: subtitle object = [[0x38DA3C]+0x230] when a HUD exists, else the front-end object FO (header +0x78),
     created on first use exactly like the HUD does (0x208315(0xA0) + 0x16FE70(obj) stdcall).
@@ -68,6 +75,7 @@ CAVES = [(0x2D5390, 0x2D558C, b'nodeClipLine.c#1 $'), (0x2D3AE8, 0x2D3C48, b'bam
          (0x2D4F62, 0x2D503C, b'palquant.c#1 $'), (0x2D50C4, 0x2D5198, b'bacolor.c#1 $')]
 MIX_KEY, SEP_KEY = 'kfc_sub_mix', 'kfc_sub_sep'
 HOFF, MAGIC = 0x500, 0x5343464B
+FO_TOP = 48.0   # v11: menu subtitle box top (640x480 space); title bars end near y=44
 
 
 def ck(c, m):
@@ -83,6 +91,7 @@ def h129(s):
 
 K = dict(MIXHASH=h129(MIX_KEY), SEPHASH=h129(SEP_KEY), HOFF=HOFF, MAGIC=MAGIC,
          HOLD_BASE=struct.unpack('<I', struct.pack('<f', 0.8))[0], HOLD_PER=struct.unpack('<I', struct.pack('<f', 0.08))[0],
+         FO_HALF=struct.unpack('<I', struct.pack('<f', 0.5))[0], FO_DY=struct.unpack('<I', struct.pack('<f', FO_TOP - 384.0))[0],
          MIXKEY=', '.join('0x%02x' % c for c in MIX_KEY.encode() + b'\0'))
 
 # chunks: name -> asm. Cross-chunk references are written @label@ and only used as call/push targets
@@ -155,7 +164,7 @@ hdr:
     mov  edi, eax
     push eax
     xor  eax, eax
-    mov  ecx, 0x1F
+    mov  ecx, 0x20
     rep stosd
     pop  eax
     pop  edi
@@ -622,14 +631,17 @@ stubF:
     mov  esi, dword ptr [eax+0x78]
     test esi, esi
     jz   fe_out
+    mov  byte ptr [eax+0x7C], 1
     push 1
     push dword ptr [0x38DA10]
     mov  eax, 0x3A420
     call eax
     mov  eax, esi
     call @stubU@
+    call @fotx@
     mov  eax, 0x170230
     call eax
+    call @fobx@
 fe_out:
     popad
     ret  4
@@ -668,7 +680,7 @@ stubT:
     jne  t_done
     mov  eax, dword ptr [0x38DA3C]
     test eax, eax
-    jz   t_done
+    jz   t_fe
     push esi
     mov  esi, dword ptr [eax+0x230]
     test esi, esi
@@ -681,10 +693,76 @@ stubT:
     call eax
 t_skip:
     pop  esi
+    jmp  t_done
+t_fe:
+    pushad
+    cmp  dword ptr [0x38DA10], 0
+    je   t_fpop
+    cmp  dword ptr [0x38DA84], 0
+    je   t_fpop
+    call @hdr@
+    test eax, eax
+    jz   t_fpop
+    mov  esi, dword ptr [eax+0x78]
+    test esi, esi
+    jz   t_fpop
+    cmp  byte ptr [eax+0x7C], 0
+    mov  byte ptr [eax+0x7C], 0
+    jne  t_noup
+    mov  eax, esi
+    call @stubU@
+    call @fotx@
+t_noup:
+    push 1
+    push dword ptr [0x38DA10]
+    mov  eax, 0x3A420
+    call eax
+    mov  eax, 0x170230
+    call eax
+    call @fobx@
+t_fpop:
+    popad
 t_done:
     mov  eax, dword ptr [esp+0x24]
     cmp  eax, dword ptr [0x2CA828]
     ret
+"""
+CHUNKS['fopos'] = r"""
+fotx:
+    mov  eax, dword ptr [esi+4]
+    test eax, eax
+    jz   ft_ret
+    cmp  dword ptr [eax+0x40], 0x43480000
+    jl   ft_ret
+    call fody
+    fld  dword ptr [eax+0x40]
+    fadd st(0), st(1)
+    fstp dword ptr [eax+0x40]
+    fld  dword ptr [eax+0x48]
+    fadd st(0), st(1)
+    fstp dword ptr [eax+0x48]
+    fstp st(0)
+ft_ret:
+    ret
+fobx:
+    cmp  dword ptr [esi+4], 0
+    je   fb_ret
+    call fody
+    fadd dword ptr [ecx+4]
+    fstp dword ptr [ecx+4]
+fb_ret:
+    ret
+fody:
+    mov  ecx, dword ptr [esi]
+    mov  ecx, dword ptr [ecx+0x50]
+    fld  dword ptr [ecx+0x14]
+    fmul dword ptr [fo_half]
+    fadd dword ptr [fo_top]
+    ret
+fo_half:
+    .long {FO_HALF}
+fo_top:
+    .long {FO_DY}
 """
 if UNLOCK:
     # every main-loop frame clear the lock bytes exactly like master cheat 0x160450 (no save call)
@@ -806,7 +884,7 @@ def main():
     for n, (a, code) in sorted(chunks.items(), key=lambda kv: kv[1][0]):
         listing += ['; ---- %s @ %X (%d bytes)' % (n, a, len(code))] + xo.dis(a, len(code))
     (HERE / 'out/hook_listing.txt').write_text('\n'.join(listing) + '\n', encoding='utf-8')
-    rep = dict(version=10, xbe_sha256=hashlib.sha256(out).hexdigest(), base_017_sha256=X17_SHA,
+    rep = dict(version=11, xbe_sha256=hashlib.sha256(out).hexdigest(), base_017_sha256=X17_SHA,
                chunks={n: dict(at=hex(a), bytes=len(c)) for n, (a, c) in chunks.items()},
                code_bytes=sum(len(c) for _, c in chunks.values()), mix_key=MIX_KEY, sep_key=SEP_KEY,
                mix_hash=hex(K['MIXHASH']), sep_hash=hex(K['SEPHASH']), header_offset=hex(HOFF),
