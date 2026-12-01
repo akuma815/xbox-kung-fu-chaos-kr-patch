@@ -13,6 +13,10 @@ Game facts (ISO017 XBE, by disassembly):
   0x170230 render(ESI=obj); string table [[0x38D6E0]+0x68] = {entries*, count}, entry {u32 hash, u16* text},
            hash = h*0x81 + (signed char), sorted unsigned
 
+v14 (2026-12-01, after 019o test: x1.5 island text OK, but with both slots full a new director line replaced Candy's
+  longer, still-playing line while the director's already-finished line stayed): when both slots are full, a slot whose
+  sound has already ended (only its minimum hold is left) is replaced first (both ended -> the older one); only when both
+  are still playing do priority and age decide (lower-priority newcomer still dropped).
 v13 (2026-12-01, after 019n OK; user: island epilogue subtitles too small to read): a composite made only of island
   scene lines (*_sto_*, *_var_*; layout.py lays them out at x1.5) is created with style 38 STYLE_PAYOFF_INTRO_OUTRO
   (SIMPLE x1.5, Wonk turned off in group.py) instead of 4 STYLE_HUD_SUBTITLE.
@@ -418,6 +422,32 @@ p_done:
     lea  ecx, [esi+0x20]
     cmp  dword ptr [ecx+4], 0
     je   c_have
+    push edx
+    mov  edx, dword ptr [esi+0x0C]
+    call @active@
+    mov  ebx, eax
+    mov  edx, dword ptr [esi+0x20]
+    call @active@
+    pop  edx
+    test ebx, ebx
+    jnz  c_live0
+    test eax, eax
+    jz   c_ended
+    lea  ecx, [esi+0x0C]
+    jmp  c_have
+c_live0:
+    test eax, eax
+    jnz  c_prio
+    lea  ecx, [esi+0x20]
+    jmp  c_have
+c_ended:
+    lea  ecx, [esi+0x0C]
+    mov  ebx, dword ptr [esi+0x2C]
+    cmp  ebx, dword ptr [esi+0x18]
+    jae  c_have
+    lea  ecx, [esi+0x20]
+    jmp  c_have
+c_prio:
     lea  ecx, [esi+0x0C]
     mov  ebx, dword ptr [esi+0x28]
     cmp  ebx, dword ptr [esi+0x14]
@@ -992,7 +1022,7 @@ def main():
     for n, (a, code) in sorted(chunks.items(), key=lambda kv: kv[1][0]):
         listing += ['; ---- %s @ %X (%d bytes)' % (n, a, len(code))] + xo.dis(a, len(code))
     (HERE / 'out/hook_listing.txt').write_text('\n'.join(listing) + '\n', encoding='utf-8')
-    rep = dict(version=13, xbe_sha256=hashlib.sha256(out).hexdigest(), base_017_sha256=X17_SHA,
+    rep = dict(version=14, xbe_sha256=hashlib.sha256(out).hexdigest(), base_017_sha256=X17_SHA,
                chunks={n: dict(at=hex(a), bytes=len(c)) for n, (a, c) in chunks.items()},
                code_bytes=sum(len(c) for _, c in chunks.values()), mix_key=MIX_KEY, sep_key=SEP_KEY,
                mix_hash=hex(K['MIXHASH']), sep_hash=hex(K['SEPHASH']), header_offset=hex(HOFF),
