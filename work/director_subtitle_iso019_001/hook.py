@@ -13,6 +13,15 @@ Game facts (ISO017 XBE, by disassembly):
   0x170230 render(ESI=obj); string table [[0x38D6E0]+0x68] = {entries*, count}, entry {u32 hash, u16* text},
            hash = h*0x81 + (signed char), sorted unsigned
 
+v10 (2026-12-01, after 019j OK; user: character bio screen next): menu screens (no HUD) get their own subtitle object.
+  * sobj: subtitle object = [[0x38DA3C]+0x230] when a HUD exists, else the front-end object FO (header +0x78),
+    created on first use exactly like the HUD does (0x208315(0xA0) + 0x16FE70(obj) stdcall).
+  * stubF (0x1A1D58, call 0x147D00 = front-end render inside the frame render 0x1A1CD0): after the menu has drawn,
+    if there is no HUD and FO exists: flush 2D list [0x38DA10] layer 1 (FO's box queued last frame -> box under text),
+    then stubU(FO) (prune + update 0x170040), then render 0x170230 (text drawn now via 0x137030, box queued).
+    Level frames never reach this (HUD present); levels drain layer 1 themselves (0x15EA80 bucket 0x11 type 10).
+  * stubS prunes first, so stale front-end slots do not leak into a training instruction composite.
+  Header +0x78 = FO pointer, size 0x7C.
 v9 (2026-12-01, after 019i test: a training instruction (mode-0 text, no voice) and a voice line overwrote each other):
   the instruction is a third, persistent line of the composite (instruction first, then the voice lines old->new).
   stubS records every mode-0/1 set (text pointer + key + mode); while voice slots exist it rebuilds the composite
@@ -146,7 +155,7 @@ hdr:
     mov  edi, eax
     push eax
     xor  eax, eax
-    mov  ecx, 0x1E
+    mov  ecx, 0x1F
     rep stosd
     pop  eax
     pop  edi
@@ -341,12 +350,6 @@ CHUNKS['show'] = r"""
 show:
     test ebx, ebx
     jz   s_done
-    mov  ecx, dword ptr [0x38DA3C]
-    test ecx, ecx
-    jz   s_done
-    mov  edi, dword ptr [ecx+0x230]
-    test edi, edi
-    jz   s_done
     call @hkey@
     test ecx, ecx
     jz   s_done
@@ -361,6 +364,9 @@ show:
     test eax, eax
     jz   s_done
     mov  esi, eax
+    call @sobj@
+    test edi, edi
+    jz   s_done
     push ebx
     mov  ebx, esi
     call @prune@
@@ -546,6 +552,7 @@ ss_hash:
     xor  ecx, ecx
 ss_set:
     mov  dword ptr [ebx+0x34], ecx
+    call @prune@
     mov  eax, dword ptr [ebx+0x10]
     or   eax, dword ptr [ebx+0x24]
     jz   ss_pop
@@ -570,6 +577,62 @@ stubSnd:
 sn_go:
     push 0x1A6940
     ret
+"""
+CHUNKS['sobj'] = r"""
+sobj:
+    mov  edi, dword ptr [0x38DA3C]
+    test edi, edi
+    jz   so_fe
+    mov  edi, dword ptr [edi+0x230]
+    ret
+so_fe:
+    mov  edi, dword ptr [esi+0x78]
+    test edi, edi
+    jnz  so_ret
+    push 0xA0
+    mov  eax, 0x208315
+    call eax
+    add  esp, 4
+    test eax, eax
+    jz   so_ret
+    push eax
+    mov  eax, 0x16FE70
+    call eax
+    mov  edi, eax
+    mov  dword ptr [esi+0x78], eax
+so_ret:
+    ret
+"""
+CHUNKS['stubF'] = r"""
+stubF:
+    push dword ptr [esp+4]
+    mov  eax, 0x147D00
+    call eax
+    pushad
+    cmp  dword ptr [0x38DA3C], 0
+    jne  fe_out
+    cmp  dword ptr [0x38DA84], 0
+    je   fe_out
+    mov  eax, dword ptr [0x38DA10]
+    test eax, eax
+    jz   fe_out
+    call @hdr@
+    test eax, eax
+    jz   fe_out
+    mov  esi, dword ptr [eax+0x78]
+    test esi, esi
+    jz   fe_out
+    push 1
+    push dword ptr [0x38DA10]
+    mov  eax, 0x3A420
+    call eax
+    mov  eax, esi
+    call @stubU@
+    mov  eax, 0x170230
+    call eax
+fe_out:
+    popad
+    ret  4
 """
 CHUNKS['stubR'] = r"""
 stubR:
@@ -712,6 +775,8 @@ def main():
     ck(xb.read(0x12CDD6, 10) == bytes.fromhex('8b4424203b0528a82c00') and xb.read(0x12CDE0, 2) == bytes.fromhex('740f'), '12CDD6 tail')
     ck(xb.read(0x16FFE0, 7) == bytes.fromhex('518b0de0d63800'), '16FFE0 prologue')
     ck(xb.read(0x1701DE, 5) == b'\xE8' + rel(0x1701DE, 0x1A6940), '1701DE appear sound')
+    ck(xb.read(0x1A1D51, 12) == bytes.fromhex('8b15a4d7380052') + b'\xE8' + rel(0x1A1D58, 0x147D00), '1A1D58 front-end render call')
+    ck(xb.read(0x147EE8, 4) == bytes.fromhex('5dc20400'), '147D00 ret 4')
     for a, b, _ in CAVES:                       # zero the whole ident spans, then place code
         xb.write(a, b'\0' * (b - a))
     for n, (a, code) in chunks.items():
@@ -723,8 +788,9 @@ def main():
     xb.write(0x12CDD6, b'\xE8' + rel(0x12CDD6, L['stubT']) + b'\x90' * 5)
     xb.write(0x16FFE0, b'\xE9' + rel(0x16FFE0, L['stubS']) + b'\x90' * 2)
     xb.write(0x1701DE, b'\xE8' + rel(0x1701DE, L['stubSnd']))
+    xb.write(0x1A1D58, b'\xE8' + rel(0x1A1D58, L['stubF']))
     sites = {**{hex(a): 'call stubC (was call 1A6B50)' for a in CALLS}, '0x16b5d4': 'call stubU', '0x16c2cb': 'call stubR',
-             '0x12cdd6': 'call stubT + 5 nop', '0x16ffe0': 'jmp stubS + 2 nop', '0x1701de': 'call stubSnd'}
+             '0x12cdd6': 'call stubT + 5 nop', '0x16ffe0': 'jmp stubS + 2 nop', '0x1701de': 'call stubSnd', '0x1a1d58': 'call stubF (front-end subtitle object)'}
     if UNLOCK:
         ck(xb.read(0x1A1D2F, 10) == bytes.fromhex('a178da3800') + b'\xE8' + rel(0x1A1D34, 0x183850), '1A1D2F main loop')
         ck(xb.read(0x160450, 5) == bytes.fromhex('a124d73800'), '160450 master cheat')
@@ -740,7 +806,7 @@ def main():
     for n, (a, code) in sorted(chunks.items(), key=lambda kv: kv[1][0]):
         listing += ['; ---- %s @ %X (%d bytes)' % (n, a, len(code))] + xo.dis(a, len(code))
     (HERE / 'out/hook_listing.txt').write_text('\n'.join(listing) + '\n', encoding='utf-8')
-    rep = dict(version=9, xbe_sha256=hashlib.sha256(out).hexdigest(), base_017_sha256=X17_SHA,
+    rep = dict(version=10, xbe_sha256=hashlib.sha256(out).hexdigest(), base_017_sha256=X17_SHA,
                chunks={n: dict(at=hex(a), bytes=len(c)) for n, (a, c) in chunks.items()},
                code_bytes=sum(len(c) for _, c in chunks.values()), mix_key=MIX_KEY, sep_key=SEP_KEY,
                mix_hash=hex(K['MIXHASH']), sep_hash=hex(K['SEPHASH']), header_offset=hex(HOFF),
