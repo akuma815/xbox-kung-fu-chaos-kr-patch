@@ -13,6 +13,13 @@ Game facts (ISO017 XBE, by disassembly):
   0x170230 render(ESI=obj); string table [[0x38D6E0]+0x68] = {entries*, count}, entry {u32 hash, u16* text},
            hash = h*0x81 + (signed char), sorted unsigned
 
+v12 (2026-12-01, after 019l test: box top 48 covered the bottom of the title bar; Final Cut playback still showed no line
+  and the line only appeared on pause -> during playback the front-end render 0x147D00 does not run, so FO was never updated):
+  * FO_TOP 48 -> 53.
+  * stubP (0x1A1D34 call 0x183850 = scene render, every frame): after it, with no HUD, update FO once (stubU + fotx).
+    stubF / stubT now only flush + render (no update, +0x7C flag unused).
+  * stubD (0x1833FD call 0x3A420 inside the scene bucket loop): after the layer-1 drain, with no HUD, render FO on top of
+    the 3D scene (Final Cut / replay frames register that drain through 0x15EA80, menus never do).
 v11 (2026-12-01, after 019k test: menu subtitle overlapped the results-screen description line; during Final Cut playback
   the line was hidden under the movie and only seen back on the results screen):
   * FO is drawn near the top (box top y = FO_TOP): layout rect is (0,284)-(640,484) at text+0x3C..0x48 (y at +0x40/+0x48),
@@ -75,7 +82,7 @@ CAVES = [(0x2D5390, 0x2D558C, b'nodeClipLine.c#1 $'), (0x2D3AE8, 0x2D3C48, b'bam
          (0x2D4F62, 0x2D503C, b'palquant.c#1 $'), (0x2D50C4, 0x2D5198, b'bacolor.c#1 $')]
 MIX_KEY, SEP_KEY = 'kfc_sub_mix', 'kfc_sub_sep'
 HOFF, MAGIC = 0x500, 0x5343464B
-FO_TOP = 48.0   # v11: menu subtitle box top (640x480 space); title bars end near y=44
+FO_TOP = 53.0   # v11: menu subtitle box top (640x480 space); title bars end near y=44
 
 
 def ck(c, m):
@@ -631,14 +638,10 @@ stubF:
     mov  esi, dword ptr [eax+0x78]
     test esi, esi
     jz   fe_out
-    mov  byte ptr [eax+0x7C], 1
     push 1
     push dword ptr [0x38DA10]
     mov  eax, 0x3A420
     call eax
-    mov  eax, esi
-    call @stubU@
-    call @fotx@
     mov  eax, 0x170230
     call eax
     call @fobx@
@@ -706,13 +709,6 @@ t_fe:
     mov  esi, dword ptr [eax+0x78]
     test esi, esi
     jz   t_fpop
-    cmp  byte ptr [eax+0x7C], 0
-    mov  byte ptr [eax+0x7C], 0
-    jne  t_noup
-    mov  eax, esi
-    call @stubU@
-    call @fotx@
-t_noup:
     push 1
     push dword ptr [0x38DA10]
     mov  eax, 0x3A420
@@ -726,6 +722,52 @@ t_done:
     mov  eax, dword ptr [esp+0x24]
     cmp  eax, dword ptr [0x2CA828]
     ret
+"""
+CHUNKS['stubP'] = r"""
+stubP:
+    call 0x183850
+    pushad
+    cmp  dword ptr [0x38DA3C], 0
+    jne  p_out
+    cmp  dword ptr [0x38DA84], 0
+    je   p_out
+    call @hdr@
+    test eax, eax
+    jz   p_out
+    mov  esi, dword ptr [eax+0x78]
+    test esi, esi
+    jz   p_out
+    mov  eax, esi
+    call @stubU@
+    call @fotx@
+p_out:
+    popad
+    ret
+"""
+CHUNKS['stubD'] = r"""
+stubD:
+    push dword ptr [esp+8]
+    push dword ptr [esp+8]
+    mov  eax, 0x3A420
+    call eax
+    cmp  dword ptr [esp+8], 1
+    jne  d_ret
+    pushad
+    cmp  dword ptr [0x38DA3C], 0
+    jne  d_pop
+    call @hdr@
+    test eax, eax
+    jz   d_pop
+    mov  esi, dword ptr [eax+0x78]
+    test esi, esi
+    jz   d_pop
+    mov  eax, 0x170230
+    call eax
+    call @fobx@
+d_pop:
+    popad
+d_ret:
+    ret  8
 """
 CHUNKS['fopos'] = r"""
 fotx:
@@ -855,6 +897,8 @@ def main():
     ck(xb.read(0x1701DE, 5) == b'\xE8' + rel(0x1701DE, 0x1A6940), '1701DE appear sound')
     ck(xb.read(0x1A1D51, 12) == bytes.fromhex('8b15a4d7380052') + b'\xE8' + rel(0x1A1D58, 0x147D00), '1A1D58 front-end render call')
     ck(xb.read(0x147EE8, 4) == bytes.fromhex('5dc20400'), '147D00 ret 4')
+    ck(xb.read(0x1A1D34, 5) == b'\xE8' + rel(0x1A1D34, 0x183850) and xb.read(0x183E2E, 1) == b'\xC3', '1A1D34 scene render call')
+    ck(xb.read(0x1833FD, 5) == b'\xE8' + rel(0x1833FD, 0x3A420), '1833FD layer drain call')
     for a, b, _ in CAVES:                       # zero the whole ident spans, then place code
         xb.write(a, b'\0' * (b - a))
     for n, (a, code) in chunks.items():
@@ -867,13 +911,16 @@ def main():
     xb.write(0x16FFE0, b'\xE9' + rel(0x16FFE0, L['stubS']) + b'\x90' * 2)
     xb.write(0x1701DE, b'\xE8' + rel(0x1701DE, L['stubSnd']))
     xb.write(0x1A1D58, b'\xE8' + rel(0x1A1D58, L['stubF']))
+    xb.write(0x1833FD, b'\xE8' + rel(0x1833FD, L['stubD']))
     sites = {**{hex(a): 'call stubC (was call 1A6B50)' for a in CALLS}, '0x16b5d4': 'call stubU', '0x16c2cb': 'call stubR',
-             '0x12cdd6': 'call stubT + 5 nop', '0x16ffe0': 'jmp stubS + 2 nop', '0x1701de': 'call stubSnd', '0x1a1d58': 'call stubF (front-end subtitle object)'}
+             '0x12cdd6': 'call stubT + 5 nop', '0x16ffe0': 'jmp stubS + 2 nop', '0x1701de': 'call stubSnd', '0x1a1d58': 'call stubF (front-end subtitle object)',
+             '0x1a1d34': 'call stubP (front-end object update)', '0x1833fd': 'call stubD (front-end object over 3D)'}
     if UNLOCK:
         ck(xb.read(0x1A1D2F, 10) == bytes.fromhex('a178da3800') + b'\xE8' + rel(0x1A1D34, 0x183850), '1A1D2F main loop')
         ck(xb.read(0x160450, 5) == bytes.fromhex('a124d73800'), '160450 master cheat')
         xb.write(0x1A1D2F, b'\xE8' + rel(0x1A1D2F, L['stubL']))
         sites['0x1a1d2f'] = 'call stubL (unlock-all, test only)'
+    xb.write(0x1A1D34, b'\xE8' + rel(0x1A1D34, L['stubP']))   # after the unlock check (it reads 0x1A1D2F..0x1A1D38)
     d = xb.d
     for n in ('.text', '.rdata'):
         s = xb.sec(n); dg = hashlib.sha1(struct.pack('<I', s['rsz']) + bytes(d[s['raw']:s['raw'] + s['rsz']])).digest()
@@ -884,7 +931,7 @@ def main():
     for n, (a, code) in sorted(chunks.items(), key=lambda kv: kv[1][0]):
         listing += ['; ---- %s @ %X (%d bytes)' % (n, a, len(code))] + xo.dis(a, len(code))
     (HERE / 'out/hook_listing.txt').write_text('\n'.join(listing) + '\n', encoding='utf-8')
-    rep = dict(version=11, xbe_sha256=hashlib.sha256(out).hexdigest(), base_017_sha256=X17_SHA,
+    rep = dict(version=12, xbe_sha256=hashlib.sha256(out).hexdigest(), base_017_sha256=X17_SHA,
                chunks={n: dict(at=hex(a), bytes=len(c)) for n, (a, c) in chunks.items()},
                code_bytes=sum(len(c) for _, c in chunks.values()), mix_key=MIX_KEY, sep_key=SEP_KEY,
                mix_hash=hex(K['MIXHASH']), sep_hash=hex(K['SEPHASH']), header_offset=hex(HOFF),
