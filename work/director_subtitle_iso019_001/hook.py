@@ -15,7 +15,7 @@ Game facts (ISO017 XBE, by disassembly):
 
 v12 (2026-12-01, after 019l test: box top 48 covered the bottom of the title bar; Final Cut playback still showed no line
   and the line only appeared on pause -> during playback the front-end render 0x147D00 does not run, so FO was never updated):
-  * FO_TOP 48 -> 53.
+  * FO_TOP 48 -> 53 (019m), 58 (019n: 53 still touched the results title).
   * stubP (0x1A1D34 call 0x183850 = scene render, every frame): after it, with no HUD, update FO once (stubU + fotx).
     stubF / stubT now only flush + render (no update, +0x7C flag unused).
   * stubD (0x1833FD call 0x3A420 inside the scene bucket loop): after the layer-1 drain, with no HUD, render FO on top of
@@ -82,7 +82,7 @@ CAVES = [(0x2D5390, 0x2D558C, b'nodeClipLine.c#1 $'), (0x2D3AE8, 0x2D3C48, b'bam
          (0x2D4F62, 0x2D503C, b'palquant.c#1 $'), (0x2D50C4, 0x2D5198, b'bacolor.c#1 $')]
 MIX_KEY, SEP_KEY = 'kfc_sub_mix', 'kfc_sub_sep'
 HOFF, MAGIC = 0x500, 0x5343464B
-FO_TOP = 53.0   # v11: menu subtitle box top (640x480 space); title bars end near y=44
+FO_TOP = 58.0   # v11: menu subtitle box top (640x480 space); title bars end near y=44
 
 
 def ck(c, m):
