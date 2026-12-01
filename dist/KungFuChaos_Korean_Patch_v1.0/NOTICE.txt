@@ -1,0 +1,25 @@
+﻿Kung Fu Chaos (Xbox) Korean patch v1.0 - unofficial fan translation
+
+Kung Fu Chaos and the original game content belong to their respective rights
+holders. This package does not grant any rights to the original game. A lawful
+copy of the original game is required. No game ISO, executable, audio, image or
+other original game file is bundled; only a binary difference (xdelta/VCDIFF)
+against one specific original image is distributed. Using a delta format does not
+by itself establish permission from the rights holders.
+
+Fonts (only rasterized glyph images generated from these fonts are contained in
+the patched data; no font file is bundled):
+  - Galmuri11 / Galmuri11 Bold - Copyright (c) 2019-2025 Lee Minseo
+    (quiple@quiple.dev), SIL Open Font License 1.1
+    https://github.com/quiple/galmuri  /  https://openfontlicense.org
+  - Gamja Flower - Copyright (c) YoonDesign Inc., SIL Open Font License 1.1
+    https://scripts.sil.org/OFL
+
+xdelta3.exe - xdelta 3.2.0 (https://github.com/jmacd/xdelta), unmodified official
+Windows x86-64 binary, Apache License 2.0 (licenses/xdelta-3.2.0.txt). It statically
+links liblzma from XZ Utils (0BSD, licenses/xz-0BSD.txt, licenses/xz-COPYING.txt)
+and BLAKE3 (Apache-2.0 / CC0-1.0, licenses/BLAKE3-*.txt). Source code is available
+from the xdelta project releases.
+
+This patch has been checked on the xemu emulator only. It is provided as is,
+without warranty. Back up your saves before use.

@@ -1,0 +1,17 @@
+﻿Kung Fu Chaos 한국어 패치 v1.0 - 파일 해시 (SHA-256)
+
+cd9f4fc8a25e77f54a97ba1a54ce4eb9470384fd292a31fac8f27b71adf26e68  KungFuChaos_KR_v1.0.xdelta
+7a90351c4198ffb28bf2cbc2c24a4690c4363ad610fe446bb1a5e56c08faeb1d  NOTICE.txt
+00fcc7a934ddbc9ece2a7cc063ac788e284b703b1d705ccbba72d462aa97921e  licenses/BLAKE3-Apache.txt
+a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499  licenses/BLAKE3-CC0.txt
+6cf63d87586c7c25c3ab8e62eef5c75bbaa982b0a6f9c00c59e2720255aac9ec  licenses/xdelta-3.2.0.txt
+0b01625d853911cd0e2e088dcfb743261034a091bb379246cb25a14cc4c74bf1  licenses/xz-0BSD.txt
+616a3ad264ce29b8f1cb97e53037b139d406899ca8d1f799651e17bfa09830b8  licenses/xz-COPYING.txt
+53d90226615f217d3380c39892833311b4e24acd863e1ca01f14b5e772e2e6d0  xdelta3.exe
+fef3fe9009293b5a20cd3211406ec16e4b71fe6e86d91faf781c9759d9f597e7  사용 안내.txt
+2896b70ca73829f2bf5708fabeebefc362d2fe5a9a08ad1eadc9abdf10402d3b  패치 적용.cmd
+
+원본 ISO (입력)
+  3056e92c978abe7a3473b1f4d2833f00437c689690c853487583d74f1c8680f2  Kung Fu Chaos (USA, Asia) (En,Fr,De).iso  (3,478,323,200 bytes)
+결과 ISO (출력)
+  6c79b1fd4ae186759a192ea50e33cabf8a83fd18ae49f8dfeb95253a3fadde46  Kung Fu Chaos (Korean v1.0).iso  (3,491,010,560 bytes)

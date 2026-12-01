@@ -13,6 +13,12 @@ Game facts (ISO017 XBE, by disassembly):
   0x170230 render(ESI=obj); string table [[0x38D6E0]+0x68] = {entries*, count}, entry {u32 hash, u16* text},
            hash = h*0x81 + (signed char), sorted unsigned
 
+v15 (2026-12-01, v1.0 release prep): the HDD cache (utility drive Z:) keeps copies of global_en/loader_en/front_end_en
+  .group and is only re-filled when Z:\\build.id differs from the build string (0x174B30: compare 14 bytes with
+  0x2F9FA0 '10.14.01.2801', else 0x1D80EB formats Z: and writes the string). Players who ran the English game (or an
+  older patch) would keep the cached English groups. The two cache-check references (imm32 at 0x174C00 and 0x174D99)
+  now point at our own CACHE_ID string, so the cache is rebuilt once after patching (and after every version bump).
+  The original string stays for replay.dat (saved Final Cut) stamps (0x184EB0 / 0x1850DE), so old Final Cuts still load.
 v14 (2026-12-01, after 019o test: x1.5 island text OK, but with both slots full a new director line replaced Candy's
   longer, still-playing line while the director's already-finished line stayed): when both slots are full, a slot whose
   sound has already ended (only its minimum hold is left) is replaced first (both ended -> the older one); only when both
@@ -94,6 +100,7 @@ CAVES = [(0x2D5390, 0x2D558C, b'nodeClipLine.c#1 $'), (0x2D3AE8, 0x2D3C48, b'bam
 MIX_KEY, SEP_KEY = 'kfc_sub_mix', 'kfc_sub_sep'
 HOFF, MAGIC = 0x500, 0x5343464B
 BIG_STYLE = 38   # v13: STYLE_PAYOFF_INTRO_OUTRO index in [[0x38D6E0]+0x6C+4i] (fontstyle loader 0x137B30), SIMPLE x1.5
+CACHE_ID = b'10.14.01.K100'   # v15: 13 chars like the original build string; bump per release
 FO_TOP = 58.0   # v11: menu subtitle box top (640x480 space); title bars end near y=44
 
 
@@ -108,7 +115,7 @@ def h129(s):
     return h
 
 
-K = dict(BIG_STYLE=BIG_STYLE, MIXHASH=h129(MIX_KEY), SEPHASH=h129(SEP_KEY), HOFF=HOFF, MAGIC=MAGIC,
+K = dict(CACHEID=', '.join('0x%02x' % c for c in CACHE_ID + b'\0'), BIG_STYLE=BIG_STYLE, MIXHASH=h129(MIX_KEY), SEPHASH=h129(SEP_KEY), HOFF=HOFF, MAGIC=MAGIC,
          HOLD_BASE=struct.unpack('<I', struct.pack('<f', 0.8))[0], HOLD_PER=struct.unpack('<I', struct.pack('<f', 0.08))[0],
          FO_HALF=struct.unpack('<I', struct.pack('<f', 0.5))[0], FO_DY=struct.unpack('<I', struct.pack('<f', FO_TOP - 384.0))[0],
          MIXKEY=', '.join('0x%02x' % c for c in MIX_KEY.encode() + b'\0'))
@@ -811,6 +818,10 @@ x_go:
     push 0x137FD0
     ret
 """
+CHUNKS['bid'] = r"""
+cacheid:
+    .byte {CACHEID}
+"""
 CHUNKS['stubP'] = r"""
 stubP:
     call 0x183850
@@ -988,6 +999,9 @@ def main():
     ck(xb.read(0x1A1D34, 5) == b'\xE8' + rel(0x1A1D34, 0x183850) and xb.read(0x183E2E, 1) == b'\xC3', '1A1D34 scene render call')
     ck(xb.read(0x1833FD, 5) == b'\xE8' + rel(0x1833FD, 0x3A420), '1833FD layer drain call')
     ck(xb.read(0x1700ED, 11) == bytes.fromhex('6a046a048bcd') + b'\xE8' + rel(0x1700F3, 0x137FD0), '1700F3 subtitle text create')
+    ck(xb.read(0x174BFF, 5) == bytes.fromhex('bfa09f2f00') and xb.read(0x174D98, 5) == bytes.fromhex('68a09f2f00')
+       and xb.read(0x174C0B, 5) == bytes.fromhex('b90e000000') and xb.read(0x174D96, 2) == bytes.fromhex('6a0d')
+       and xb.read(0x2F9FA0, 14) == b'10.14.01.2801\0' and len(CACHE_ID) == 13, 'cache build.id check')
     for a, b, _ in CAVES:                       # zero the whole ident spans, then place code
         xb.write(a, b'\0' * (b - a))
     for n, (a, code) in chunks.items():
@@ -1002,10 +1016,12 @@ def main():
     xb.write(0x1A1D58, b'\xE8' + rel(0x1A1D58, L['stubF']))
     xb.write(0x1833FD, b'\xE8' + rel(0x1833FD, L['stubD']))
     xb.write(0x1700F3, b'\xE8' + rel(0x1700F3, L['stubX']))
+    xb.write(0x174C00, struct.pack('<I', L['cacheid']))     # mov edi, cacheid  (repe cmpsb 14 bytes vs Z:\build.id)
+    xb.write(0x174D99, struct.pack('<I', L['cacheid']))     # push cacheid      (write 13 bytes to Z:\build.id)
     sites = {**{hex(a): 'call stubC (was call 1A6B50)' for a in CALLS}, '0x16b5d4': 'call stubU', '0x16c2cb': 'call stubR',
              '0x12cdd6': 'call stubT + 5 nop', '0x16ffe0': 'jmp stubS + 2 nop', '0x1701de': 'call stubSnd', '0x1a1d58': 'call stubF (front-end subtitle object)',
              '0x1a1d34': 'call stubP (front-end object update)', '0x1833fd': 'call stubD (front-end object over 3D)',
-             '0x1700f3': 'call stubX (island style x1.5)'}
+             '0x1700f3': 'call stubX (island style x1.5)', '0x174c00': 'imm32 -> cacheid', '0x174d99': 'imm32 -> cacheid'}
     if UNLOCK:
         ck(xb.read(0x1A1D2F, 10) == bytes.fromhex('a178da3800') + b'\xE8' + rel(0x1A1D34, 0x183850), '1A1D2F main loop')
         ck(xb.read(0x160450, 5) == bytes.fromhex('a124d73800'), '160450 master cheat')
@@ -1022,7 +1038,7 @@ def main():
     for n, (a, code) in sorted(chunks.items(), key=lambda kv: kv[1][0]):
         listing += ['; ---- %s @ %X (%d bytes)' % (n, a, len(code))] + xo.dis(a, len(code))
     (HERE / 'out/hook_listing.txt').write_text('\n'.join(listing) + '\n', encoding='utf-8')
-    rep = dict(version=14, xbe_sha256=hashlib.sha256(out).hexdigest(), base_017_sha256=X17_SHA,
+    rep = dict(version=15, cache_id=CACHE_ID.decode(), xbe_sha256=hashlib.sha256(out).hexdigest(), base_017_sha256=X17_SHA,
                chunks={n: dict(at=hex(a), bytes=len(c)) for n, (a, c) in chunks.items()},
                code_bytes=sum(len(c) for _, c in chunks.values()), mix_key=MIX_KEY, sep_key=SEP_KEY,
                mix_hash=hex(K['MIXHASH']), sep_hash=hex(K['SEPHASH']), header_offset=hex(HOFF),
