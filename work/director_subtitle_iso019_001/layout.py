@@ -53,17 +53,22 @@ def split(text, rows):
 # v7: speaker label in front of every line (stacked subtitles need to say who is talking)
 LABEL = {'ang': '감독', 'mon': '스님', 'cap': '캡틴', 'chi': '손오공', 'cho': '촙', 'lam': '쇼-유', 'luc': '루시',
          'nin': '닌자', 'spa': '캔디', 'ste': '팅', 'xui': '쉬'}
+# v13: island scene lines (*_sto_*, *_var_*) are shown with STYLE_PAYOFF_INTRO_OUTRO (FontScale 1.5) when the
+# composite holds only such lines (user 2026-12-01: epilogue subtitles too small) -> lay them out at that scale.
+BIG_KINDS, BIG_SCALE = ('sto', 'var'), 1.5
 out = []
 for l in all_lines():
     t = LABEL[l['id'][:3]] + ': ' + l['ko']
+    SCALE = BIG_SCALE if l['id'].split('_')[1] in BIG_KINDS else 1.0
     if width(t) <= LIMIT:
         parts, ws = [t], [width(t)]
     else:
-        for rows in (2, 3, 4):
+        for rows in (2, 3, 4, 5):
             _, parts, ws = split(t, rows)
             if max(ws) <= LIMIT:
                 break
     assert max(ws) <= LIMIT, (l["id"], ws)
-    out.append(dict(id=l['id'], rows=parts, widths=[round(w, 1) for w in ws], value='\\n'.join(parts)))
+    out.append(dict(id=l['id'], scale=SCALE, rows=parts, widths=[round(w, 1) for w in ws], value='\\n'.join(parts)))
 (HERE / 'out/lines.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
-print('rows:', {k: sum(1 for o in out if len(o['rows']) == k) for k in (1, 2, 3, 4)}, 'max width', max(max(o['widths']) for o in out))
+print('rows:', {k: sum(1 for o in out if len(o['rows']) == k) for k in (1, 2, 3, 4, 5)}, 'max width', max(max(o['widths']) for o in out),
+      'big lines', sum(1 for o in out if o['scale'] != 1.0), 'big rows', {k: sum(1 for o in out if o['scale'] != 1.0 and len(o['rows']) == k) for k in (1, 2, 3, 4, 5)})

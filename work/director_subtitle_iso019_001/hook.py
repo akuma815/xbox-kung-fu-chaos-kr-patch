@@ -13,6 +13,12 @@ Game facts (ISO017 XBE, by disassembly):
   0x170230 render(ESI=obj); string table [[0x38D6E0]+0x68] = {entries*, count}, entry {u32 hash, u16* text},
            hash = h*0x81 + (signed char), sorted unsigned
 
+v13 (2026-12-01, after 019n OK; user: island epilogue subtitles too small to read): a composite made only of island
+  scene lines (*_sto_*, *_var_*; layout.py lays them out at x1.5) is created with style 38 STYLE_PAYOFF_INTRO_OUTRO
+  (SIMPLE x1.5, Wonk turned off in group.py) instead of 4 STYLE_HUD_SUBTITLE.
+  * show keeps the line name at header +0x80 and marks each slot island/not at +0x7C/+0x7D.
+  * stubX (0x1700F3 call 0x137FD0 in the subtitle update): for our mode-2 object with no instruction line and every
+    active slot marked, replace the style argument with 38. Header size 0x84.
 v12 (2026-12-01, after 019l test: box top 48 covered the bottom of the title bar; Final Cut playback still showed no line
   and the line only appeared on pause -> during playback the front-end render 0x147D00 does not run, so FO was never updated):
   * FO_TOP 48 -> 53 (019m), 58 (019n: 53 still touched the results title).
@@ -79,9 +85,11 @@ UNLOCK = '--unlock-all' in sys.argv
 # unreferenced RW ident spans (cave_scan.py): (start, end, last ident string)
 CAVES = [(0x2D5390, 0x2D558C, b'nodeClipLine.c#1 $'), (0x2D3AE8, 0x2D3C48, b'bamatlst.c#1 $'),
          (0x2D56CA, 0x2D57E8, b'osintf.c#1 $'), (0x2D3E38, 0x2D3F4B, b'nodeWorldSectorInstance.c#1 $'),
-         (0x2D4F62, 0x2D503C, b'palquant.c#1 $'), (0x2D50C4, 0x2D5198, b'bacolor.c#1 $')]
+         (0x2D4F62, 0x2D503C, b'palquant.c#1 $'), (0x2D50C4, 0x2D5198, b'bacolor.c#1 $'),
+         (0x2D5932, 0x2D59D8, b'p2resort.c#1 $'), (0x2D4E78, 0x2D4F18, b'p2stdcls.c#1 $')]   # v13: +2 caves
 MIX_KEY, SEP_KEY = 'kfc_sub_mix', 'kfc_sub_sep'
 HOFF, MAGIC = 0x500, 0x5343464B
+BIG_STYLE = 38   # v13: STYLE_PAYOFF_INTRO_OUTRO index in [[0x38D6E0]+0x6C+4i] (fontstyle loader 0x137B30), SIMPLE x1.5
 FO_TOP = 58.0   # v11: menu subtitle box top (640x480 space); title bars end near y=44
 
 
@@ -96,7 +104,7 @@ def h129(s):
     return h
 
 
-K = dict(MIXHASH=h129(MIX_KEY), SEPHASH=h129(SEP_KEY), HOFF=HOFF, MAGIC=MAGIC,
+K = dict(BIG_STYLE=BIG_STYLE, MIXHASH=h129(MIX_KEY), SEPHASH=h129(SEP_KEY), HOFF=HOFF, MAGIC=MAGIC,
          HOLD_BASE=struct.unpack('<I', struct.pack('<f', 0.8))[0], HOLD_PER=struct.unpack('<I', struct.pack('<f', 0.08))[0],
          FO_HALF=struct.unpack('<I', struct.pack('<f', 0.5))[0], FO_DY=struct.unpack('<I', struct.pack('<f', FO_TOP - 384.0))[0],
          MIXKEY=', '.join('0x%02x' % c for c in MIX_KEY.encode() + b'\0'))
@@ -171,7 +179,7 @@ hdr:
     mov  edi, eax
     push eax
     xor  eax, eax
-    mov  ecx, 0x20
+    mov  ecx, 0x21
     rep stosd
     pop  eax
     pop  edi
@@ -403,6 +411,7 @@ p_mon:
     jne  p_done
     mov  edx, 2
 p_done:
+    mov  dword ptr [esi+0x80], ebx
     lea  ecx, [esi+0x0C]
     cmp  dword ptr [ecx+4], 0
     je   c_have
@@ -431,6 +440,25 @@ c_have:
     inc  dword ptr [esi+4]
     mov  eax, dword ptr [esi+4]
     mov  dword ptr [ecx+0x0C], eax
+    mov  ebx, dword ptr [esi+0x80]
+    xor  eax, eax
+    cmp  byte ptr [ebx+7], 0x5F
+    jne  fl_set
+    cmp  dword ptr [ebx+3], 0x6F74735F
+    je   fl_one
+    cmp  dword ptr [ebx+3], 0x7261765F
+    jne  fl_set
+fl_one:
+    inc  eax
+fl_set:
+    lea  edx, [esi+0x20]
+    cmp  ecx, edx
+    jne  fl_s0
+    mov  byte ptr [esi+0x7D], al
+    jmp  fl_done
+fl_s0:
+    mov  byte ptr [esi+0x7C], al
+fl_done:
     xor  eax, eax
 hl_lp:
     cmp  word ptr [ebp+eax*2], 0
@@ -723,6 +751,36 @@ t_done:
     cmp  eax, dword ptr [0x2CA828]
     ret
 """
+CHUNKS['stubX'] = r"""
+stubX:
+    cmp  dword ptr [edi+0x54], 2
+    jne  x_go
+    pushad
+    call @hdr@
+    test eax, eax
+    jz   x_pop
+    cmp  dword ptr [eax+0x34], 0
+    jne  x_pop
+    mov  ecx, dword ptr [eax+0x10]
+    or   ecx, dword ptr [eax+0x24]
+    jz   x_pop
+    cmp  dword ptr [eax+0x10], 0
+    je   x_s1
+    cmp  byte ptr [eax+0x7C], 0
+    je   x_pop
+x_s1:
+    cmp  dword ptr [eax+0x24], 0
+    je   x_big
+    cmp  byte ptr [eax+0x7D], 0
+    je   x_pop
+x_big:
+    mov  dword ptr [esp+0x24], {BIG_STYLE}
+x_pop:
+    popad
+x_go:
+    push 0x137FD0
+    ret
+"""
 CHUNKS['stubP'] = r"""
 stubP:
     call 0x183850
@@ -899,6 +957,7 @@ def main():
     ck(xb.read(0x147EE8, 4) == bytes.fromhex('5dc20400'), '147D00 ret 4')
     ck(xb.read(0x1A1D34, 5) == b'\xE8' + rel(0x1A1D34, 0x183850) and xb.read(0x183E2E, 1) == b'\xC3', '1A1D34 scene render call')
     ck(xb.read(0x1833FD, 5) == b'\xE8' + rel(0x1833FD, 0x3A420), '1833FD layer drain call')
+    ck(xb.read(0x1700ED, 11) == bytes.fromhex('6a046a048bcd') + b'\xE8' + rel(0x1700F3, 0x137FD0), '1700F3 subtitle text create')
     for a, b, _ in CAVES:                       # zero the whole ident spans, then place code
         xb.write(a, b'\0' * (b - a))
     for n, (a, code) in chunks.items():
@@ -912,9 +971,11 @@ def main():
     xb.write(0x1701DE, b'\xE8' + rel(0x1701DE, L['stubSnd']))
     xb.write(0x1A1D58, b'\xE8' + rel(0x1A1D58, L['stubF']))
     xb.write(0x1833FD, b'\xE8' + rel(0x1833FD, L['stubD']))
+    xb.write(0x1700F3, b'\xE8' + rel(0x1700F3, L['stubX']))
     sites = {**{hex(a): 'call stubC (was call 1A6B50)' for a in CALLS}, '0x16b5d4': 'call stubU', '0x16c2cb': 'call stubR',
              '0x12cdd6': 'call stubT + 5 nop', '0x16ffe0': 'jmp stubS + 2 nop', '0x1701de': 'call stubSnd', '0x1a1d58': 'call stubF (front-end subtitle object)',
-             '0x1a1d34': 'call stubP (front-end object update)', '0x1833fd': 'call stubD (front-end object over 3D)'}
+             '0x1a1d34': 'call stubP (front-end object update)', '0x1833fd': 'call stubD (front-end object over 3D)',
+             '0x1700f3': 'call stubX (island style x1.5)'}
     if UNLOCK:
         ck(xb.read(0x1A1D2F, 10) == bytes.fromhex('a178da3800') + b'\xE8' + rel(0x1A1D34, 0x183850), '1A1D2F main loop')
         ck(xb.read(0x160450, 5) == bytes.fromhex('a124d73800'), '160450 master cheat')
@@ -931,7 +992,7 @@ def main():
     for n, (a, code) in sorted(chunks.items(), key=lambda kv: kv[1][0]):
         listing += ['; ---- %s @ %X (%d bytes)' % (n, a, len(code))] + xo.dis(a, len(code))
     (HERE / 'out/hook_listing.txt').write_text('\n'.join(listing) + '\n', encoding='utf-8')
-    rep = dict(version=12, xbe_sha256=hashlib.sha256(out).hexdigest(), base_017_sha256=X17_SHA,
+    rep = dict(version=13, xbe_sha256=hashlib.sha256(out).hexdigest(), base_017_sha256=X17_SHA,
                chunks={n: dict(at=hex(a), bytes=len(c)) for n, (a, c) in chunks.items()},
                code_bytes=sum(len(c) for _, c in chunks.values()), mix_key=MIX_KEY, sep_key=SEP_KEY,
                mix_hash=hex(K['MIXHASH']), sep_hash=hex(K['SEPHASH']), header_offset=hex(HOFF),

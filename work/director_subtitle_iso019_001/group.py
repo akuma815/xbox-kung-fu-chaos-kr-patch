@@ -50,7 +50,7 @@ def main():
     top2 = sorted((len(l['value']) for l in lines), reverse=True)[:2]
     # v9: composite = training instruction (existing IDS_*_SUB text) + 2 voice lines; header 0x80 bytes at +0x500 (v10: +0x78 front-end object, v11: +0x7C flag)
     instr = max(len(m[1]) for m in re.finditer(r'IDS_\w*_SUB\w* += "([^"]*)"', text))
-    ck(sum(top2) + instr + 2 * len(extra[1][1]) < 0x500 // 2 - 1 and 0x500 + 0x80 <= 2 * len(extra[0][1]), 'mix buffer capacity')
+    ck(sum(top2) + instr + 2 * len(extra[1][1]) < 0x500 // 2 - 1 and 0x500 + 0x84 <= 2 * len(extra[0][1]), 'mix buffer capacity')
     add = ''.join(f'{l["id"]} = "{l["value"]}"\r\n' for l in lines) + ''.join(f'{k} = "{v}"\r\n' for k, v in extra)
     newinf = inf + add.encode('utf-16le')
     # glyph assets
@@ -68,6 +68,10 @@ def main():
     blk = fs[a:z]
     ck(blk.count(b'FontScale ( 0.9 )') == 1 and blk.count(b'Wonk ( true )') == 1, 'subtitle style block')
     newfs = fs[:a] + blk.replace(b'FontScale ( 0.9 )', b'FontScale ( 1.0 )').replace(b'Wonk ( true )', b'Wonk ( false )') + fs[z:]
+    # v13: island-scene composites use STYLE_PAYOFF_INTRO_OUTRO (style index 38, SIMPLE x1.5) -> no glyph jitter either
+    a = newfs.index(b'CFontStyleTemplate STYLE_PAYOFF_INTRO_OUTRO'); z = newfs.index(b'}', a); blk = newfs[a:z]
+    ck(blk.count(b'FontScale ( 1.5 )') == 1 and blk.count(b'Wonk ( true )') == 1 and b'FONT_SIMPLE' in blk, 'payoff style block')
+    newfs = newfs[:a] + blk.replace(b'Wonk ( true )', b'Wonk ( false )') + newfs[z:]
     repl = {'strings.inf': newinf, 'fe_font_simple.abc': abc, 'global_en.txd': newtxd, 'fontstyle.txt': newfs}
     out, writes, body = comp.jam.pack(src, repl, prof)
     after = comp.jam.parse(out, prof)
