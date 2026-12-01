@@ -48,7 +48,9 @@ def main():
     for l in lines:
         ck('"' not in l['value'] and '\r' not in l['value'] and len(l['id']) < 64, 'value/key grammar ' + l['id'])
     top2 = sorted((len(l['value']) for l in lines), reverse=True)[:2]
-    ck(sum(top2) + len(extra[1][1]) < 0x500 // 2 - 1 and 0x500 + 0x54 <= 2 * len(extra[0][1]), 'mix buffer capacity')
+    # v9: composite = training instruction (existing IDS_*_SUB text) + 2 voice lines; header 0x78 bytes at +0x500
+    instr = max(len(m[1]) for m in re.finditer(r'IDS_\w*_SUB\w* += "([^"]*)"', text))
+    ck(sum(top2) + instr + 2 * len(extra[1][1]) < 0x500 // 2 - 1 and 0x500 + 0x78 <= 2 * len(extra[0][1]), 'mix buffer capacity')
     add = ''.join(f'{l["id"]} = "{l["value"]}"\r\n' for l in lines) + ''.join(f'{k} = "{v}"\r\n' for k, v in extra)
     newinf = inf + add.encode('utf-16le')
     # glyph assets

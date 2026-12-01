@@ -13,6 +13,14 @@ Game facts (ISO017 XBE, by disassembly):
   0x170230 render(ESI=obj); string table [[0x38D6E0]+0x68] = {entries*, count}, entry {u32 hash, u16* text},
            hash = h*0x81 + (signed char), sorted unsigned
 
+v9 (2026-12-01, after 019i test: a training instruction (mode-0 text, no voice) and a voice line overwrote each other):
+  the instruction is a third, persistent line of the composite (instruction first, then the voice lines old->new).
+  stubS records every mode-0/1 set (text pointer + key + mode); while voice slots exist it rebuilds the composite
+  instead of letting 16FFE0 replace it (an empty-text key = the game's 'clear', removes the line).
+  The game also clears hints directly (0x7AC00 / 0x7AF71: key[0]=0, state 1->2); 'clr' treats key[0]==0 && state!=1
+  as 'nothing (going to be) on screen' and drops the instruction line (checked in show and every frame in stubU).
+  When the voice slots empty, a still-valid instruction is restored natively with its own key and mode.
+  Header: +8 instruction mode, slots +0x0C/+0x20, +0x34 instruction text*, +0x38 instruction key (0x40), size 0x78.
 v8 (2026-12-01, after 019h test): each slot also has a minimum hold time (0.8 s + 0.08 s/char, decayed by the
   game dt [[0x38DA84]+0x38] every frame); a line leaves only when its sound has ended AND its hold has run out.
   Header: slots stride 0x14 {id, text*, prio, seq, hold} at +0x0C/+0x20, saved mode-0 key at +0x34, size 0x54.
@@ -138,7 +146,7 @@ hdr:
     mov  edi, eax
     push eax
     xor  eax, eax
-    mov  ecx, 0x15
+    mov  ecx, 0x1E
     rep stosd
     pop  eax
     pop  edi
@@ -151,12 +159,7 @@ h_zero:
 """
 CHUNKS['rebuild'] = r"""
 rebuild:
-    push eax
-    mov  eax, {SEPHASH}
-    call @find@
-    push ecx
-    mov  ebx, dword ptr [esp+4]
-    lea  edi, [ebx-{HOFF}]
+    mov  ebx, eax
     lea  esi, [ebx+0x0C]
     lea  edx, [ebx+0x20]
     mov  eax, dword ptr [esi+0x0C]
@@ -164,33 +167,38 @@ rebuild:
     jbe  rb_ord
     xchg esi, edx
 rb_ord:
-    push edx
+    push dword ptr [edx+4]
+    push dword ptr [esi+4]
+    push dword ptr [ebx+0x34]
+    mov  eax, {SEPHASH}
+    call @find@
+    mov  esi, ecx
+    lea  edi, [ebx-{HOFF}]
     xor  ebp, ebp
-    mov  ecx, dword ptr [esi+4]
-    test ecx, ecx
-    jz   rb_two
-    call app
-    inc  ebp
-rb_two:
-    pop  esi
-    mov  ecx, dword ptr [esi+4]
-    test ecx, ecx
-    jz   rb_end
-    test ebp, ebp
-    jz   rb_nosep
-    mov  ecx, dword ptr [esp]
-    test ecx, ecx
-    jz   rb_nosep0
-    call app
-rb_nosep0:
-    mov  ecx, dword ptr [esi+4]
-rb_nosep:
-    call app
-    inc  ebp
-rb_end:
+    pop  ecx
+    call put
+    pop  ecx
+    call put
+    pop  ecx
+    call put
     mov  word ptr [edi], 0
-    add  esp, 8
     mov  eax, ebp
+    ret
+put:
+    test ecx, ecx
+    jz   pt_ret
+    test ebp, ebp
+    jz   pt_go
+    test esi, esi
+    jz   pt_go
+    push ecx
+    mov  ecx, esi
+    call app
+    pop  ecx
+pt_go:
+    call app
+    inc  ebp
+pt_ret:
     ret
 app:
     lea  edx, [ebx-2]
@@ -205,6 +213,31 @@ a_lp:
     add  edi, 2
     jmp  a_lp
 a_end:
+    ret
+hkey:
+    xor  eax, eax
+    xor  ecx, ecx
+hk_lp:
+    movsx edx, byte ptr [ebx+ecx]
+    test edx, edx
+    jz   hk_end
+    imul eax, eax, 0x81
+    add  eax, edx
+    inc  ecx
+    cmp  ecx, 0x40
+    jb   hk_lp
+    xor  ecx, ecx
+hk_end:
+    ret
+clr:
+    xor  ecx, ecx
+    cmp  byte ptr [edi+0x14], 0
+    jne  cl_ret
+    cmp  dword ptr [edi+0x0C], 1
+    je   cl_ret
+    mov  dword ptr [eax+0x34], 0
+    inc  ecx
+cl_ret:
     ret
 """
 CHUNKS['prune'] = r"""
@@ -314,19 +347,7 @@ show:
     mov  edi, dword ptr [ecx+0x230]
     test edi, edi
     jz   s_done
-    xor  eax, eax
-    xor  ecx, ecx
-h_loop:
-    movsx edx, byte ptr [ebx+ecx]
-    test edx, edx
-    jz   h_done
-    imul eax, eax, 0x81
-    add  eax, edx
-    inc  ecx
-    cmp  ecx, 0x20
-    jae  s_done
-    jmp  h_loop
-h_done:
+    call @hkey@
     test ecx, ecx
     jz   s_done
     call @find@
@@ -402,13 +423,8 @@ hl_end:
     fadd dword ptr [hold_base]
     fstp dword ptr [ecx+0x10]
     pop  eax
-    cmp  dword ptr [edi+0x54], 2
-    je   s_build
-    xor  eax, eax
-    cmp  dword ptr [edi+0x0C], 1
-    sete al
-    mov  byte ptr [esi+8], al
-s_build:
+    mov  eax, esi
+    call @clr@
     push edi
     mov  eax, esi
     call @rebuild@
@@ -449,9 +465,14 @@ u_d1:
 u_d2:
     fstp st(0)
 u_mode:
+    mov  eax, ebx
+    call @clr@
     cmp  dword ptr [edi+0x54], 2
     jne  u_out
+    push ecx
     call @prune@
+    pop  ecx
+    or   eax, ecx
     mov  ebp, eax
     mov  eax, dword ptr [ebx+0x10]
     or   eax, dword ptr [ebx+0x24]
@@ -465,13 +486,12 @@ u_mode:
     call @mixshow@
     jmp  u_out
 u_empty:
-    cmp  byte ptr [ebx+8], 0
+    cmp  dword ptr [ebx+0x34], 0
     je   u_fade
-    cmp  byte ptr [ebx+0x34], 0
+    lea  esi, [ebx+0x38]
+    cmp  byte ptr [esi], 0
     je   u_fade
-    mov  byte ptr [ebx+8], 0
-    lea  esi, [ebx+0x34]
-    xor  ebp, ebp
+    mov  ebp, dword ptr [ebx+8]
     call @swap@
     jmp  u_out
 u_fade:
@@ -489,25 +509,52 @@ u_go:
 """
 CHUNKS['stubS'] = r"""
 stubS:
-    cmp  dword ptr [esp+4], 0
-    jne  ss_orig
+    cmp  dword ptr [esp+4], 1
+    ja   ss_orig
     test esi, esi
     jz   ss_orig
     pushad
     call @hdr@
     test eax, eax
     jz   ss_pop
+    mov  ebx, eax
+    mov  eax, dword ptr [esp+0x24]
+    mov  dword ptr [ebx+8], eax
     mov  esi, dword ptr [esp+4]
     xor  ecx, ecx
 ss_cp:
     mov  dl, byte ptr [esi+ecx]
-    mov  byte ptr [eax+ecx+0x34], dl
+    mov  byte ptr [ebx+ecx+0x38], dl
     test dl, dl
-    jz   ss_pop
+    jz   ss_hash
     inc  ecx
-    cmp  ecx, 0x1F
+    cmp  ecx, 0x3F
     jb   ss_cp
-    mov  byte ptr [eax+0x34], 0
+    mov  byte ptr [ebx+0x38], 0
+ss_hash:
+    push ebx
+    lea  ebx, [ebx+0x38]
+    call @hkey@
+    pop  ebx
+    test ecx, ecx
+    jz   ss_set
+    call @find@
+    test ecx, ecx
+    jz   ss_set
+    cmp  word ptr [ecx], 0
+    jne  ss_set
+    xor  ecx, ecx
+ss_set:
+    mov  dword ptr [ebx+0x34], ecx
+    mov  eax, dword ptr [ebx+0x10]
+    or   eax, dword ptr [ebx+0x24]
+    jz   ss_pop
+    mov  eax, ebx
+    call @rebuild@
+    mov  edi, dword ptr [esp]
+    call @mixshow@
+    popad
+    ret  4
 ss_pop:
     popad
 ss_orig:
@@ -693,7 +740,7 @@ def main():
     for n, (a, code) in sorted(chunks.items(), key=lambda kv: kv[1][0]):
         listing += ['; ---- %s @ %X (%d bytes)' % (n, a, len(code))] + xo.dis(a, len(code))
     (HERE / 'out/hook_listing.txt').write_text('\n'.join(listing) + '\n', encoding='utf-8')
-    rep = dict(version=8, xbe_sha256=hashlib.sha256(out).hexdigest(), base_017_sha256=X17_SHA,
+    rep = dict(version=9, xbe_sha256=hashlib.sha256(out).hexdigest(), base_017_sha256=X17_SHA,
                chunks={n: dict(at=hex(a), bytes=len(c)) for n, (a, c) in chunks.items()},
                code_bytes=sum(len(c) for _, c in chunks.values()), mix_key=MIX_KEY, sep_key=SEP_KEY,
                mix_hash=hex(K['MIXHASH']), sep_hash=hex(K['SEPHASH']), header_offset=hex(HOFF),
