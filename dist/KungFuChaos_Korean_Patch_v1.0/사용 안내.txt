@@ -71,6 +71,14 @@
 - 일부 대사는 음성을 알아듣기 어려워 문맥에 맞춰 옮겼습니다.
 
 
+■ 만든 사람
+
+  한국어화·자막 작업: akuma815
+  패치 소개: https://akuma815.github.io/
+  소스와 작업 기록: https://github.com/akuma815/xbox-kung-fu-chaos-kr-patch
+  버그 제보: 위 저장소의 Issues
+
+
 ■ 기타
 
 - 고지와 라이선스: NOTICE.txt, licenses 폴더

@@ -1,4 +1,6 @@
 ﻿Kung Fu Chaos (Xbox) Korean patch v1.0 - unofficial fan translation
+Korean translation, subtitles and patch: akuma815
+https://github.com/akuma815/xbox-kung-fu-chaos-kr-patch
 
 Kung Fu Chaos and the original game content belong to their respective rights
 holders. This package does not grant any rights to the original game. A lawful
