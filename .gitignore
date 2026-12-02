@@ -44,3 +44,6 @@
 /workspace/text/translation/disc_error_bitmap_authored_001.json
 __pycache__/
 *.pyc
+
+# v1.0 release attachments (zip/checksums) live on GitHub Releases, not in git
+/dist/release_v1.0/
