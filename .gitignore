@@ -47,3 +47,5 @@ __pycache__/
 
 # v1.0 release attachments (zip/checksums) live on GitHub Releases, not in git
 /dist/release_v1.0/
+# cafe post materials include game screenshots
+/dist/cafe_post_v1.0/
